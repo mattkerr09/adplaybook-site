@@ -12,6 +12,9 @@ from urllib.parse import urlsplit
 APP_SPECS = Path("backend/adkit/render/specs.json")
 DESTINATION = Path(__file__).resolve().parents[1] / "site/tools/ad-size-checker/specs-data.js"
 PLATFORMS = {"meta": "Meta", "tiktok": "TikTok", "google": "Google"}
+PLATFORM_DOMAINS = {
+    "Meta": "facebook.com", "TikTok": "tiktok.com", "Google": "google.com", "YouTube": "google.com",
+}
 VIDEO_PLATFORMS = {
     "Reels": "Meta", "Stories": "Meta", "FB Feed": "Meta", "IG Feed": "Meta",
     "TikTok In-Feed": "TikTok",
@@ -37,6 +40,18 @@ def rule(value, sources, **labels):
     if not links:
         raise ValueError("a rule needs at least one source")
     return {"value": value, **labels, "sources": links}
+
+
+def safe_zone_rule(value, sources, platform):
+    domain = PLATFORM_DOMAINS[platform]
+    platform_sources = []
+    for source in sources:
+        host = urlsplit(source["url"]).hostname
+        if host == domain or host.endswith("." + domain):
+            platform_sources.append(source)
+    if platform_sources:
+        return rule(value, platform_sources, recommended=True)
+    return {"value": value, "recommended": True, "own": True, "sources": []}
 
 
 def picture_rules(output, name, platform):
@@ -82,7 +97,7 @@ def picture_rules(output, name, platform):
     if "safe_zone" in output:
         safe_sources = [s for s in sources if s["field"] in ("safe area", "safe zone")]
         # The renderer combines guidance into one inset, which can be more conservative.
-        rules["safeZone"] = rule(output["safe_zone"], safe_sources, recommended=True)
+        rules["safeZone"] = safe_zone_rule(output["safe_zone"], safe_sources, platform)
     return rules
 
 
@@ -104,9 +119,9 @@ def shorts_rules(output, sources):
     return {
         "ratio": rule(output["ratio"], sources),
         "pixels": rule([width, height], sources),
-        "safeZone": rule({"top": top / height, "bottom": bottom / height,
-                          "left": left / width, "right": right / width}, sources,
-                         recommended=True),
+        "safeZone": safe_zone_rule({"top": top / height, "bottom": bottom / height,
+                                    "left": left / width, "right": right / width},
+                                   sources, "YouTube"),
     }
 
 

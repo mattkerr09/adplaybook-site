@@ -48,3 +48,12 @@ test("the FAQ questions and answers match the schema on the page", () => {
     assert.ok(schema["@graph"].some(item => item["@type"] === type));
   }
 });
+
+test("the tool navigation only links to the Ad size checker", () => {
+  assert.doesNotMatch(html, /href="\/(?:check|specs)\//);
+  assert.equal([...html.matchAll(/href="\/tools\/ad-size-checker\/" aria-current="page"/g)].length, 2);
+});
+
+test("the signup footer names the supported export sizes", () => {
+  assert.match(html, /will make ads in the sizes marked AdPlaybook export size/);
+});

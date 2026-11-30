@@ -1,3 +1,32 @@
+export const VIDEO_LENGTH_TOLERANCE = 0.25;
+
+export function visiblePlacements(placements) {
+  return placements.filter(({ rules }) => Object.keys(rules).length > 0);
+}
+
+export function countDatedPlacements(placements) {
+  return placements.filter(({ rules }) => Object.values(rules)
+    .some(rule => rule.sources.some(source => source.read_time))).length;
+}
+
+export function placementDisplayName(placement, placements) {
+  const { name, platform, rules } = placement;
+  const duplicate = placements.some(other =>
+    other !== placement && other.platform === platform && other.name === name);
+  return duplicate && rules.ratio ? `${name} ${rules.ratio.value}` : name;
+}
+
+export function sourceName(url) {
+  const { hostname, pathname } = new URL(url);
+  const onDomain = domain => hostname === domain || hostname.endsWith(`.${domain}`);
+  if (onDomain("facebook.com")) {
+    return pathname.includes("/ads-guide/") ? "Meta ads guide" : "Meta Business Help";
+  }
+  if (onDomain("tiktok.com")) return "TikTok Business Help";
+  if (onDomain("google.com")) return "Google Ads Help";
+  return hostname;
+}
+
 export function shapeLabel(width, height) {
   let a = width;
   let b = height;
@@ -19,7 +48,7 @@ export function formatWeight(bytes, units) {
   const unit = bytes >= units.MB ? "MB" : bytes >= units.KB ? "KB" : "bytes";
   const divisor = units[unit] ?? 1;
   const number = (bytes / divisor).toLocaleString("en-US", {
-    maximumFractionDigits: Math.log10(divisor),
+    maximumFractionDigits: unit === "bytes" ? 0 : 1,
   });
   return `${number} ${bytes === 1 ? "byte" : unit}`;
 }
@@ -39,7 +68,12 @@ export function verdict(file, rules, { ratioTolerance, byteUnits }) {
   });
 
   if (rules.ratio && !matchesRatio(width, height, rules.ratio.value, ratioTolerance)) {
-    add("ratio", `Wrong shape: this placement is ${rules.ratio.value} and your file is ${shapeLabel(width, height)}`);
+    const expected = rules.ratio.value;
+    const actual = shapeLabel(width, height);
+    const message = rules.ratio.recommended
+      ? `Recommended shape is ${expected}; your file is ${actual}`
+      : `Wrong shape: this placement is ${expected} and your file is ${actual}`;
+    add("ratio", message);
   }
   if (rules.minimum && (width < rules.minimum.value[0] || height < rules.minimum.value[1])) {
     add("minimum", `Too small: needs at least ${rules.minimum.value.join(" x ")}`);
@@ -62,16 +96,19 @@ export function verdict(file, rules, { ratioTolerance, byteUnits }) {
   }
   if (rules.duration && Number.isFinite(duration)) {
     const { min, max, lengths } = rules.duration.value;
-    if (duration < min) {
+    if (duration < min - VIDEO_LENGTH_TOLERANCE) {
       add("duration", `Too short: needs at least ${formatLength(min)}`);
-    } else if (duration > max) {
+    } else if (duration > max + VIDEO_LENGTH_TOLERANCE) {
       add("duration", `Too long: the limit is ${formatLength(max)}`);
-    } else if (lengths && !lengths.includes(duration)) {
+    } else if (lengths && !lengths.some(length => Math.abs(duration - length) <= VIDEO_LENGTH_TOLERANCE)) {
       add("duration", `Wrong length: use ${lengths.join(", ")} seconds`);
     }
   }
 
-  return { fits: !issues.some(issue => !issue.recommended), issues };
+  let status = "fits";
+  if (issues.some(issue => !issue.recommended)) status = "no";
+  else if (issues.length) status = "fits_with_notes";
+  return { status, issues };
 }
 
 export function keepClearBands(width, height, zone) {

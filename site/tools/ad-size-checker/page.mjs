@@ -1,7 +1,11 @@
 import { adSpecs } from "./specs-data.js";
-import { formatLength, formatWeight, keepClearBands, matchesRatio, shapeLabel, verdict } from "./checker.mjs";
+import {
+  countDatedPlacements, formatLength, formatWeight, keepClearBands, matchesRatio,
+  placementDisplayName, shapeLabel, sourceName, verdict, visiblePlacements,
+} from "./checker.mjs";
 
 const PLATFORMS = ["Meta", "TikTok", "Google", "YouTube"];
+const VERDICT_LABELS = { fits: "Fits", fits_with_notes: "Works, with notes", no: "Does not fit" };
 const IMAGE_TYPES = ["image/png", "image/jpeg", "image/webp", "image/gif"];
 const VIDEO_TYPES = ["video/mp4", "video/quicktime", "video/webm"];
 const dateFormat = new Intl.DateTimeFormat("en-GB", {
@@ -123,18 +127,9 @@ function limitText(key, rule) {
     case "minimum": return `${value.join(" x ")} px minimum`;
     case "minWidth": return `${value} px minimum width`;
     case "maxBytes": return `${weight(value)} ${rule.recommended ? "recommended limit" : "limit"}`;
-    case "safeZone": return "Suggested keep-clear area";
+    case "safeZone": return rule.own ? "AdPlaybook's suggested margin" : "Keep-clear area";
     default: return "";
   }
-}
-
-function sourceName(url) {
-  const { hostname, pathname } = new URL(url);
-  if (hostname.endsWith(".facebook.com")) {
-    return pathname.includes("/ads-guide/") ? "Meta ads guide" : "Meta Business Help";
-  }
-  if (hostname.endsWith(".tiktok.com")) return "TikTok Business Help";
-  return "Google Ads Help";
 }
 
 function ruleList(rules) {
@@ -154,7 +149,7 @@ function ruleList(rules) {
       link.href = source.url;
       links.append(link);
     }
-    item.append(links);
+    if (rule.sources.length) item.append(links);
     list.append(item);
   }
   details.append(summary, list);
@@ -165,20 +160,14 @@ function ruleList(rules) {
 function resultCell(file, rules) {
   const cell = tag("td");
   cell.className = "verdict";
-  if (!Object.keys(rules).length) {
-    cell.textContent = "No sourced rules";
-    return cell;
-  }
   const result = verdict(file, rules, adSpecs);
-  if (result.fits) {
-    const fit = tag("strong", "Fits");
-    fit.className = "fit";
-    cell.append(fit);
-  }
+  const label = tag("strong", VERDICT_LABELS[result.status]);
+  if (result.status === "fits") label.className = "fit";
+  cell.append(label);
   if (result.issues.length) {
     const list = tag("ul");
     for (const issue of result.issues) {
-      const suffix = issue.recommended && !issue.message.includes("recommended") ? " · recommended" : "";
+      const suffix = issue.recommended && !/recommended/i.test(issue.message) ? " · recommended" : "";
       list.append(tag("li", issue.message + suffix));
     }
     cell.append(list);
@@ -186,13 +175,12 @@ function resultCell(file, rules) {
   return cell;
 }
 
-function placementRow(placement, file) {
+function placementRow(placement, name, file) {
   const row = tag("tr");
-  const heading = tag("th", placement.name);
+  const heading = tag("th", name);
   heading.scope = "row";
   const limits = tag("td");
-  if (Object.keys(placement.rules).length) limits.append(ruleList(placement.rules));
-  else limits.textContent = "Size rules unavailable";
+  limits.append(ruleList(placement.rules));
   row.append(heading, limits);
   if (file) row.append(resultCell(file, placement.rules));
   return row;
@@ -200,6 +188,7 @@ function placementRow(placement, file) {
 
 function showPlacements() {
   const file = active === selection?.kind ? selection : null;
+  const placements = visiblePlacements(adSpecs[active]);
   const table = tag("table");
   const head = table.createTHead().insertRow();
   const columns = file ? ["Placement", "Size rules and sources", "Result"] : ["Placement", "Size rules and sources"];
@@ -209,23 +198,29 @@ function showPlacements() {
     head.append(heading);
   }
   for (const platform of PLATFORMS) {
-    const placements = adSpecs[active].filter(row => row.platform === platform);
-    if (!placements.length) continue;
+    const rows = placements.filter(row => row.platform === platform);
+    if (!rows.length) continue;
     const body = table.createTBody();
     const group = tag("th", platform);
     group.scope = "rowgroup";
     group.colSpan = columns.length;
     group.className = "platform";
     body.insertRow().append(group);
-    body.append(...placements.map(placement => placementRow(placement, file)));
+    body.append(...rows.map(placement => placementRow(placement, placementDisplayName(placement, rows), file)));
   }
   results.replaceChildren(table);
-  element("video-note").hidden = active !== "videos";
-  updatePreview(file);
+  const videoNote = element("video-note");
+  videoNote.hidden = active !== "videos";
+  if (active === "videos") {
+    const count = countDatedPlacements(placements);
+    const subject = count === 1 ? "video placement has" : "video placements have";
+    videoNote.textContent = `${count} ${subject} dated rules. More are being added.`;
+  }
+  updatePreview(file, placements);
 }
 
-function updatePreview(file) {
-  previewChoices = file ? adSpecs[file.kind].filter(({ rules }) =>
+function updatePreview(file, placements) {
+  previewChoices = file ? placements.filter(({ rules }) =>
     rules.safeZone && matchesRatio(file.width, file.height, rules.ratio.value, adSpecs.ratioTolerance)
   ) : [];
   preview.hidden = previewChoices.length === 0;
@@ -233,8 +228,8 @@ function updatePreview(file) {
     previewCanvas.width = 0;
     return;
   }
-  previewSelect.replaceChildren(...previewChoices.map(({ name, platform }, index) => {
-    const option = tag("option", `${platform} · ${name}`);
+  previewSelect.replaceChildren(...previewChoices.map((placement, index) => {
+    const option = tag("option", `${placement.platform} · ${placementDisplayName(placement, placements)}`);
     option.value = String(index);
     return option;
   }));
@@ -337,5 +332,4 @@ drop.addEventListener("drop", event => {
 for (const tab of tabs) tab.addEventListener("click", () => showMedia(tab.dataset.media));
 previewSelect.addEventListener("change", drawPreview);
 element("sub-form").hidden = false;
-element("export-lengths").textContent = new Intl.ListFormat("en-US").format(adSpecs.exportLengths.map(String));
 showMedia(active);

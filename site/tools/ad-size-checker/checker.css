@@ -26,8 +26,7 @@
   font-size: .85rem;
 }
 
-.tool-crumbs a,
-.related-tool a {
+.tool-crumbs a {
   text-decoration: underline;
   text-underline-offset: .22em;
 }
@@ -360,10 +359,6 @@
 
 .size-faq .wrap {
   max-width: 44rem;
-}
-
-.related-tool {
-  color: var(--grey);
 }
 
 .sub .sub-label {

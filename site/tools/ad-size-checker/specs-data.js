@@ -55,12 +55,8 @@ export const adSpecs = {
             "right": 0.1
           },
           "recommended": true,
-          "sources": [
-            {
-              "url": "https://support.google.com/adspolicy/answer/10347108?hl=en",
-              "read_time": "2026-11-21T00:16:59Z"
-            }
-          ]
+          "own": true,
+          "sources": []
         }
       }
     },
@@ -108,12 +104,8 @@ export const adSpecs = {
             "right": 0.1
           },
           "recommended": true,
-          "sources": [
-            {
-              "url": "https://support.google.com/adspolicy/answer/10347108?hl=en",
-              "read_time": "2026-11-21T00:16:59Z"
-            }
-          ]
+          "own": true,
+          "sources": []
         }
       }
     },
@@ -166,12 +158,8 @@ export const adSpecs = {
             "right": 0.1
           },
           "recommended": true,
-          "sources": [
-            {
-              "url": "https://support.google.com/adspolicy/answer/10347108?hl=en",
-              "read_time": "2026-11-21T00:16:59Z"
-            }
-          ]
+          "own": true,
+          "sources": []
         }
       }
     },
@@ -235,12 +223,8 @@ export const adSpecs = {
             "right": 0.1
           },
           "recommended": true,
-          "sources": [
-            {
-              "url": "https://support.google.com/adspolicy/answer/10347108?hl=en",
-              "read_time": "2026-11-21T00:16:59Z"
-            }
-          ]
+          "own": true,
+          "sources": []
         }
       }
     },
@@ -305,10 +289,6 @@ export const adSpecs = {
             {
               "url": "https://www.facebook.com/business/help/980593475366490",
               "read_time": "2026-11-21T00:11:52Z"
-            },
-            {
-              "url": "https://support.google.com/google-ads/answer/13547298?hl=en",
-              "read_time": "2026-11-21T00:18:24Z"
             }
           ]
         }
@@ -366,10 +346,6 @@ export const adSpecs = {
             {
               "url": "https://www.facebook.com/business/help/980593475366490",
               "read_time": "2026-11-21T00:11:52Z"
-            },
-            {
-              "url": "https://support.google.com/google-ads/answer/13547298?hl=en",
-              "read_time": "2026-11-21T00:18:24Z"
             }
           ]
         }
@@ -427,10 +403,6 @@ export const adSpecs = {
             {
               "url": "https://www.facebook.com/business/help/980593475366490",
               "read_time": "2026-11-21T00:11:52Z"
-            },
-            {
-              "url": "https://support.google.com/google-ads/answer/13547298?hl=en",
-              "read_time": "2026-11-21T00:18:24Z"
             }
           ]
         }
@@ -488,10 +460,6 @@ export const adSpecs = {
             {
               "url": "https://www.facebook.com/business/help/980593475366490",
               "read_time": "2026-11-21T00:11:52Z"
-            },
-            {
-              "url": "https://support.google.com/google-ads/answer/13547298?hl=en",
-              "read_time": "2026-11-21T00:18:24Z"
             }
           ]
         }
@@ -541,20 +509,8 @@ export const adSpecs = {
             "right": 0.18
           },
           "recommended": true,
-          "sources": [
-            {
-              "url": "https://www.facebook.com/business/ads-guide/update/image/instagram-story",
-              "read_time": "2026-11-21T00:11:00Z"
-            },
-            {
-              "url": "https://www.facebook.com/business/help/980593475366490",
-              "read_time": "2026-11-21T00:11:52Z"
-            },
-            {
-              "url": "https://support.google.com/google-ads/answer/13547298?hl=en",
-              "read_time": "2026-11-21T00:18:24Z"
-            }
-          ]
+          "own": true,
+          "sources": []
         }
       }
     },
@@ -602,20 +558,8 @@ export const adSpecs = {
             "right": 0.18
           },
           "recommended": true,
-          "sources": [
-            {
-              "url": "https://www.facebook.com/business/ads-guide/update/image/instagram-story",
-              "read_time": "2026-11-21T00:11:00Z"
-            },
-            {
-              "url": "https://www.facebook.com/business/help/980593475366490",
-              "read_time": "2026-11-21T00:11:52Z"
-            },
-            {
-              "url": "https://support.google.com/google-ads/answer/13547298?hl=en",
-              "read_time": "2026-11-21T00:18:24Z"
-            }
-          ]
+          "own": true,
+          "sources": []
         }
       }
     },
@@ -663,12 +607,8 @@ export const adSpecs = {
             "right": 0.1
           },
           "recommended": true,
-          "sources": [
-            {
-              "url": "https://support.google.com/adspolicy/answer/10347108?hl=en",
-              "read_time": "2026-11-21T00:16:59Z"
-            }
-          ]
+          "own": true,
+          "sources": []
         }
       }
     },
@@ -716,12 +656,8 @@ export const adSpecs = {
             "right": 0.1
           },
           "recommended": true,
-          "sources": [
-            {
-              "url": "https://support.google.com/adspolicy/answer/10347108?hl=en",
-              "read_time": "2026-11-21T00:16:59Z"
-            }
-          ]
+          "own": true,
+          "sources": []
         }
       }
     },
@@ -769,12 +705,8 @@ export const adSpecs = {
             "right": 0.1
           },
           "recommended": true,
-          "sources": [
-            {
-              "url": "https://support.google.com/adspolicy/answer/10347108?hl=en",
-              "read_time": "2026-11-21T00:16:59Z"
-            }
-          ]
+          "own": true,
+          "sources": []
         }
       }
     },
@@ -822,12 +754,8 @@ export const adSpecs = {
             "right": 0.1
           },
           "recommended": true,
-          "sources": [
-            {
-              "url": "https://support.google.com/adspolicy/answer/10347108?hl=en",
-              "read_time": "2026-11-21T00:16:59Z"
-            }
-          ]
+          "own": true,
+          "sources": []
         }
       }
     },
