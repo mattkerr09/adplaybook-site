@@ -5,7 +5,6 @@ import argparse
 from hashlib import sha256
 import json
 from pathlib import Path
-import re
 from runpy import run_path
 import shutil
 import sys
@@ -15,8 +14,7 @@ from tempfile import TemporaryDirectory
 HERE = Path(__file__).resolve().parent
 FLIP = run_path(str(HERE / "flip.py"))
 SITE, REPO, EXAMPLE, PYTHON = (FLIP[key] for key in ("SITE", "REPO", "EXAMPLE", "PYTHON"))
-TOOLS = (*FLIP["TOOLS"], "test_site_quality.py", "build_checker.py", "build_ad_specs.py",
-         "check_live_urls.py", "live-sitemap.xml")
+TOOLS = (*FLIP["TOOLS"], "test_site_quality.py", "build_checker.py", "check_live_urls.py", "live-sitemap.xml")
 GATE = (
     ("node", "--test", "site-tools/tests/"),
     ("bash", "site-tools/check.sh", "site"),
@@ -24,39 +22,12 @@ GATE = (
     (*PYTHON, "site-tools/test_whole_site.py"),
     (*PYTHON, "site-tools/test_site_quality.py"),
     (*PYTHON, "site-tools/build_chrome.py", "--check"),
+    (*PYTHON, "site-tools/home/build_home.py", "--check"),
+    (*PYTHON, "site-tools/vs/build_vs.py", "--check"),
 )
-# Generated files the flip may change at this revision.
-ALLOWED_CHANGES = {
-    "site-config.js", "starter.js", "index.html", "buy/index.html", "download/index.html",
-    "pricing/index.html", "llms.txt", "sitemap.xml",
-    "vs/index.html", "vs/adcreative-ai/index.html", "vs/canva/index.html",
-    "vs/creatify/index.html", "vs/zeely/index.html",
-}
-KNOWN_RELEASE_GAPS = {
-    "/llms.txt has launch wording",
-    "/buy/ needs one checkout link tied to buy_url",
-    "/buy/ needs the Pro price",
-    "Home, Pricing or Free vs Pro needs a Buy link",
-    "/download/ needs exactly the two installer links from the values file",
-    "/download/ needs version",
-    "/download/ needs mac_size",
-    "/download/ needs windows_size",
-    "/download/ needs a visible time with the release_date",
-}
-KNOWN_GATE_FAILURES = {
-    "test_whole_site.py": {
-        "AdPlaybook facts match the launch pages": {
-            "site-config.js has a conflicting release flag",
-            *(f"{route} advertises a product offer or release date in JSON-LD"
-              for route in ("/", "/download/", "/pricing/")),
-        },
-    },
-    "test_site_quality.py": {
-        "Home hero media markup for release state": {"/: released home needs a product image, video or live tool"},
-        "Website hosts match Privacy": {"Privacy omits example.invalid"},
-        "No local or staging links": {"/buy/: 'https://kerr-affiliate-hub.kerrco.workers.dev/"
-                                      "buy/rehearsal-adplaybook?src=buy-page'"},
-    },
+CHANGED_ASSETS = {
+    "site-config.js", "starter.js", "llms.txt", "sitemap.xml",
+    "home/samples.mjs", "buy/page.mjs", "tools/ad-size-checker/page.mjs", "tools/ad-size-checker/browser.mjs",
 }
 
 
@@ -76,23 +47,15 @@ def stage_gate(source, work):
     return root
 
 
-def run_gate(root, *, rehearsal=False):
+def run_gate(root):
     ok = True
     for command in GATE:
         result = FLIP["run"](root.parent, command)
-        output = result.stdout + result.stderr
-        expected = KNOWN_GATE_FAILURES.get(Path(command[-1]).name, {}) if rehearsal else {}
-        failed_lines = [line for line in output.splitlines() if line.startswith("FAIL ")]
-        failures = {}
-        for line in failed_lines:
-            label, _, details = line[5:].partition(": ")
-            details = re.sub(r"(/[^ ]*: )line \d+: ", r"\1", details)
-            failures[label.split(" [", 1)[0]] = set(details.split(" | "))
-        passed = (result.returncode == 1 and failures == expected) if expected else result.returncode == 0
-        status = "known block" if passed and expected else "pass" if passed else "fail"
+        passed = result.returncode == 0
+        status = "pass" if passed else "fail"
         print(f"{status}: {' '.join(command)} exited {result.returncode}")
-        if expected or not passed:
-            print(output.rstrip() if not passed else "\n".join(failed_lines))
+        if not passed:
+            print((result.stdout + result.stderr).rstrip())
         ok &= passed
     return ok
 
@@ -135,6 +98,8 @@ def test_cli(work):
     result = flip(out, EXAMPLE)
     assert result.returncode == 2 and "sample address" in result.stderr, result.stderr
     assert not out.exists(), out
+    result = flip(SITE.parent / "release", EXAMPLE, "--rehearsal")
+    assert result.returncode == 2 and "outside the checkout" in result.stderr, result.stderr
 
     result = flip(SITE / "release", EXAMPLE, "--check")
     assert result.returncode == 2 and "outside" in result.stderr, result.stderr
@@ -150,34 +115,37 @@ def test_cli(work):
 
     output = work / "checked-only"
     result = flip(output, EXAMPLE, "--check")
-    assert result.returncode == 1, result.stdout + result.stderr
-    assert all(error in result.stderr for error in KNOWN_RELEASE_GAPS), result.stderr
+    assert result.returncode == 0, result.stdout + result.stderr
     assert not output.exists(), output
-    print("pass: CLI rejects missing values, placeholders, unsafe destinations and an incomplete flip")
+    output = work / "rehearsal"
+    result = flip(output, EXAMPLE, "--rehearsal")
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert output.is_dir(), output
+    print("pass: CLI rejects bad values and unsafe output paths, and builds with the example values")
+    return output
 
 
 def rehearse(work):
     before = hashes(SITE)
     try:
         values = FLIP["read_values"](EXAMPLE, allow_example=True)
-        root = stage_gate(SITE, work)
-        config = FLIP["build"](root, values)
+        cli = work / "cli"
+        cli.mkdir()
+        root = stage_gate(test_cli(cli), work)
+        config = run_path(str(root.parent / "site-tools/jsonld.py"))["load_config"](root / "site-config.js")
         after = hashes(root)
         assert before.keys() == after.keys(), before.keys() ^ after.keys()
-        changed = {name for name in after if before[name] != after[name]}
-        needed = {"site-config.js", "starter.js", "index.html", "buy/index.html", "download/index.html",
+        changed = {name for name in before if before[name] != after[name]}
+        needed = {"site-config.js", "starter.js", "index.html", "home/samples.mjs", "buy/index.html", "download/index.html",
                   "pricing/index.html", "llms.txt"}
-        assert needed <= changed <= ALLOWED_CHANGES, (needed - changed, changed - ALLOWED_CHANGES)
-        print(f"pass: only these files changed: {', '.join(sorted(changed))}")
+        assert needed <= changed, needed - changed
+        unexpected = {name for name in changed - CHANGED_ASSETS if not name.endswith(".html")}
+        assert not unexpected, unexpected
+        print(f"pass: updated {len(changed)} files on the copy")
         errors = check_copy(root, values, config)
-        static_gaps = [error for error in errors if error.endswith(" has launch wording")
-                       or " has launch wording: " in error]
-        assert set(errors) - set(static_gaps) == KNOWN_RELEASE_GAPS - {"/llms.txt has launch wording"}, errors
-        assert {"/", "/buy/", "/download/", "/support/", "/learn/pay-once-ai-ad-maker-windows/", "/llms.txt"} <= {
-            error.split(" has launch wording", 1)[0] for error in static_gaps
-        }, static_gaps
-        print(f"pass: offer, noindex and local links checked. Launch wording remains in {len(static_gaps)} files.")
-        assert run_gate(root, rehearsal=True)
+        assert not errors, errors
+        print("pass: checkout, installers, schema, noindex, local links and release copy")
+        assert run_gate(root)
 
         file = root / "buy/page.mjs"
         file.write_text(file.read_text(encoding="utf-8") + "\n// TODO: set checkout\n", encoding="utf-8")
@@ -185,9 +153,6 @@ def rehearse(work):
                    for error in FLIP["release_errors"](root, config, values))
         print("pass: a placeholder left in a copied script fails validation")
 
-        cli = work / "cli"
-        cli.mkdir()
-        test_cli(cli)
     finally:
         assert hashes(SITE) == before, "source site changed"
     print("pass: source site is byte for byte unchanged")

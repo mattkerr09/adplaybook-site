@@ -69,6 +69,7 @@ WINDOWS_VERSIONS = (
     "Windows 10 (version 1709 or later) or Windows 11, the versions Microsoft lists for the "
     "WebView2 Runtime that AdPlaybook needs. We are confirming AdPlaybook itself on a real Windows PC."
 )
+RELEASED_WINDOWS_VERSIONS = "Microsoft lists Windows 10 version 1709 or later and Windows 11 for the WebView2 Runtime."
 WINDOWS_VERSION = re.compile(r"\bWindows[\s®-]+(?:version\s+)?(?!(?:32|64)[ -]bit\b)"
                              r"['’]?(?:\d+|XP|Vista|NT|ME|Millennium|Server)\b", re.I)
 WEBVIEW_SOURCE = "https://learn.microsoft.com/en-us/microsoft-edge/webview2/"
@@ -306,7 +307,7 @@ def schema_objects(value, parent=None):
             yield from schema_objects(member, parent)
 
 
-def schema_facts(page):
+def schema_facts(page, config, released):
     for item in page.with_tag("script"):
         if item.attrs.get("type") != "application/ld+json":
             continue
@@ -317,7 +318,15 @@ def schema_facts(page):
             checker = (page.route == "/tools/ad-size-checker/" and parent
                        and parent.get("@type") == "WebApplication" and parent.get("name") == "Ad size checker"
                        and data == {"@type": "Offer", "price": "0", "priceCurrency": "USD"})
-            if (offer and not checker) or {"releaseDate", "availabilityStarts"} & data.keys():
+            app_offer = (released and page.route in {"/", "/download/", "/pricing/"}
+                         and parent and parent.get("@type") == "SoftwareApplication"
+                         and parent.get("name") == config["app"]["name"]
+                         and parent.get("softwareVersion") == config["app"].get("version")
+                         and data.get("@type") == "Offer" and data.get("priceCurrency") == "USD"
+                         and (data.get("name"), data.get("price")) in {
+                             ("Free", "0"), ("Pro", config["price"]["regular_amount"]),
+                         })
+            if (offer and not (checker or app_offer)) or {"releaseDate", "availabilityStarts"} & data.keys():
                 yield f"{page.route} advertises a product offer or release date in JSON-LD"
 
 
@@ -355,7 +364,7 @@ def count_value(value):
     return int(value) if value.isdecimal() else NUMBERS[value.casefold()]
 
 
-def fact_copy(route, fields):
+def fact_copy(route, fields, released):
     errors = []
     for value in fields:
         value = unescape(value)
@@ -384,7 +393,7 @@ def fact_copy(route, fields):
                     errors.append(f"{route} has a conflicting refund period: {sentence!r}")
             if re.search(r"\b(?:no refunds?|non[- ]?refundable)\b", sentence, re.I):
                 errors.append(f"{route} has conflicting refund terms: {sentence!r}")
-            if OUT_NOW.search(sentence) and (route in LAUNCH["LAUNCH_PAGES"] | {"/", "/llms.txt"}
+            if not released and OUT_NOW.search(sentence) and (route in LAUNCH["LAUNCH_PAGES"] | {"/", "/llms.txt"}
                                              or re.search(r"\b(?:adplaybook|pro|the app)\b", sentence, re.I)):
                 errors.append(f"{route} has a conflicting release claim: {sentence!r}")
             if WRONG_OS.search(sentence) or any(
@@ -406,10 +415,9 @@ def fact_copy(route, fields):
     return errors
 
 
-def facts(pages, llms):
-    cfg = run_path(str(TOOLS / "jsonld.py"))["load_config"](SITE / "site-config.js")
+def facts(pages, llms, cfg, released):
     expected = (
-        (cfg["app"]["released"] is False, "release flag"),
+        (isinstance(cfg["app"].get("released"), bool), "release flag"),
         (cfg["app"]["os"] == "macOS 14 or later on Apple silicon, Windows x64", "operating systems"),
         (cfg["price"]["regular"] == "$39" and cfg["price"]["regular_amount"] == "39"
          and cfg["price"]["regular_line"] == "$39 once" and not cfg["price"]["sale"], "price"),
@@ -431,14 +439,14 @@ def facts(pages, llms):
         try:
             errors.extend(fact_copy(page.route, [without_spans(page, prices), *public_fields(page),
                                                  *(item.attrs.get("href", "") for item in page.with_tag("a")
-                                                   if item.attrs.get("href", "").startswith("mailto:"))]))
-            errors.extend(schema_facts(page))
+                                                   if item.attrs.get("href", "").startswith("mailto:"))], released))
+            errors.extend(schema_facts(page, cfg, released))
         except json.JSONDecodeError:
             continue  # The wording check reports invalid JSON-LD.
         if page.route in {"/free-vs-pro/", "/pricing/", "/support/", "/thank-you/"}:
             if KEY_STEPS not in normalized(page.visible_copy):
                 errors.append(f"{page.route} needs the shared key instructions")
-    return errors + fact_copy("/llms.txt", [llms])
+    return errors + fact_copy("/llms.txt", [llms], released)
 
 
 def requirement_copy(route, fields, *, support_answer=False):
@@ -462,8 +470,9 @@ def requirement_copy(route, fields, *, support_answer=False):
     return errors
 
 
-def system_requirements(pages, llms):
+def system_requirements(pages, llms, released):
     errors = requirement_copy("/llms.txt", [llms])
+    windows_versions = RELEASED_WINDOWS_VERSIONS if released else WINDOWS_VERSIONS
     for page in pages:
         if page.route == "/download/" and any(
             name not in normalized(page.visible_copy) for name in ("Apple silicon", "macOS 14", "WebView2")
@@ -472,7 +481,7 @@ def system_requirements(pages, llms):
         windows_rows = 0
         for row, _, _ in page.requirement_rows:
             copy = normalized(row.value)
-            before, claim, after = copy.partition(WINDOWS_VERSIONS)
+            before, claim, after = copy.partition(windows_versions)
             if row.attrs.get("id") == "windows-requirements" and claim and (
                 not before or before.endswith(". ")
             ) and (not after or after.startswith(" ")):
@@ -559,6 +568,8 @@ def main():
     links, edges = links_and_edges(pages)
     words, exemptions = wording(pages, llms)
     quote_note = ", ".join(exemptions) if exemptions else "no rival quotes rendered"
+    config = run_path(str(TOOLS / "jsonld.py"))["load_config"](SITE / "site-config.js")
+    released = config["app"].get("released") is True
     checks = [
         ("All 58 live paths exist under site/", live_paths(pages)),
         ("Every page uses the generated header and footer", chrome()),
@@ -568,8 +579,8 @@ def main():
         ("llms.txt lists every section and robots.txt allows crawling", crawl_sections(pages, llms)),
         ("Unique titles, descriptions and canonicals with one H1 per page", metadata(pages)),
         (f"Visible text, metadata, alt text and JSON-LD meet the wording rules ({quote_note})", words),
-        ("AdPlaybook facts match the launch pages", facts(pages, llms)),
-        ("System requirements use only the supported facts and placements", system_requirements(pages, llms)),
+        ("AdPlaybook facts match the release state", facts(pages, llms, config, released)),
+        ("System requirements use only the supported facts and placements", system_requirements(pages, llms, released)),
         ("No local paths, evidence file names or placeholders", clean_files()),
         ("Images have alt text and positive dimensions", images(pages)),
         ("Scripts and stylesheets use approved origins", remote_loads(pages)),

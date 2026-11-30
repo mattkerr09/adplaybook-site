@@ -8,6 +8,8 @@ const html = readFileSync(new URL("index.html", folder), "utf8");
 const script = readFileSync(new URL("page.mjs", folder), "utf8");
 const formats = readFileSync(new URL("checker.mjs", folder), "utf8");
 const browser = readFileSync(new URL("browser.mjs", folder), "utf8");
+const configScript = readFileSync(new URL("../../site/site-config.js", import.meta.url), "utf8");
+const config = JSON.parse(configScript.split("/* config:begin */")[1].split("/* config:end */")[0]);
 const origin = "https://adplaybook.app";
 const sources = new Set([...adSpecs.pictures, ...adSpecs.videos].flatMap(row =>
   Object.values(row.rules).flatMap(rule => rule.sources.map(source => source.url))));
@@ -17,9 +19,14 @@ test("the file picker stays outside the email form and browser file handling has
   assert.doesNotMatch(html + script + formats + browser, /\bfetch\s*\(|\b(?:XMLHttpRequest|sendBeacon|WebSocket|localStorage|sessionStorage|indexedDB)\b/);
   assert.match(html, /<script type="module" src="\.\/browser\.mjs">/);
   const forms = [...html.matchAll(/<form\b[^>]*>([\s\S]*?)<\/form>/gi)];
-  assert.equal(forms.length, 1);
-  assert.match(forms[0][0], /id="sub-form"/);
-  assert.doesNotMatch(forms[0][0], /multipart\/form-data|type="file"|\baction=/i);
+  if (config.app.released) {
+    assert.equal(forms.length, 0);
+    assert.doesNotMatch(browser, /element\("sub-form"\)/);
+  } else {
+    assert.equal(forms.length, 1);
+    assert.match(forms[0][0], /id="sub-form"/);
+    assert.doesNotMatch(forms[0][0], /multipart\/form-data|type="file"|\baction=/i);
+  }
   assert.match(html, /<input id="ad-file" type="file"/);
 });
 
@@ -57,6 +64,8 @@ test("the tool navigation only links to the Ad size checker", () => {
   assert.equal([...header.matchAll(/href="\/tools\/ad-size-checker\/" aria-current="page"/g)].length, 2);
 });
 
-test("the signup names the supported export sizes", () => {
-  assert.match(html, /will make ads in the sizes marked AdPlaybook export size/);
+test("the download or signup names the supported export sizes", () => {
+  assert.match(html, config.app.released
+    ? /rows marked AdPlaybook export size[\s\S]*?href="\/download\/">Download AdPlaybook/
+    : /will make ads in the sizes marked AdPlaybook export size/);
 });

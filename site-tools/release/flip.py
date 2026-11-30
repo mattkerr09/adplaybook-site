@@ -12,7 +12,7 @@ import shutil
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
-from urllib.parse import parse_qs, unquote, urlsplit
+from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree
 
 
@@ -32,7 +32,9 @@ CONFIG_FIELDS = {
 }
 TOOLS = (
     "check.sh", "jsonld.py", "sitemap.py", "build_chrome.py", "build_buy.mjs",
-    "home/build_home.py", "vs/build_vs.py", "vs/page.html", "vs/rivals.json",
+    "build_ad_specs.py", "home/build_home.py", "home/picture-size.mjs",
+    "release/buy.mjs", "release/site_copy.py", "release/values.example.json",
+    "vs/build_vs.py", "vs/page.html", "vs/rivals.json",
     "test_launch_pages.py", "test_whole_site.py",
 )
 PYTHON = (sys.executable, "-I")
@@ -138,18 +140,25 @@ def build(root, values):
     config_file = root / "site-config.js"
     kit = run_path(str(work / "site-tools/jsonld.py"))
     config = kit["load_config"](config_file)
+    if config["app"].get("released") is not False:
+        raise ValueError("The source site must have its release flag set to false.")
     config["app"]["released"] = True
+    signup_endpoint = config["signup"]["endpoint"]
+    config["signup"]["endpoint"] = ""
     for key, (section, field) in CONFIG_FIELDS.items():
         config.setdefault(section, {})[field] = values[key]
     before, begin, data = config_file.read_text(encoding="utf-8").partition("/* config:begin */")
     _, end, after = data.partition("/* config:end */")
     config_file.write_text(before + begin + " " + json.dumps(config, indent=2, ensure_ascii=False) + " " + end + after,
                            encoding="utf-8")
+    copy = run_path(str(work / "site-tools/release/site_copy.py"))
+    copy["build"](root, config, signup_endpoint)
     for command in (
         (*PYTHON, "site-tools/build_chrome.py"),
         ("node", "site-tools/build_buy.mjs"),
         (*PYTHON, "site-tools/home/build_home.py"),
         (*PYTHON, "site-tools/vs/build_vs.py"),
+        (*PYTHON, "site-tools/build_ad_specs.py", "--browser-only"),
         (*PYTHON, "site-tools/jsonld.py", "site"),
         (*PYTHON, "site-tools/sitemap.py", "site", "--base", config["site"]["url"]),
     ):
@@ -222,15 +231,6 @@ def output_placeholders(root, values):
             yield f"{path.relative_to(root)}:{line} has a placeholder"
 
 
-def hub_target(url, config, kind):
-    expected = f"{config['hub']['base']}/{kind}/{config['hub']['slug']}"
-    destination, _, query = url.partition("?")
-    fields = parse_qs(query)
-    if destination == expected and len(fields.get("src", [])) == 1 and len(fields.get("to", [])) == 1:
-        return fields["to"][0]
-    return url
-
-
 def release_errors(root, config, values):
     whole = run_path(str(root.parent / "site-tools/test_whole_site.py"))
     pages = {page.route: page for page in (whole["Page"](file) for file in sorted(root.rglob("*.html")))}
@@ -241,6 +241,8 @@ def release_errors(root, config, values):
         words = sorted({match[0].lower() for match in matches})
         if words:
             yield f"{route} has launch wording: {', '.join(words)}"
+        if any(item.attrs.get("id") == "sub-form" for item in page.with_tag("form")):
+            yield f"{route} still has the launch signup form"
     if RELEASE_WORDS.search(llms):
         yield "/llms.txt has launch wording"
     for route in ("/buy/", "/thank-you/"):
@@ -250,7 +252,7 @@ def release_errors(root, config, values):
     buy = pages["/buy/"]
     _, _, block = buy.path.read_text(encoding="utf-8").partition("<!-- buy:begin -->")
     block, _, _ = block.partition("<!-- buy:end -->")
-    checkout = [hub_target(unescape(url), config, "buy") for url in re.findall(r'\bhref="([^"]*)"', block)]
+    checkout = [unescape(url) for url in re.findall(r'\bhref="([^"]*)"', block)]
     if checkout != [values["buy_url"]]:
         yield "/buy/ needs one checkout link tied to buy_url"
     price = config["price"]["regular_line"]
@@ -262,7 +264,7 @@ def release_errors(root, config, values):
                for route in ("/", "/pricing/", "/free-vs-pro/") for item in pages[route].with_tag("a")):
         yield "Home, Pricing or Free vs Pro needs a Buy link"
     download = pages["/download/"]
-    urls = [hub_target(item.attrs["href"], config, "dl") for item in download.with_tag("a") if "href" in item.attrs]
+    urls = [item.attrs["href"] for item in download.with_tag("a") if "href" in item.attrs]
     expected = {values["mac_url"], values["windows_url"]}
     installer = whole["LAUNCH"]["INSTALLER"]
     if ({url for url in urls if url in expected or installer.search(urlsplit(url).path)} != expected
@@ -293,6 +295,7 @@ def main():
     parser.add_argument("--out", required=True, type=Path, help="new or empty output folder")
     parser.add_argument("--values", required=True, type=Path, help="public release values in JSON")
     parser.add_argument("--check", action="store_true", help="build and check in a temp folder only")
+    parser.add_argument("--rehearsal", action="store_true", help="write a test copy with the example values")
     args = parser.parse_args()
     try:
         source, out = args.src.resolve(), args.out.resolve()
@@ -300,7 +303,12 @@ def main():
             raise ValueError("Output must be outside the source and the checkout's site folder.")
         if args.out.is_symlink() or (out.exists() and (not out.is_dir() or any(out.iterdir()))):
             raise ValueError("Output must be a new or empty folder.")
-        values = read_values(args.values, allow_example=args.check)
+        values = read_values(args.values, allow_example=args.check or args.rehearsal)
+        if args.rehearsal:
+            if values != read_values(EXAMPLE, allow_example=True):
+                raise ValueError("A rehearsal needs exactly the example values.")
+            if out.is_relative_to(REPO):
+                raise ValueError("A rehearsal output must be outside the checkout.")
     except (ValueError, OSError) as error:
         parser.error(f"{error}\nRequired values: {', '.join(CONFIG_FIELDS)}")
 

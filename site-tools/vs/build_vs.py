@@ -26,17 +26,17 @@ RIVAL_INTROS = {
 }
 SCOPE = """  <h2>About these plan guides</h2>
   <p>We read the listed plans and prices on the dates shown.</p>"""
-ADPLAYBOOK_PLANS = f"""  <h2 id="adplaybook-plans">AdPlaybook plans</h2>
+ADPLAYBOOK_PLANS = """  <h2 id="adplaybook-plans">AdPlaybook plans</h2>
   <div class="tbl-wrap">
     <table aria-labelledby="adplaybook-plans">
       <thead><tr><th scope="col">Plan</th><th scope="col">Price</th><th scope="col">What you get</th></tr></thead>
       <tbody>
         <tr><th scope="row">Free</th><td>Free</td><td>Make picture and motion ads from your website and product photos. See where each line of ad text came from on your site.</td></tr>
-        <tr><th scope="row">Pro</th><td>{PRO_PRICE}</td><td>One Pro key covers up to 3 computers at a time.</td></tr>
+        <tr><th scope="row">Pro</th><td>{price}</td><td>One Pro key covers up to 3 computers at a time.</td></tr>
       </tbody>
     </table>
   </div>
-  <p><a class="btn btn-primary" href="/download/#sub-form">Email me at launch</a></p>"""
+  <p><a class="btn btn-primary" href="{href}">{label}</a></p>"""
 
 
 def read_day(rival):
@@ -59,7 +59,7 @@ def index_content(rivals):
 {SCOPE}"""
 
 
-def rival_content(rival, day, faq, intro):
+def rival_content(rival, day, faq, intro, adplaybook_plans):
     name = escape(rival["name"])
     url = escape(rival["pricing_url"])
     plans = rival["plans"]
@@ -92,7 +92,7 @@ def rival_content(rival, day, faq, intro):
       </tbody>
     </table>
   </div>{sale_note}
-{ADPLAYBOOK_PLANS}
+{adplaybook_plans}
   <h2>Questions</h2>
   <div class="faq">
 {faq_rows}
@@ -103,6 +103,11 @@ def render_pages(rivals, dates):
     template = Template((HERE / "page.html").read_text(encoding="utf-8"))
     kit = run_path(str(HERE.parent / "jsonld.py"))
     config = kit["load_config"](SITE / "site-config.js")
+    released = config["app"].get("released") is True
+    href, label = (("/download/", "Download AdPlaybook") if released
+                   else ("/download/#sub-form", "Email me at launch"))
+    price = config["price"]["regular_line"] if released else PRO_PRICE
+    adplaybook_plans = ADPLAYBOOK_PLANS.format(price=escape(price), href=href, label=label)
 
     def render(title, description, canonical, day, content, faq=()):
         # The kit stamps the page graph. This builder owns the separate FAQ block.
@@ -145,15 +150,16 @@ def render_pages(rivals, dates):
         faq = (
             (f"Where did you read the {name} prices?",
              f"We read them on the {name} pricing page on {display_day(day)}."),
-            ("Will I need a subscription for AdPlaybook Pro?",
-             f"No. AdPlaybook Pro will cost {PRO_PRICE}."),
+            ("Do I need a subscription for AdPlaybook Pro?" if released else "Will I need a subscription for AdPlaybook Pro?",
+             "Pro is a one-time purchase." if released else f"No. AdPlaybook Pro will cost {PRO_PRICE}."),
             ("Can I get AdPlaybook now?",
-             "AdPlaybook is still in development. You can sign up for an email when it is ready."),
+             ("Yes. Get AdPlaybook for Mac with Apple silicon or Windows x64 from the Download page."
+              if released else "AdPlaybook is still in development. You can sign up for an email when it is ready.")),
         )
         yield f"vs/{slug}/index.html", render(
             f"{name} and AdPlaybook | Plan details",
             f"See the plans we read on the {name} pricing page and when we read them. Find out what comes with AdPlaybook Free and Pro.",
-            BASE + slug + "/", day, rival_content(rival, day, faq, RIVAL_INTROS[slug]), faq,
+            BASE + slug + "/", day, rival_content(rival, day, faq, RIVAL_INTROS[slug], adplaybook_plans), faq,
         )
 
 

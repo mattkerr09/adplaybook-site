@@ -8,10 +8,17 @@ From the root of the reviewed checkout, run the test with the fake values.
 python3 -I site-tools/release/test_release_flip.py
 ```
 
-The test builds in a temp folder and runs the site gate there. It reports the
-known release gaps and fails if another check breaks. The rehearsal passes
-when it finds the expected gaps and proves that `site/` stayed byte for byte
-the same. The flip command stops before it leaves a folder ready to deploy.
+The test builds a release copy in a temp folder and runs the full gate on
+it. It also checks that every file in `site/` stayed byte for byte the same.
+To keep a copy for review, run these commands. The links in this copy use
+`example.invalid`.
+
+```sh
+rehearsal_work=$(mktemp -d) &&
+  python3 -I site-tools/release/flip.py --src site \
+    --out "$rehearsal_work/site" --values site-tools/release/values.example.json --rehearsal &&
+  python3 -I site-tools/release/test_release_flip.py --root "$rehearsal_work/site"
+```
 
 ## Release day
 
@@ -26,8 +33,8 @@ the same. The flip command stops before it leaves a folder ready to deploy.
 
    | Key | Where to get it |
    | --- | --- |
-   | `buy_url` | Copy the public checkout link for AdPlaybook Pro from the Dodo product page. |
-   | `hub_slug` | Copy the product slug from the affiliate hub. It is the part after `/buy/` in the hub link. Check that the hub sends buyers to the Dodo product. |
+   | `buy_url` | Copy the public checkout link for AdPlaybook Pro from the Dodo product page. Check that Dodo returns buyers to `https://adplaybook.app/thank-you/`. |
+   | `hub_slug` | Copy the AdPlaybook product slug used in the affiliate hub config. Checkout and both installers use the direct links from this file. |
    | `mac_url` | Copy the direct link to the Apple silicon installer from the GitHub release. |
    | `windows_url` | Copy the direct link to the Windows x64 installer from the same release. |
    | `mac_size` | Copy the size of the Mac installer from the GitHub release. Include the unit, such as MB. |

@@ -472,7 +472,18 @@ def check_head(page):
     return errors
 
 
-def check_links(page, support_addresses):
+def rehearsal_links(config):
+    if config["app"].get("released") is not True:
+        return {}
+    example = json.loads((TOOLS / "release/values.example.json").read_text(encoding="utf-8"))
+    buy = config.get("checkout", {}).get("url")
+    mac, win = (config["downloads"].get(key) for key in ("mac", "win"))
+    if (buy, mac, win) != (example["buy_url"], example["mac_url"], example["windows_url"]):
+        return {}
+    return {"/buy/": {buy}, "/download/": {mac, win}}
+
+
+def check_links(page, support_addresses, sample_links):
     errors = {name: [] for name in ("HTTPS links", "Safe external links and new tabs",
                                      "No local or staging links", "Support mailto")}
     editorial, company_links = [], 0
@@ -487,10 +498,12 @@ def check_links(page, support_addresses):
         if url.scheme == "http":
             errors["HTTPS links"].append(label)
         host = url.hostname or ""
-        if LOCAL_PATH.search(unquote(value)) or url.scheme == "file" or (
-            url.scheme in {"http", "https"} and (PRIVATE_HOST.search(host) or "." not in host
-                or re.fullmatch(r"[\d.]+", host) or ":" in host or host.endswith((".pages.dev", ".github.io")))
-        ):
+        rehearsal = item.tag == "a" and key == "href" and value in sample_links
+        private_web_address = url.scheme in {"http", "https"} and (
+            PRIVATE_HOST.search(host) or "." not in host or re.fullmatch(r"[\d.]+", host)
+            or ":" in host or host.endswith((".pages.dev", ".github.io"))
+        )
+        if LOCAL_PATH.search(unquote(value)) or url.scheme == "file" or (private_web_address and not rehearsal):
             errors["No local or staging links"].append(label)
         if url.scheme == "mailto" and unquote(url.path).lower() not in support_addresses:
             errors["Support mailto"].append(label)
@@ -513,13 +526,16 @@ def url_hosts(text):
     return {urlsplit(match[0]).hostname for match in HTTP_URL.finditer(text)}
 
 
-def privacy(pages):
+def privacy(pages, config):
     # Citations and ordinary links are only opened if the reader chooses to follow them.
     # The config's hub and signup URLs are inputs to site code that can make requests.
-    config = LOAD_CONFIG(SITE / "site-config.js")
     navigation = {("site", "logo"), ("org", "url"), ("person", "url"),
                   ("downloads", "mac"), ("downloads", "win"), ("store", "url"),
-                  ("cost_compare", "source_url")}
+                  ("cost_compare", "source_url"), ("checkout", "url")}
+    if config["app"].get("released") is True and not any(
+        "data-found-box" in item.attrs for page in pages for item in page.elements
+    ):
+        navigation.add(("hub", "base"))
     used = set()
     for section, fields in config.items():
         if isinstance(fields, dict):
@@ -729,7 +745,9 @@ def main():
     addresses = {"support@adplaybook.app"}
     if contact:
         addresses |= set(re.findall(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+", "".join(contact.main_text).lower()))
-    released = LOAD_CONFIG(SITE / "site-config.js")["app"]["released"] is True
+    config = LOAD_CONFIG(SITE / "site-config.js")
+    released = config["app"].get("released") is True
+    sample_links = rehearsal_links(config)
     for page in pages:
         css, css_errors = page_css(page)
         rules = [rule for text, _ in css for rule in css_rules(CSS_COMMENT.sub("", text))]
@@ -740,7 +758,8 @@ def main():
                              "Heading order", "Form control labels", "Image alt and dimensions", "Link text",
                              "Table headers and scope", "No positive tabindex", "Visible focus style",
                              "Reduced motion"), ()),
-            **access, **check_weight(page, css, css_errors), **check_head(page), **check_links(page, addresses),
+            **access, **check_weight(page, css, css_errors), **check_head(page),
+            **check_links(page, addresses, sample_links.get(page.route, ())),
         }
         counts = Counter(normal(item.value).casefold() for item in page.with_tag("p") if normal(item.value))
         checks["No repeated paragraphs"] = [repr(value) for value, count in counts.items() if count > 1]
@@ -773,14 +792,14 @@ def main():
     images, image_errors, fonts, font_errors = file_checks()
     report("Image file weight", f"{images} files across {len(pages)} pages", image_errors)
     report("Font formats on disk", f"{fonts} files across {len(pages)} pages", font_errors)
-    report("Website hosts match Privacy", f"{len(pages)} pages and all site scripts", privacy(pages))
+    report("Website hosts match Privacy", f"{len(pages)} pages and all site scripts", privacy(pages, config))
     report("Contact lists at most one other mail address", "1 page",
            ["need the Contact page and at most one other address"] if contact is None or len(addresses) > 2 else [])
     report("Main text shingle overlap at most 0.5", f"{len(pages)} pages", near_duplicates(pages))
     llms = (SITE / "llms.txt").read_text(encoding="utf-8")
     report("Sitemap, robots.txt and llms.txt match built routes", f"{len(pages)} pages",
            WHOLE["crawl_files"](pages) + WHOLE["crawl_sections"](pages, llms))
-    report("llms.txt includes launch FAQs and dated plan guides", "1 file", llms_content(llms, home_faq))
+    report("llms.txt includes Home FAQs and dated plan guides", "1 file", llms_content(llms, home_faq))
     report("Copy checker limits match saved data", "1 page", derived_file_check("build_checker.py"))
     report("Size checker script is up to date", "1 page", derived_file_check("build_ad_specs.py", "--browser-only"))
     missing = LAUNCH_ROUTES - grades.keys()

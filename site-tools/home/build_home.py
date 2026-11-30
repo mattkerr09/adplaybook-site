@@ -40,11 +40,19 @@ def replace_block(page, name, content):
 
 def hero_action(released, download):
     if released:
-        return (
-            '      <div class="cta">\n'
-            '        <a class="btn btn-primary" href="/download/">Download AdPlaybook</a>\n'
-            '      </div>'
-        )
+        return """      <div class="cta">
+        <a class="btn btn-primary" href="/download/">Download AdPlaybook</a>
+      </div>
+      <section class="hero-check" aria-labelledby="picture-size-title">
+        <h2 id="picture-size-title">Check a picture’s size</h2>
+        <div id="picture-size-picker" hidden>
+          <label for="picture-size-file">Choose a picture</label>
+          <input id="picture-size-file" type="file" accept="image/png,image/jpeg,image/webp,image/gif" aria-describedby="picture-size-privacy">
+        </div>
+        <p class="hero-check-privacy" id="picture-size-privacy">Your picture stays on this device.</p>
+        <p id="picture-size-result" role="status" aria-atomic="true"></p>
+        <a href="/tools/ad-size-checker/">See ad sizes by platform</a>
+      </section>"""
     match = re.search(
         r'^[ \t]*<form\b[^>]*\bid="sub-form"[^>]*>.*?</form>\s*<noscript>.*?</noscript>',
         download, re.M | re.S,
@@ -129,6 +137,18 @@ def schema(page, config, values):
     return KIT["schema_scripts"](KIT["graph"]("home", config, values, reader))
 
 
+def released_copy(page):
+    return (page.replace("AdPlaybook will make picture ads and short videos on your computer. It is still in development.",
+                         "AdPlaybook makes picture ads and short videos on your computer.")
+            .replace('Pro will cost <span data-cfg="price.regular_line">$39 once</span>.</p>',
+                     'Pro costs <span data-cfg="price.regular_line">$39 once</span>.</p>\n'
+                     '          <p><a class="btn btn-primary" href="/buy/?src=home">Buy Pro</a></p>', 1)
+            .replace("<summary>How much will Pro cost?</summary>", "<summary>Do I pay for Pro every month?</summary>")
+            .replace('<p>AdPlaybook Pro will cost <span data-cfg="price.regular_line">$39 once</span>.</p>',
+                     '<p>Pro is a one-time purchase. <a href="/pricing/">See the price and refund terms</a>.</p>')
+            .replace("img-src 'self';", "img-src 'self' blob:;"))
+
+
 def build(page, config, specs, download):
     released = config["app"].get("released") is True
     values = KIT["Values"](config, datetime.now(timezone.utc))
@@ -139,6 +159,8 @@ def build(page, config, specs, download):
                          '<a href="/download/#what-you-need">See what you need</a>.</p>')
     page = replace_block(page, "hero-action", hero_action(released, download))
     page = replace_block(page, "final-action", final_action(released))
+    if released:
+        page = released_copy(page)
     lengths = as_list([str(length) for length in specs["exportLengths"]])
     page = replace_block(page, "video-lengths",
                          f'        <p class="lede" id="home-video-lengths">Video lengths are {escape(lengths)} seconds. '
@@ -157,6 +179,16 @@ def main():
         config = KIT["load_config"](SITE / "site-config.js")
         download = (SITE / "download/index.html").read_text(encoding="utf-8")
         rebuilt = build(page, config, load_specs(), download)
+        if config["app"].get("released") is True:
+            tool = (Path(__file__).with_name("picture-size.mjs")).read_text(encoding="utf-8")
+            script = SITE / "home/samples.mjs"
+            source = script.read_text(encoding="utf-8")
+            marker = "\n/* Home picture size */\n"
+            updated = source.partition(marker)[0] + marker + tool
+            if source != updated:
+                if args.check:
+                    raise ValueError("site/home/samples.mjs is out of date. Run python3 -I site-tools/home/build_home.py.")
+                KIT["write_pages"]([(script, updated)])
         if page == rebuilt:
             print("site/index.html is up to date.")
         elif args.check:
