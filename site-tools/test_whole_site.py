@@ -64,6 +64,26 @@ OUT_NOW = re.compile(r"\b(?:available\s+now|now\s+available|already\s+(?:out|rel
                      r"download\s+(?:the\s+app|AdPlaybook)\s+now|buy\s+(?:AdPlaybook\s+)?Pro\s+now)\b", re.I)
 WRONG_OS = re.compile(r"\b(?:Mac[- ]only|Windows[- ]only|(?:supports?|available (?:on|for)|runs? on)"
                       r"\s+(?:Linux|Android|iOS|Chromebooks?)|Windows\s+(?:x86|arm64))\b", re.I)
+REQUIREMENT_SECTIONS = {"/download/": "what-you-need", "/support/": "system-requirements"}
+WINDOWS_VERSIONS = (
+    "Windows 10 (version 1709 or later) or Windows 11, the versions Microsoft lists for the "
+    "WebView2 Runtime that AdPlaybook needs. We are confirming AdPlaybook itself on a real Windows PC."
+)
+WINDOWS_VERSION = re.compile(r"\bWindows[\s®-]+(?:version\s+)?(?!(?:32|64)[ -]bit\b)"
+                             r"['’]?(?:\d+|XP|Vista|NT|ME|Millennium|Server)\b", re.I)
+WEBVIEW_SOURCE = "https://learn.microsoft.com/en-us/microsoft-edge/webview2/"
+WEBVIEW_CITATION = "Microsoft's list, read 30 November 2026"
+MODEL_SIZE = re.compile(r"\b1[.,]8\d*\s*(?:GB|gigabytes?)\b", re.I)
+MAC_SIZE = re.compile(r"\b36[03]\s*(?:MB|megabytes?)\b", re.I)
+MEMORY = r"\b(?:RAM|memory|VRAM)\b"
+MEMORY_AMOUNT = r"\b\d+(?:[.,]\d+)?\s*(?:[kmg]i?b|kilobytes?|megabytes?|gigabytes?)\b"
+MEMORY_FIGURE = re.compile(rf"{MEMORY}.{{0,40}}{MEMORY_AMOUNT}|{MEMORY_AMOUNT}.{{0,40}}{MEMORY}", re.I)
+SPEED_FIGURE = re.compile(
+    rf"\b{COUNT}(?:\.\d+)?\s*(?:[kmg]hz|fps|tokens (?:per second|/s))\b"
+    rf"|\b{COUNT}(?:\.\d+)?\s*[x×]\s+(?:faster|slower)\b"
+    rf"|\b(?:in|within|under|takes?)\s+(?:(?:about|only|less than)\s+)?{COUNT}(?:\.\d+)?"
+    r"\s*(?:ms|milliseconds?|seconds?|secs?|minutes?|mins?|hours?)\b", re.I
+)
 REMOTE_IMPORT = re.compile(
     r"""(?:@import\s*(?:url\(\s*)?['"]?|\b(?:import|export)\s*(?:\(\s*|[^;'"]*?\bfrom\s*)?['"])"""
     r"""((?:https?:)?//[^\s"'()]+)""", re.I
@@ -78,6 +98,8 @@ class Page(LAUNCH["Page"]):
     def __init__(self, path):
         self.quote_spans = []
         self.price_spans = []
+        self.requirement_rows = []
+        self.requirement_links = []
         self.marked = []
         super().__init__(path)
         self.ids = {item.attrs["id"] for item in self.elements if "id" in item.attrs}
@@ -88,11 +110,17 @@ class Page(LAUNCH["Page"]):
         item = self.elements[-1]
         if tag == "q" or (tag == "td" and "data-rival-price" in item.attrs):
             self.marked.append((item, len(self.copy)))
+        section_id = REQUIREMENT_SECTIONS.get(self.route)
+        if tag in {"dd", "a"} and section_id and any(el.attrs.get("id") == section_id for el in self.open):
+            if tag == "dd":
+                self.marked.append((item, len(self.copy)))
+            elif self.marked and self.marked[-1][0].tag == "dd":
+                self.requirement_links.append((self.marked[-1][0], item))
 
     def handle_endtag(self, tag):
         if self.marked and self.open and self.open[-1] is self.marked[-1][0] and tag == self.open[-1].tag:
             item, start = self.marked.pop()
-            spans = self.quote_spans if tag == "q" else self.price_spans
+            spans = {"q": self.quote_spans, "td": self.price_spans, "dd": self.requirement_rows}[tag]
             spans.append((item, start, len(self.copy)))
         super().handle_endtag(tag)
 
@@ -382,7 +410,7 @@ def facts(pages, llms):
     cfg = run_path(str(TOOLS / "jsonld.py"))["load_config"](SITE / "site-config.js")
     expected = (
         (cfg["app"]["released"] is False, "release flag"),
-        (cfg["app"]["os"] == "macOS, Windows", "operating systems"),
+        (cfg["app"]["os"] == "macOS 14 or later on Apple silicon, Windows x64", "operating systems"),
         (cfg["price"]["regular"] == "$39" and cfg["price"]["regular_amount"] == "39"
          and cfg["price"]["regular_line"] == "$39 once" and not cfg["price"]["sale"], "price"),
         (cfg["price"]["refund_days"] == "30", "refund period"),
@@ -411,6 +439,60 @@ def facts(pages, llms):
             if KEY_STEPS not in normalized(page.visible_copy):
                 errors.append(f"{page.route} needs the shared key instructions")
     return errors + fact_copy("/llms.txt", [llms])
+
+
+def requirement_copy(route, fields, *, support_answer=False):
+    errors = []
+    for value in fields:
+        for block in unescape(value).split("\0"):
+            for sentence in re.split(r"(?<=[.!?])\s+", normalized(block)):
+                if WINDOWS_VERSION.search(sentence):
+                    errors.append(f"{route} names a Windows version outside the cited wording: {sentence!r}")
+                if re.search(r"\bIntel\b", sentence, re.I) and sentence != "There is no Intel build.":
+                    errors.append(f"{route} has a conflicting Intel statement: {sentence!r}")
+                if (MAC_SIZE.search(sentence) and route != "/download/") or (
+                    MODEL_SIZE.search(sentence) and route != "/download/" and not support_answer
+                ):
+                    errors.append(f"{route} gives a download size outside the requirements: {sentence!r}")
+                if MEMORY_FIGURE.search(sentence) or (SPEED_FIGURE.search(sentence) and (
+                    route in LAUNCH["LAUNCH_PAGES"] | {"/", "/llms.txt"}
+                    or re.search(r"\b(?:AdPlaybook|the app)\b", sentence, re.I)
+                )):
+                    errors.append(f"{route} gives an unmeasured memory or speed figure: {sentence!r}")
+    return errors
+
+
+def system_requirements(pages, llms):
+    errors = requirement_copy("/llms.txt", [llms])
+    for page in pages:
+        if page.route == "/download/" and any(
+            name not in normalized(page.visible_copy) for name in ("Apple silicon", "macOS 14", "WebView2")
+        ):
+            errors.append("/download/ needs Apple silicon, macOS 14 and WebView2")
+        windows_rows = 0
+        for row, _, _ in page.requirement_rows:
+            copy = normalized(row.value)
+            before, claim, after = copy.partition(WINDOWS_VERSIONS)
+            if row.attrs.get("id") == "windows-requirements" and claim and (
+                not before or before.endswith(". ")
+            ) and (not after or after.startswith(" ")):
+                windows_rows += 1
+                if not any(parent is row and normalized(link.value) == WEBVIEW_CITATION
+                           and link.attrs.get("href") == WEBVIEW_SOURCE
+                           and "noopener" in link.attrs.get("rel", "").split()
+                           for parent, link in page.requirement_links):
+                    errors.append(f"{page.route} needs the dated Microsoft link in the Windows row")
+                copy = before + after
+            errors.extend(requirement_copy(page.route, [copy], support_answer=page.route == "/support/"))
+        if page.route in REQUIREMENT_SECTIONS and windows_rows != 1:
+            errors.append(f"{page.route} needs one Windows row with the approved wording")
+        fields = [without_spans(page, page.requirement_rows)]
+        try:
+            fields.extend(public_fields(page))
+        except json.JSONDecodeError:
+            pass  # The wording check reports invalid JSON-LD.
+        errors.extend(requirement_copy(page.route, fields))
+    return errors
 
 
 def clean_files():
@@ -487,6 +569,7 @@ def main():
         ("Unique titles, descriptions and canonicals with one H1 per page", metadata(pages)),
         (f"Visible text, metadata, alt text and JSON-LD meet the wording rules ({quote_note})", words),
         ("AdPlaybook facts match the launch pages", facts(pages, llms)),
+        ("System requirements use only the supported facts and placements", system_requirements(pages, llms)),
         ("No local paths, evidence file names or placeholders", clean_files()),
         ("Images have alt text and positive dimensions", images(pages)),
         ("Scripts and stylesheets use approved origins", remote_loads(pages)),

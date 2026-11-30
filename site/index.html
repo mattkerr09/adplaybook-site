@@ -47,7 +47,10 @@
 {"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://adplaybook.app/#person","name":"Matthew Kerr","url":"https://adplaybook.app/about/","worksFor":{"@id":"https://adplaybook.app/#org"},"homeLocation":{"@type":"Place","name":"Grand Rapids, Michigan"}}]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://adplaybook.app/#webpage","url":"https://adplaybook.app/","name":"Picture and video ads from your site | AdPlaybook","description":"Make picture ads and short videos from your website and product photos. AdPlaybook runs on your computer and shows where each line of ad text came from.","isPartOf":{"@id":"https://adplaybook.app/#website"},"inLanguage":"en","dateModified":"2026-11-30"}]}
+{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://adplaybook.app/#app","name":"AdPlaybook","url":"https://adplaybook.app/","applicationCategory":"DesignApplication","operatingSystem":"macOS 14 or later on Apple silicon, Windows x64","publisher":{"@id":"https://adplaybook.app/#org"},"author":{"@id":"https://adplaybook.app/#person"},"softwareRequirements":"Microsoft WebView2 Runtime on Windows"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://adplaybook.app/#webpage","url":"https://adplaybook.app/","name":"Picture and video ads from your site | AdPlaybook","description":"Make picture ads and short videos from your website and product photos. AdPlaybook runs on your computer and shows where each line of ad text came from.","isPartOf":{"@id":"https://adplaybook.app/#website"},"inLanguage":"en","dateModified":"2026-11-30","about":{"@id":"https://adplaybook.app/#app"}}]}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://adplaybook.app/#faq","mainEntity":[{"@type":"Question","name":"What do I need to make an ad?","acceptedAnswer":{"@type":"Answer","text":"Have your website address and product photos ready. On first use, the app needs an internet connection to get the writing model."}},{"@type":"Question","name":"Where does the ad text come from?","acceptedAnswer":{"@type":"Answer","text":"The writing model picks lines from your site. The app shows where each line of ad text came from."}},{"@type":"Question","name":"Do my photos or ads leave my computer?","acceptedAnswer":{"@type":"Answer","text":"Your product photos and finished ads stay on your computer."}},{"@type":"Question","name":"What can I do with Free?","acceptedAnswer":{"@type":"Answer","text":"You can make ads and see them on screen with a Preview mark. Pro lets you save the clean files."}},{"@type":"Question","name":"How much will Pro cost?","acceptedAnswer":{"@type":"Answer","text":"AdPlaybook Pro will cost $39 once."}},{"@type":"Question","name":"Can I use AdPlaybook on my Mac?","acceptedAnswer":{"@type":"Answer","text":"The Mac version needs macOS 14 or later and Apple silicon."}}]}]}
@@ -87,6 +90,9 @@
     <div class="wrap">
       <h1 class="h-xl">Turn your website and product photos into ads</h1>
       <p class="lede">AdPlaybook will make picture ads and short videos on your computer. It is still in development.</p>
+<!-- home:begin requirements -->
+      <p>Mac needs Apple silicon and macOS 14 or later. <a href="/download/#what-you-need">See what you need</a>.</p>
+<!-- home:end requirements -->
 <!-- home:begin hero-action -->
       <div class="buy-block">
         <form id="sub-form" class="sub" method="post" hidden>

@@ -122,18 +122,11 @@ def platform_sizes(specs):
     return "\n".join(lines)
 
 
-def schema(page, config, values, released):
+def schema(page, config, values):
     reader = KIT["PageReader"]()
     reader.feed(page)
     reader.close()
-    data = KIT["graph"]("home", config, values, reader)
-    if not released:
-        # Match the launch pages. The kit's home graph assumes the app is on sale.
-        data["@graph"] = [node for node in data["@graph"] if node["@type"] != "SoftwareApplication"]
-        for node in data["@graph"]:
-            if node["@type"] == "WebPage":
-                del node["about"]
-    return KIT["schema_scripts"](data)
+    return KIT["schema_scripts"](KIT["graph"]("home", config, values, reader))
 
 
 def build(page, config, specs, download):
@@ -142,6 +135,8 @@ def build(page, config, specs, download):
     look = KIT["site_look"](config)
     _, studio = KIT["load_styles"](str(SITE / "starter-critical.css"), look["type"])
     page = KIT["stamp_look"](KIT["stamp"](page, values, config), look, studio)
+    page = replace_block(page, "requirements", '      <p>Mac needs Apple silicon and macOS 14 or later. '
+                         '<a href="/download/#what-you-need">See what you need</a>.</p>')
     page = replace_block(page, "hero-action", hero_action(released, download))
     page = replace_block(page, "final-action", final_action(released))
     lengths = as_list([str(length) for length in specs["exportLengths"]])
@@ -149,7 +144,7 @@ def build(page, config, specs, download):
                          f'        <p class="lede" id="home-video-lengths">Video lengths are {escape(lengths)} seconds. '
                          "Use the checker to see the rules for where you plan to run your ad.</p>")
     page = replace_block(page, "platform-sizes", platform_sizes(specs))
-    page = replace_block(page, "schema", schema(page, config, values, released))
+    page = replace_block(page, "schema", schema(page, config, values))
     return CHROME["build"](page, "/")
 
 

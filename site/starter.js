@@ -32,7 +32,8 @@ window.SITE_CONFIG = /* config:begin */ {
   "app": {
     "name": "AdPlaybook",
     "category": "DesignApplication",
-    "os": "macOS, Windows",
+    "os": "macOS 14 or later on Apple silicon, Windows x64",
+    "software_requirements": "Microsoft WebView2 Runtime on Windows",
     "version": "0.3.0",
     "has_free": true,
     "free_name": "Free",

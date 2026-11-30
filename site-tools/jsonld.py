@@ -8,9 +8,9 @@ same price and links the button script shows. Python 3 standard library only.
 What it writes, per page, between the markers
     <!-- jsonld:begin KIND -->  ...  <!-- jsonld:end -->
 KIND is one of:
-    home      Organization, WebSite, Person, SoftwareApplication (every Offer), WebPage, FAQPage
-    pricing   SoftwareApplication (every Offer), WebPage, FAQPage
-    download  SoftwareApplication (every Offer), WebPage, FAQPage
+    home      Organization, WebSite, Person, SoftwareApplication, WebPage, FAQPage
+    pricing   SoftwareApplication, WebPage, FAQPage
+    download  SoftwareApplication, WebPage, FAQPage
     article   Article, BreadcrumbList, Person, FAQPage      (vs, best, learn, how-to pages)
     about     Organization, Person, WebPage
     page      Organization, WebPage                         (privacy, terms, support, 404, thank-you)
@@ -18,6 +18,7 @@ Every page gets a dateModified: WebPage.dateModified (Article.dateModified on ar
 <time datetime="..." data-checked>, or today's date when the page has none.
 FAQPage is built from the page's own <details> inside the element with class "faq": the summary is
 the question, the rest of the <details> is the answer. It is left out when a page has no .faq.
+SoftwareApplication includes offers and the app version when the app is released.
 So the schema always mirrors what the page shows (blueprint section 6, P12).
 
 What it stamps from the config (same rules as starter.js):
@@ -271,10 +272,14 @@ def graph(kind, cfg, v, page):
     if v.live and v.ends:
         paid["priceValidUntil"] = v.ends.date().isoformat()
     offers.append(paid)
+    released = app.get("released", True)
     a = {"@type": "SoftwareApplication", "@id": ids["app"], "name": app.get("name"), "url": base + "/",
          "applicationCategory": app.get("category"), "operatingSystem": app.get("os"),
-         "softwareVersion": app.get("version"), "publisher": {"@id": ids["org"]}, "author": {"@id": ids["person"]},
-         "offers": offers}
+         "publisher": {"@id": ids["org"]}, "author": {"@id": ids["person"]}}
+    if app.get("software_requirements"):
+        a["softwareRequirements"] = app["software_requirements"]
+    if released:
+        a.update(softwareVersion=app.get("version"), offers=offers)
     faq = None
     if page.faq:
         faq = {"@type": "FAQPage", "@id": (page.canonical or base + "/") + "#faq",
@@ -292,7 +297,7 @@ def graph(kind, cfg, v, page):
     if kind == "home":
         out = [o, w, p, a]
     elif kind in ("pricing", "download"):
-        out = [a]
+        out = [a] if released else [o, a]
     elif kind == "about":
         out = [o, p]
     elif kind == "page":

@@ -4,12 +4,12 @@
 
 Checked 30 November 2026.
 
-AdPlaybook is still in development. It is being built for macOS 14 or later on Macs with Apple silicon. The Windows x64 version is not out yet.
+AdPlaybook is still in development. Mac needs Apple silicon and macOS 14 or later. There is no Intel build. The Windows x64 version is not out yet. It needs a 64-bit PC and the Microsoft WebView2 Runtime. We are confirming AdPlaybook itself on a real Windows PC. See [what you need](https://adplaybook.app/download/#what-you-need) for disk space and other requirements.
 It makes ads for Meta, TikTok, Google, and YouTube Shorts. Video lengths are 6, 10, and 15 seconds.
 Free lets you make ads and see them with a Preview mark. The app shows where each line of ad text came from on your site.
 Pro saves clean picture and motion ads in every export size and groups the files into one ZIP per platform.
 Pro goes on sale with the app. It will cost $39 once. One Pro key covers up to 3 computers at a time. You can ask for a refund within 30 days of purchase.
-Your product photos, finished ads, and crash notes stay on your computer. The app goes online to read your site, get the writing model on first use, check your license key, and check for updates.
+Your product photos, finished ads, and crash notes stay on your computer. Go online for the first model download and each time the app reads your public product page. Pro key checks and update checks are optional and use the internet.
 Email support@adplaybook.app for help.
 
 ## Questions

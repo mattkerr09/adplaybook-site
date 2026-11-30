@@ -95,7 +95,7 @@ def check_release_links(page, config):
         url = urlsplit(urljoin(CANONICAL, value))
         path = unquote(url.path)
         require(not (
-            re.search(r"(?:^|/)(?:buy|checkout|dl|download)(?:/|$)", path, re.I)
+            (value != "/download/#what-you-need" and re.search(r"(?:^|/)(?:buy|checkout|dl|download)(?:/|$)", path, re.I))
             or LAUNCH["INSTALLER"].search(path)
             or {"download", "data-dl", "data-buy", "data-store"} & item.attrs.keys()
             or "checkout" in (url.hostname or "").lower()
