@@ -145,8 +145,11 @@ def checker_data(page):
 def check_limits(originals, pages):
     try:
         before = checker_data(originals.get("/check/"))
-        after = checker_data(pages.get("/check/"))
-    except ValueError as error:
+        module = (SITE / "check/limits.mjs").read_text(encoding="utf-8")
+        after = json.loads(module.split("export default ", 1)[1].rstrip().removesuffix(";"))
+        if pages.get("/check/") is None or pages["/check/"].limits:
+            return ["the rebuilt checker must use its limits module"]
+    except (OSError, IndexError, ValueError) as error:
         return [str(error)]
     return [] if json.dumps(before, sort_keys=True) == json.dumps(after, sort_keys=True) else ["checker data differs"]
 

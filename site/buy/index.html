@@ -33,8 +33,7 @@
 <!-- look:font /fonts/dmsans-latin.woff2 -->
 <link rel="stylesheet" href="/starter-critical.css">
 <link rel="stylesheet" href="/starter.css">
-<script defer src="/site-config.js"></script>
-<script defer src="/starter.js"></script>
+<script type="module" src="/starter.js"></script>
 <script type="module" src="./page.mjs"></script>
 <!-- jsonld:begin page -->
 <script type="application/ld+json">
@@ -110,7 +109,7 @@
   <noscript><p>Turn on JavaScript to sign up for the launch email.</p></noscript>
   <!-- buy:end -->
   <div class="buy-block">
-    <form id="sub-form" class="sub" method="post" hidden>
+    <form id="sub-form" class="sub" method="post" data-signup-manual hidden>
       <h2 class="sub-label">Get one email when AdPlaybook is ready</h2>
       <div class="sub-row">
         <label for="sub-email">Email address</label>
@@ -165,7 +164,7 @@
       </ul>
     </div>
   </nav>
-  <div class="wrap foot kco"><a href="https://kerrandcompanyholdings.com/">Made by Kerr &amp; Company</a></div>
+  <div class="wrap foot kco"><a href="https://kerrandcompanyholdings.com/" rel="noopener">Made by Kerr &amp; Company</a></div>
 </footer>
 <!-- chrome:end footer -->
 </body>

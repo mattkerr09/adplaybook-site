@@ -1,4 +1,4 @@
-// Each entry uses { file, alt, size }. Files are relative to this folder.
+// Files are relative to this folder. Set width and height so the image can load lazily.
 const gallery = document.querySelector("#home-samples");
 
 async function showSamples() {
@@ -17,9 +17,26 @@ async function showSamples() {
     const figure = document.createElement("figure");
     const image = document.createElement("img");
     image.alt = sample.alt;
-    image.loading = "lazy";
     image.decoding = "async";
-    image.src = new URL(sample.file, import.meta.url);
+    const source = new URL(sample.file, import.meta.url);
+    if (Number.isInteger(sample.width) && sample.width > 0 &&
+        Number.isInteger(sample.height) && sample.height > 0) {
+      image.width = sample.width;
+      image.height = sample.height;
+      image.loading = "lazy";
+      image.src = source;
+    } else {
+      // Older entries have just a caption. Read their size before showing the image.
+      image.src = source;
+      try {
+        await image.decode();
+      } catch {
+        continue;
+      }
+      image.width = image.naturalWidth;
+      image.height = image.naturalHeight;
+      image.loading = "lazy";
+    }
     const caption = document.createElement("figcaption");
     caption.textContent = sample.size;
     figure.append(image, caption);

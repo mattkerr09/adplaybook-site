@@ -34,114 +34,23 @@
 <link rel="stylesheet" href="/starter-critical.css">
 <link rel="stylesheet" href="/starter.css">
 <link rel="stylesheet" href="/home/home.css">
-<script defer src="/site-config.js"></script>
-<script defer src="/starter.js"></script>
-<!-- home:begin signup-script -->
-<script defer src="/launch-signup.js"></script>
-<!-- home:end signup-script -->
+<script type="module" src="/starter.js"></script>
 <script type="module" src="/home/samples.mjs"></script>
 <!-- home:begin schema -->
 <script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "Organization",
-   "@id": "https://adplaybook.app/#org",
-   "name": "Kerr & Company",
-   "legalName": "Kerr & Company LLC",
-   "url": "https://kerrandcompanyholdings.com/",
-   "logo": "https://adplaybook.app/favicon.svg",
-   "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Grand Rapids",
-    "addressRegion": "Michigan",
-    "addressCountry": "US"
-   }
-  },
-  {
-   "@type": "WebSite",
-   "@id": "https://adplaybook.app/#website",
-   "name": "AdPlaybook",
-   "url": "https://adplaybook.app/",
-   "inLanguage": "en",
-   "publisher": {
-    "@id": "https://adplaybook.app/#org"
-   }
-  },
-  {
-   "@type": "Person",
-   "@id": "https://adplaybook.app/#person",
-   "name": "Matthew Kerr",
-   "url": "https://adplaybook.app/about/",
-   "worksFor": {
-    "@id": "https://adplaybook.app/#org"
-   },
-   "homeLocation": {
-    "@type": "Place",
-    "name": "Grand Rapids, Michigan"
-   }
-  },
-  {
-   "@type": "WebPage",
-   "@id": "https://adplaybook.app/#webpage",
-   "url": "https://adplaybook.app/",
-   "name": "Picture and video ads from your site | AdPlaybook",
-   "description": "Make picture ads and short videos from your website and product photos. AdPlaybook runs on your computer and shows where each line of ad text came from.",
-   "isPartOf": {
-    "@id": "https://adplaybook.app/#website"
-   },
-   "inLanguage": "en",
-   "dateModified": "2026-11-30"
-  },
-  {
-   "@type": "FAQPage",
-   "@id": "https://adplaybook.app/#faq",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "What do I need to make an ad?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Have your website address and product photos ready. On first use, the app needs an internet connection to get the writing model."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Where does the ad text come from?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The writing model picks lines from your site. The app shows where each line of ad text came from."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Do my photos or ads leave my computer?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Your product photos and finished ads stay on your computer."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "What can I do with Free?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "You can make ads and see them on screen with a Preview mark. Pro lets you save the clean files."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Can I use AdPlaybook on my Mac?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "The Mac version needs macOS 14 or later and Apple silicon."
-     }
-    }
-   ]
-  }
- ]
-}
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://adplaybook.app/#org","name":"Kerr & Company","legalName":"Kerr & Company LLC","url":"https://kerrandcompanyholdings.com/","logo":"https://adplaybook.app/favicon.svg","address":{"@type":"PostalAddress","addressLocality":"Grand Rapids","addressRegion":"Michigan","addressCountry":"US"}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://adplaybook.app/#website","name":"AdPlaybook","url":"https://adplaybook.app/","inLanguage":"en","publisher":{"@id":"https://adplaybook.app/#org"}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://adplaybook.app/#person","name":"Matthew Kerr","url":"https://adplaybook.app/about/","worksFor":{"@id":"https://adplaybook.app/#org"},"homeLocation":{"@type":"Place","name":"Grand Rapids, Michigan"}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://adplaybook.app/#webpage","url":"https://adplaybook.app/","name":"Picture and video ads from your site | AdPlaybook","description":"Make picture ads and short videos from your website and product photos. AdPlaybook runs on your computer and shows where each line of ad text came from.","isPartOf":{"@id":"https://adplaybook.app/#website"},"inLanguage":"en","dateModified":"2026-11-30"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://adplaybook.app/#faq","mainEntity":[{"@type":"Question","name":"What do I need to make an ad?","acceptedAnswer":{"@type":"Answer","text":"Have your website address and product photos ready. On first use, the app needs an internet connection to get the writing model."}},{"@type":"Question","name":"Where does the ad text come from?","acceptedAnswer":{"@type":"Answer","text":"The writing model picks lines from your site. The app shows where each line of ad text came from."}},{"@type":"Question","name":"Do my photos or ads leave my computer?","acceptedAnswer":{"@type":"Answer","text":"Your product photos and finished ads stay on your computer."}},{"@type":"Question","name":"What can I do with Free?","acceptedAnswer":{"@type":"Answer","text":"You can make ads and see them on screen with a Preview mark. Pro lets you save the clean files."}},{"@type":"Question","name":"How much will Pro cost?","acceptedAnswer":{"@type":"Answer","text":"AdPlaybook Pro will cost $39 once."}},{"@type":"Question","name":"Can I use AdPlaybook on my Mac?","acceptedAnswer":{"@type":"Answer","text":"The Mac version needs macOS 14 or later and Apple silicon."}}]}]}
 </script>
 <!-- home:end schema -->
 </head>
@@ -312,6 +221,7 @@
         <li><a href="/free-vs-pro/">Compare Free vs Pro</a></li>
         <li><a href="/pricing/">See pricing and refunds</a></li>
       </ul>
+      <p>You can ask for a refund within 30 days of purchase.</p>
     </div>
   </section>
 
@@ -346,10 +256,22 @@
           <p>You can make ads and see them on screen with a Preview mark. Pro lets you save the clean files.</p>
         </details>
         <details>
+          <summary>How much will Pro cost?</summary>
+          <p>AdPlaybook Pro will cost <span data-cfg="price.regular_line">$39 once</span>.</p>
+        </details>
+        <details>
           <summary>Can I use AdPlaybook on my Mac?</summary>
           <p>The Mac version needs macOS 14 or later and Apple silicon.</p>
         </details>
       </div>
+    </div>
+  </section>
+  <section class="home-section final" aria-labelledby="next-title">
+    <div class="wrap">
+<!-- home:begin final-action -->
+      <h2 class="h-lg" id="next-title">Get an email when AdPlaybook is ready</h2>
+      <a class="btn btn-primary" href="#sub-email">Sign up for the launch email</a>
+<!-- home:end final-action -->
     </div>
   </section>
 </main>
@@ -393,7 +315,7 @@
       </ul>
     </div>
   </nav>
-  <div class="wrap foot kco"><a href="https://kerrandcompanyholdings.com/">Made by Kerr &amp; Company</a></div>
+  <div class="wrap foot kco"><a href="https://kerrandcompanyholdings.com/" rel="noopener">Made by Kerr &amp; Company</a></div>
 </footer>
 <!-- chrome:end footer -->
 </body>

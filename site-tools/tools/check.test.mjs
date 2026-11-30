@@ -2,10 +2,9 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { countCharacters, setupChecker, verdict } from '../../site/check/check.mjs';
+import platforms from '../../site/check/limits.mjs';
 
 const checkerPage = readFileSync(new URL('../../site/check/index.html', import.meta.url), 'utf8');
-const inlineLimits = checkerPage.match(/<script type="application\/json" id="lim-data">([\s\S]+?)<\/script>/)[1];
-const platforms = JSON.parse(inlineLimits);
 
 function check(platformKey, field, text) {
   const platform = platforms.find((item) => item.key === platformKey);
@@ -45,7 +44,6 @@ test('warns above the stated Meta limit and keeps the X link budget', () => {
 test('typing updates results and clearing the field restores the prompt', () => {
   const elements = new Map();
   for (const [, id] of checkerPage.matchAll(/\bid="([^"]+)"/g)) elements.set(id, {});
-  elements.get('lim-data').textContent = inlineLimits;
   for (const id of ['in-headline', 'in-body', 'in-desc']) {
     const input = elements.get(id);
     input.value = '';

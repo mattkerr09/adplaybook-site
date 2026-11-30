@@ -220,7 +220,7 @@ details.method{margin-top:1.2rem;}
 
 /* == component: faq == */
 .faq{max-width:780px;margin:0 auto;display:grid;gap:.65rem;}
-details{background:var(--panel-2);border:1px solid var(--hair);border-radius:var(--r-sm);padding:1.1rem 1.35rem;
+details{background:var(--panel-2);border:1px solid var(--hair-lit);border-radius:var(--r-sm);padding:1.1rem 1.35rem;
   transition:border-color .22s,background .22s;}
 details:hover{border-color:var(--hair-lit);background:var(--card);}
 details[open]{border-color:var(--hair-lit);}

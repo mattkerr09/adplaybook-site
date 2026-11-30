@@ -18,6 +18,12 @@ BASE = "https://adplaybook.app/vs/"
 PRO_PRICE = "$39 once"
 CHROME = run_path(str(HERE.parent / "build_chrome.py"))
 SALE_NOTE = "This was a sale price on the day we read it. Check their page for today's price."
+RIVAL_INTROS = {
+    "zeely": "Zeely listed these prices by the month. The Starter, Plus and Growth plans each came with a different number of credits.",
+    "creatify": "Creatify showed monthly prices with a yearly bill for Pro, Standard and Ultra. The Business plan had a monthly price.",
+    "adcreative-ai": "AdCreative.ai showed a monthly price for Starter, Pro and Ultimate, with a yearly bill. The Starter and Pro rows show the credits per month.",
+    "canva": "Canva showed a Free plan as well as its paid plans. The Pro row gives the price for one person. The Business row gives a price per person.",
+}
 SCOPE = """  <h2>About these plan guides</h2>
   <p>We read the listed plans and prices on the dates shown.</p>"""
 ADPLAYBOOK_PLANS = f"""  <h2 id="adplaybook-plans">AdPlaybook plans</h2>
@@ -30,7 +36,6 @@ ADPLAYBOOK_PLANS = f"""  <h2 id="adplaybook-plans">AdPlaybook plans</h2>
       </tbody>
     </table>
   </div>
-  <p>AdPlaybook is still in development. Get one email when AdPlaybook is ready.</p>
   <p><a class="btn btn-primary" href="/download/#sub-form">Email me at launch</a></p>"""
 
 
@@ -54,7 +59,7 @@ def index_content(rivals):
 {SCOPE}"""
 
 
-def rival_content(rival, day, faq):
+def rival_content(rival, day, faq, intro):
     name = escape(rival["name"])
     url = escape(rival["pricing_url"])
     plans = rival["plans"]
@@ -76,7 +81,7 @@ def rival_content(rival, day, faq):
         for question, answer in faq
     )
     return f"""  <h1>{name} and AdPlaybook</h1>
-  <p class="lede">Find the plans listed by {name} on the date below. AdPlaybook makes picture and motion ads from your website and product photos.</p>
+  <p class="lede">{escape(intro)}</p>
   <h2>{name} plans</h2>
   <div class="tbl-wrap">
     <table>
@@ -88,16 +93,10 @@ def rival_content(rival, day, faq):
     </table>
   </div>{sale_note}
 {ADPLAYBOOK_PLANS}
-{SCOPE}
   <h2>Questions</h2>
   <div class="faq">
 {faq_rows}
   </div>"""
-
-
-def schema_script(data):
-    block = json.dumps(data, ensure_ascii=False, indent=1).replace("</", "<\\/")
-    return f'<script type="application/ld+json">\n{block}\n</script>'
 
 
 def render_pages(rivals, dates):
@@ -109,7 +108,7 @@ def render_pages(rivals, dates):
         # The kit stamps the page graph. This builder owns the separate FAQ block.
         faq_schema = ""
         if faq:
-            faq_schema = schema_script({
+            faq_schema = kit["schema_scripts"]({
                 "@context": "https://schema.org",
                 "@type": "FAQPage",
                 "@id": canonical + "#faq",
@@ -129,7 +128,7 @@ def render_pages(rivals, dates):
         reader = kit["PageReader"]()
         reader.feed(page)
         values = kit["Values"](config, datetime(day.year, day.month, day.day, tzinfo=timezone.utc))
-        script = schema_script(kit["graph"]("page", config, values, reader))
+        script = kit["schema_scripts"](kit["graph"]("page", config, values, reader))
         return kit["BEGIN"].sub(
             lambda _: f"<!-- jsonld:begin page -->\n{script}\n<!-- jsonld:end -->", page, count=1
         )
@@ -154,7 +153,7 @@ def render_pages(rivals, dates):
         yield f"vs/{slug}/index.html", render(
             f"{name} and AdPlaybook | Plan details",
             f"See the plans we read on the {name} pricing page and when we read them. Find out what comes with AdPlaybook Free and Pro.",
-            BASE + slug + "/", day, rival_content(rival, day, faq), faq,
+            BASE + slug + "/", day, rival_content(rival, day, faq, RIVAL_INTROS[slug]), faq,
         )
 
 

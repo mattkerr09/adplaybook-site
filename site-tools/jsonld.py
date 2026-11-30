@@ -358,7 +358,9 @@ def stamp(text, v, cfg):
         href = html.escape(href)
         tag = re.sub(r'\bhref="[^"]*"', f'href="{href}"', tag) if 'href="' in tag else tag[:-1] + f' href="{href}">'
         if 'rel="' not in tag:
-            tag = tag[:-1] + ' rel="nofollow">'
+            tag = tag[:-1] + ' rel="nofollow noopener">'
+        elif "noopener" not in (attrs.get("rel") or "").split():
+            tag = re.sub(r'\brel="([^"]*)"', r'rel="\1 noopener"', tag)
         return tag
     text = re.sub(r"<a\b[^>]*\bdata-(?:dl|buy|store)\b[^>]*>", link, text)
 
@@ -373,7 +375,7 @@ def stamp(text, v, cfg):
         sym = k.get("currency_symbol", "")
         num = lambda x: f"{int(x):,}" if x == int(x) else f"{x:,.2f}"
         src = re.sub(r"^https?://(www\.)?", "", k.get("source_url", "")).rstrip("/")
-        link = f'<a href="{html.escape(k.get("source_url", ""))}" rel="nofollow">{html.escape(src)}</a>'
+        link = f'<a href="{html.escape(k.get("source_url", ""))}" rel="nofollow noopener">{html.escape(src)}</a>'
         vals = {"rival": k.get("rival"), "price": sym + num(n), "period": k.get("period", ""), "years": str(y),
                 "total": sym + num(n * y), "read": k.get("read", ""), "source": "\0"}
         text = re.sub(r"\{(\w+)\}", lambda mm: vals.get(mm.group(1), mm.group(0)), k.get("format", ""))
@@ -392,6 +394,30 @@ def stamp(text, v, cfg):
     return re.sub(r"<\w+\b[^>]*\bdata-sale-only\b[^>]*>", sale_only, text)
 
 
+def schema_scripts(data):
+    """Keep each JSON-LD block under the inline budget without dropping nodes."""
+    def encode(value, **options):
+        return json.dumps(value, ensure_ascii=False, **options).replace("</", "<\\/")
+
+    def fits(block):
+        return len(block.encode("utf-8")) + 2 <= 2_000  # Surrounding newlines.
+
+    block = encode(data, indent=1)
+    if fits(block):
+        blocks = [block]
+    else:
+        block = encode(data, separators=(",", ":"))
+        blocks = [block]
+        if not fits(block):
+            if "@graph" not in data:
+                raise ValueError("a JSON-LD block exceeds 2 KB")
+            base = {key: value for key, value in data.items() if key != "@graph"}
+            blocks = [encode({**base, "@graph": [node]}, separators=(",", ":")) for node in data["@graph"]]
+            if not all(map(fits, blocks)):
+                raise ValueError("a JSON-LD node exceeds 2 KB")
+    return "\n".join(f'<script type="application/ld+json">\n{block}\n</script>' for block in blocks)
+
+
 def build(path, cfg, v, critical, look, studio_css):
     text = open(path, encoding="utf-8").read()
     m = BEGIN.search(text)
@@ -402,9 +428,8 @@ def build(path, cfg, v, critical, look, studio_css):
     if m:
         page = PageReader()
         page.feed(new)
-        block = json.dumps(graph(m.group(1), cfg, v, page), ensure_ascii=False, indent=1)
-        block = block.replace("</", "<\\/")
-        new = BEGIN.sub(lambda _: f"<!-- jsonld:begin {m.group(1)} -->\n<script type=\"application/ld+json\">\n{block}\n</script>\n<!-- jsonld:end -->", new, count=1)
+        scripts = schema_scripts(graph(m.group(1), cfg, v, page))
+        new = BEGIN.sub(lambda _: f"<!-- jsonld:begin {m.group(1)} -->\n{scripts}\n<!-- jsonld:end -->", new, count=1)
     return text, new
 
 

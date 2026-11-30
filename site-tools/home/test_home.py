@@ -40,7 +40,8 @@ def check_faq(page, text):
     faqs = [node for node in schema_nodes(page) if node["@type"] == "FAQPage"]
     require(len(faqs) == 1, "expected one FAQPage graph")
     entries = [(item["name"], item["acceptedAnswer"]["text"]) for item in faqs[0]["mainEntity"]]
-    require(len(reader.faq) == 5 and all(q and a for q, a in reader.faq), "expected five visible questions and answers")
+    require(6 <= len(reader.faq) <= 10 and all(q and a for q, a in reader.faq),
+            "expected six to ten visible questions and answers")
     require(entries == reader.faq, "the schema and visible questions or answers differ")
 
 
@@ -110,7 +111,7 @@ def check_release_switch(text, config, specs):
         config["app"]["released"] = released
         updated = HOME_BUILD["build"](text, config, specs, download)
         require(('id="sub-form"' in updated) != released, "release flag did not switch the form")
-        require(('src="/launch-signup.js"' in updated) != released, "release flag did not switch the signup script")
+        require(('href="#sub-email"' in updated) != released, "release flag did not switch the final link")
         require(('href="/download/"' in updated) == released, "release flag did not switch the download link")
 
 

@@ -22,8 +22,8 @@
   font-weight:400 700;font-style:normal;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
 @font-face{font-family:'DM Sans';src:url('/fonts/dmsans-latin-italic.woff2') format('woff2');
   font-weight:400 700;font-style:italic;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
-@font-face{font-family:'DM Sans Fallback';src:local('Arial');size-adjust:103.1%;ascent-override:96.22%;descent-override:30.07%;line-gap-override:0%;}
-@font-face{font-family:'DM Sans Fallback';src:local('Arial Bold');font-weight:700;size-adjust:102.2%;ascent-override:97.06%;descent-override:30.33%;line-gap-override:0%;}
+@font-face{font-family:'DM Sans Fallback';src:local('Arial');font-display:swap;size-adjust:103.1%;ascent-override:96.22%;descent-override:30.07%;line-gap-override:0%;}
+@font-face{font-family:'DM Sans Fallback';src:local('Arial Bold');font-display:swap;font-weight:700;size-adjust:102.2%;ascent-override:97.06%;descent-override:30.33%;line-gap-override:0%;}
 
 /* jsonld.py adds the following block beside the preload for Studio sites only. */
 /* studio:begin
@@ -70,7 +70,7 @@ studio:end */
 :root{
   color-scheme:dark;
   --black:#060814; --panel:#0a0d1a; --panel-2:#0b0e1c; --card:#0e1222;
-  --hair:#1b2133; --hair-lit:#2a314a;
+  --hair:#1b2133; --hair-lit:#697384;
   --white:#f5f7fa; --grey:#a1a9b8; --grey-dim:#969faf; --setup:#eef1f6; --em:#c3cad6;
   --accent-fg:var(--accent-hi);    /* accent used as text or icon colour */
   --accent-text:var(--accent-hi);  /* softer accent text: pill, eyebrow, requirements */
@@ -87,7 +87,7 @@ studio:end */
   :root:not([data-scheme="dark"]){
     color-scheme:light;
     --black:#f5f7fb; --panel:#ffffff; --panel-2:#fbfcfe; --card:#ffffff;
-    --hair:#e2e6ef; --hair-lit:#cbd2e0;
+    --hair:#e2e6ef; --hair-lit:#778194;
     --white:#0b1020; --grey:#465063; --grey-dim:#5d6677; --setup:#141a2c; --em:#2b3345;
     --accent-fg:var(--accent-lo); --accent-text:var(--accent-lo);
     --ok:#15803d; --bad:#c2410c; --bad-text:#9a3412; --warn:#b42318;
@@ -103,7 +103,7 @@ studio:end */
 :root[data-scheme="light"]{
   color-scheme:light;
   --black:#f5f7fb; --panel:#ffffff; --panel-2:#fbfcfe; --card:#ffffff;
-  --hair:#e2e6ef; --hair-lit:#cbd2e0;
+  --hair:#e2e6ef; --hair-lit:#778194;
   --white:#0b1020; --grey:#465063; --grey-dim:#5d6677; --setup:#141a2c; --em:#2b3345;
   --accent-fg:var(--accent-lo); --accent-text:var(--accent-lo);
   --ok:#15803d; --bad:#c2410c; --bad-text:#9a3412; --warn:#b42318;

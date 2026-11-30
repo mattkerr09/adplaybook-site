@@ -1,6 +1,6 @@
 // Run after changing app.released or hub details to update the static buy page.
 import { readFileSync, writeFileSync } from "node:fs";
-import { checkoutUrl } from "../site/buy/buy.mjs";
+import { checkoutUrl } from "../site/buy/page.mjs";
 
 const configFile = new URL("../site/site-config.js", import.meta.url);
 const pageFile = new URL("../site/buy/index.html", import.meta.url);
@@ -11,7 +11,7 @@ if (!block.test(page)) throw new Error("The buy page is missing its static fallb
 
 const destination = checkoutUrl(config, "");
 const content = destination
-  ? `<p class="lede"><a href="${destination.replaceAll("&", "&amp;").replaceAll('"', "&quot;")}" rel="nofollow">Continue to checkout</a></p>`
+  ? `<p class="lede"><a href="${destination.replaceAll("&", "&amp;").replaceAll('"', "&quot;")}" rel="nofollow noopener">Continue to checkout</a></p>`
   : `<p class="lede">Pro goes on sale with the app.</p>
   <noscript><p>Turn on JavaScript to sign up for the launch email.</p></noscript>`;
 

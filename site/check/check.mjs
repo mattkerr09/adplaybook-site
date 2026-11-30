@@ -1,3 +1,5 @@
+import platforms from './limits.mjs';
+
 const fields = {
   headline: { input: 'in-headline', label: 'Headline' },
   primary_text: { input: 'in-body', label: 'Body text' },
@@ -52,7 +54,6 @@ function resultTable(platform, counts) {
 }
 
 export function setupChecker(page) {
-  const platforms = JSON.parse(page.getElementById('lim-data').textContent);
   const inputs = Object.entries(fields).map(([key, field]) => ({
     key,
     input: page.getElementById(field.input),

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
-import { checkoutUrl } from "../../site/buy/buy.mjs";
+import { checkoutUrl } from "../../site/buy/page.mjs";
 
 const released = {
   app: { released: true },

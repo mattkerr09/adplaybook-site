@@ -147,6 +147,7 @@ function ruleList(rules) {
       const date = dateFormat.format(new Date(source.read_time));
       const link = tag("a", `${sourceName(source.url)}, read ${date}`);
       link.href = source.url;
+      link.rel = "noopener";
       links.append(link);
     }
     if (rule.sources.length) item.append(links);

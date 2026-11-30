@@ -54,6 +54,15 @@ def hero_action(released, download):
     return '      <div class="buy-block">\n' + indent(dedent(match[0]), "        ") + "\n      </div>"
 
 
+def final_action(released):
+    title = "Try AdPlaybook" if released else "Get an email when AdPlaybook is ready"
+    href, label = ("/download/", "Download AdPlaybook") if released else ("#sub-email", "Sign up for the launch email")
+    return (
+        f'      <h2 class="h-lg" id="next-title">{title}</h2>\n'
+        f'      <a class="btn btn-primary" href="{href}">{label}</a>'
+    )
+
+
 def as_list(labels):
     if len(labels) < 3:
         return " and ".join(labels)
@@ -124,8 +133,7 @@ def schema(page, config, values, released):
         for node in data["@graph"]:
             if node["@type"] == "WebPage":
                 del node["about"]
-    block = json.dumps(data, ensure_ascii=False, indent=1).replace("</", "<\\/")
-    return f'<script type="application/ld+json">\n{block}\n</script>'
+    return KIT["schema_scripts"](data)
 
 
 def build(page, config, specs, download):
@@ -135,8 +143,7 @@ def build(page, config, specs, download):
     _, studio = KIT["load_styles"](str(SITE / "starter-critical.css"), look["type"])
     page = KIT["stamp_look"](KIT["stamp"](page, values, config), look, studio)
     page = replace_block(page, "hero-action", hero_action(released, download))
-    script = '<script defer src="/launch-signup.js"></script>' if not released else ""
-    page = replace_block(page, "signup-script", script)
+    page = replace_block(page, "final-action", final_action(released))
     lengths = as_list([str(length) for length in specs["exportLengths"]])
     page = replace_block(page, "video-lengths",
                          f'        <p class="lede" id="home-video-lengths">Video lengths are {escape(lengths)} seconds. '

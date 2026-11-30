@@ -7,13 +7,15 @@ const folder = new URL("../../site/tools/ad-size-checker/", import.meta.url);
 const html = readFileSync(new URL("index.html", folder), "utf8");
 const script = readFileSync(new URL("page.mjs", folder), "utf8");
 const formats = readFileSync(new URL("checker.mjs", folder), "utf8");
+const browser = readFileSync(new URL("browser.mjs", folder), "utf8");
 const origin = "https://adplaybook.app";
 const sources = new Set([...adSpecs.pictures, ...adSpecs.videos].flatMap(row =>
   Object.values(row.rules).flatMap(rule => rule.sources.map(source => source.url))));
 
 test("the file picker stays outside the email form and browser file handling has no transport", () => {
   assert.match(html, /Your file stays on this device\. This page reads its size in your browser and sends nothing\./);
-  assert.doesNotMatch(html + script + formats, /\bfetch\s*\(|\b(?:XMLHttpRequest|sendBeacon|WebSocket|localStorage|sessionStorage|indexedDB)\b/);
+  assert.doesNotMatch(html + script + formats + browser, /\bfetch\s*\(|\b(?:XMLHttpRequest|sendBeacon|WebSocket|localStorage|sessionStorage|indexedDB)\b/);
+  assert.match(html, /<script type="module" src="\.\/browser\.mjs">/);
   const forms = [...html.matchAll(/<form\b[^>]*>([\s\S]*?)<\/form>/gi)];
   assert.equal(forms.length, 1);
   assert.match(forms[0][0], /id="sub-form"/);

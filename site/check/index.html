@@ -34,8 +34,6 @@
 <link rel="stylesheet" href="/starter-critical.css">
 <link rel="stylesheet" href="/starter.css">
 <link rel="stylesheet" href="/check/check.css">
-<script defer src="/site-config.js"></script>
-<script defer src="/starter.js"></script>
 <script type="module" src="/check/check.mjs"></script>
 <!-- jsonld:begin page -->
 <script type="application/ld+json">
@@ -130,38 +128,6 @@
   <p>When two numbers appear, the first is where the copy may get cut off, or how much room X leaves beside a link. The second is the hard cap.</p>
   <p>The numbers come from platform documents read between 2026-08-09 and 2026-08-23, plus the unverified Reddit entry. See the <a href="/specs/">ad specs</a> for sources and dates.</p>
 
-  <script type="application/json" id="lim-data">
-  [
-    {"key": "google", "name": "Google Ads", "single_is_hard": true, "x_link": false, "rows": [
-      {"name": "Search: responsive search ad", "fields": {"headline": {"work": 30, "hard": null}, "description": {"work": 90, "hard": null}}, "read": "2026-08-09"}
-    ]},
-    {"key": "linkedin", "name": "LinkedIn", "single_is_hard": false, "x_link": false, "rows": [
-      {"name": "Feed: single image", "fields": {"headline": {"work": 70, "hard": 200}, "primary_text": {"work": 150, "hard": 3000}, "description": {"work": 100, "hard": 300}}, "read": "2026-08-10"},
-      {"name": "Feed: carousel", "fields": {"primary_text": {"work": 150, "hard": 255}}, "read": "2026-08-10"},
-      {"name": "Right rail: text ad", "fields": {"headline": {"work": 25, "hard": null}, "primary_text": {"work": 75, "hard": null}}, "read": "2026-08-10"}
-    ]},
-    {"key": "meta", "name": "Meta (Facebook and Instagram)", "single_is_hard": false, "x_link": false, "rows": [
-      {"name": "Facebook Feed: image", "fields": {"headline": {"work": 27, "hard": null}, "primary_text": {"work": 150, "hard": null}}, "read": "2026-08-09"},
-      {"name": "Instagram Feed: image", "fields": {"headline": {"work": 40, "hard": null}, "primary_text": {"work": 125, "hard": null}}, "read": "2026-08-09"}
-    ]},
-    {"key": "pinterest", "name": "Pinterest", "single_is_hard": false, "x_link": false, "rows": [
-      {"name": "Feed: standard Pin ad (image)", "fields": {"headline": {"work": 40, "hard": 100}, "primary_text": {"work": 800, "hard": 800}}, "read": "2026-08-10"},
-      {"name": "Feed: video Pin ad", "fields": {"headline": {"work": 40, "hard": 100}, "primary_text": {"work": 800, "hard": 800}}, "read": "2026-08-10"},
-      {"name": "Feed: collections ad", "fields": {"headline": {"work": 40, "hard": 100}, "primary_text": {"work": 800, "hard": 800}}, "read": "2026-08-23"}
-    ]},
-    {"key": "reddit", "name": "Reddit", "single_is_hard": false, "x_link": false, "rows": [
-      {"name": "Feed: image", "fields": {"headline": {"work": 300, "hard": null}}, "read": ""}
-    ]},
-    {"key": "x", "name": "X", "single_is_hard": false, "x_link": true, "rows": [
-      {"name": "Timeline: promoted post with image", "fields": {"headline": {"work": 70, "hard": 70}, "primary_text": {"work": 257, "hard": 280}}, "read": "2026-08-10"},
-      {"name": "Timeline: promoted post with video", "fields": {"headline": {"work": 70, "hard": 70}, "primary_text": {"work": 257, "hard": 280}}, "read": "2026-08-10"},
-      {"name": "Timeline: promoted text post", "fields": {"primary_text": {"work": 257, "hard": 280}}, "read": "2026-08-10"}
-    ]},
-    {"key": "youtube", "name": "YouTube", "single_is_hard": false, "x_link": false, "rows": [
-      {"name": "In-feed video ad (search results, watch next, Home feed)", "fields": {"headline": {"work": 25, "hard": 100}, "primary_text": {"work": 70, "hard": 70}}, "read": "2026-08-10"}
-    ]}
-  ]
-  </script>
 
   <p><a href="/tools/ad-size-checker/">Check an ad file's size</a>.</p>
   <p>AdPlaybook is still in development. <a href="/pricing/">See pricing</a>.</p>
@@ -207,7 +173,7 @@
       </ul>
     </div>
   </nav>
-  <div class="wrap foot kco"><a href="https://kerrandcompanyholdings.com/">Made by Kerr &amp; Company</a></div>
+  <div class="wrap foot kco"><a href="https://kerrandcompanyholdings.com/" rel="noopener">Made by Kerr &amp; Company</a></div>
 </footer>
 <!-- chrome:end footer -->
 </body>

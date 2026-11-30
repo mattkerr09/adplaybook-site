@@ -1,8 +1,7 @@
-/* site-config.js: the ONE file for the site look, price, sale line, sale end date, requirements, hub slugs and store URL.
-   Read by every button block (starter.js), by the head script (sale bar before first paint), and by
-   jsonld.py (schema, and the same values written into the static HTML).
-   A price change is one edit here, then: python3 jsonld.py <site dir>, deploy, and the same-day
-   Bing + IndexNow send (RULES 60).
+/* site-config.js holds the site look, prices, sale dates, requirements, hub slugs and store URL.
+   Run python3 -I site-tools/build_chrome.py to refresh the browser copy in starter.js.
+   Run python3 -I site-tools/jsonld.py site to refresh values in the static pages and schema.
+   A price change also needs the same-day Bing and IndexNow send after deploy (RULES 60).
    Keep everything between config:begin and config:end strict JSON: double quotes, no comments, no
    trailing commas. jsonld.py reads it with a JSON parser.
    Never put an invented number here. Every price is the real price; every size and requirement is

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build or check the shared header and footer in every site page."""
+"""Build or check the shared header, footer and script tags in every site page."""
 
 import argparse
 from pathlib import Path
@@ -81,11 +81,17 @@ def footer():
   <nav class="wrap foot foot-groups" aria-label="Footer">
 """ + "\n".join(groups) + """
   </nav>
-  <div class="wrap foot kco"><a href="https://kerrandcompanyholdings.com/">Made by Kerr &amp; Company</a></div>
+  <div class="wrap foot kco"><a href="https://kerrandcompanyholdings.com/" rel="noopener">Made by Kerr &amp; Company</a></div>
 </footer>""")
 
 
 def build(page, route):
+    page = page.replace('<script defer src="/site-config.js"></script>\n', "")
+    page = page.replace('<script defer src="/starter.js"></script>', '<script type="module" src="/starter.js"></script>')
+    page = page.replace('<script defer src="/launch-signup.js"></script>\n', "")
+    page = page.replace('<!-- home:begin signup-script -->\n<!-- home:end signup-script -->\n', "")
+    if route == "/check/":
+        page = page.replace('<script type="module" src="/starter.js"></script>\n', "")
     for name, markup in (("header", header(route)), ("footer", footer())):
         start = f"<!-- chrome:begin {name} -->"
         end = f"<!-- chrome:end {name} -->"
@@ -105,6 +111,16 @@ def main():
     args = parser.parse_args()
     changes = []
     try:
+        starter = SITE / "starter.js"
+        source = starter.read_text(encoding="utf-8")
+        config = (SITE / "site-config.js").read_text(encoding="utf-8")
+        block = "/* shared-config:begin */\n" + config.rstrip() + "\n/* shared-config:end */"
+        updated, count = re.subn(r"/\* shared-config:begin \*/.*?/\* shared-config:end \*/", lambda _: block,
+                                 source, flags=re.S)
+        if count != 1:
+            raise ValueError("starter.js needs one shared config block")
+        if updated != source:
+            changes.append((starter, updated))
         for path in sorted(SITE.rglob("*.html")):
             original = path.read_text(encoding="utf-8")
             updated = build(original, route_for(path))

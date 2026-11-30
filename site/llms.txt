@@ -12,6 +12,24 @@ Pro goes on sale with the app. It will cost $39 once. One Pro key covers up to 3
 Your product photos, finished ads, and crash notes stay on your computer. The app goes online to read your site, get the writing model on first use, check your license key, and check for updates.
 Email support@adplaybook.app for help.
 
+## Questions
+
+- **What do I need to make an ad?** Have your website address and product photos ready. On first use, the app needs an internet connection to get the writing model.
+- **Where does the ad text come from?** The writing model picks lines from your site. The app shows where each line of ad text came from.
+- **Do my photos or ads leave my computer?** Your product photos and finished ads stay on your computer.
+- **What can I do with Free?** You can make ads and see them on screen with a Preview mark. Pro lets you save the clean files.
+- **How much will Pro cost?** AdPlaybook Pro will cost $39 once.
+- **Can I use AdPlaybook on my Mac?** The Mac version needs macOS 14 or later and Apple silicon.
+
+## Plan guides
+
+The guides use prices read on 30 November 2026.
+
+- [Zeely](https://adplaybook.app/vs/zeely/) listed monthly prices for Starter, Plus and Growth.
+- [Creatify](https://adplaybook.app/vs/creatify/) listed monthly prices with yearly bills for Pro, Standard and Ultra.
+- [AdCreative.ai](https://adplaybook.app/vs/adcreative-ai/) showed monthly prices with yearly bills for Starter, Pro and Ultimate.
+- [Canva](https://adplaybook.app/vs/canva/) listed a Pro price for one person and a Business price per person.
+
 ## Sections
 
 - [Home](https://adplaybook.app/) shows what AdPlaybook does.
