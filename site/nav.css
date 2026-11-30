@@ -1,0 +1,9 @@
+.nav-menu {
+  margin-inline-start: auto;
+}
+
+.nav [aria-current="page"] {
+  color: var(--white);
+  text-decoration: underline;
+  text-underline-offset: .3em;
+}

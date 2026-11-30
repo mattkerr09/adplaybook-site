@@ -159,6 +159,37 @@ def check_heads(pages):
             errors.append(f"{page.route} needs a 50 to 160 character description")
         if page.links("canonical") != [BASE + page.route]:
             errors.append(f"{page.route} needs its own canonical URL")
+        social = {
+            "og:type": "website",
+            "og:url": BASE + page.route,
+            "og:site_name": "AdPlaybook",
+            "og:title": titles[0].value if titles else "",
+            "og:image": BASE + "/og.png",
+            "og:image:width": "1200",
+            "og:image:height": "630",
+            "twitter:card": "summary_large_image",
+            "twitter:title": titles[0].value if titles else "",
+            "twitter:image": BASE + "/og.png",
+        }
+        for key, value in social.items():
+            if page.meta(key) != [value]:
+                errors.append(f"{page.route} needs the correct {key}")
+        for key in ("og:description", "og:image:alt", "twitter:description"):
+            values = page.meta(key)
+            if len(values) != 1 or not values[0].strip():
+                errors.append(f"{page.route} needs {key}")
+        schemas = [item.value for item in page.with_tag("script")
+                   if item.attrs.get("type") == "application/ld+json"]
+        if not schemas:
+            errors.append(f"{page.route} needs JSON-LD")
+        for schema in schemas:
+            try:
+                data = json.loads(schema)
+            except json.JSONDecodeError:
+                errors.append(f"{page.route} has invalid JSON-LD")
+                continue
+            if not isinstance(data, dict) or data.get("@context") != "https://schema.org" or not data.get("@graph"):
+                errors.append(f"{page.route} needs a schema.org graph")
     return errors
 
 
@@ -184,12 +215,15 @@ def check_release_copy(pages):
     for page in pages:
         for item, _, value in references(page):
             try:
-                path = unquote(urlsplit(value).path)
+                path = unquote(urlsplit(urljoin(BASE + page.route, value)).path)
             except ValueError:
                 continue  # The link check reports malformed URLs.
             if ("/dl/" in path.lower() or INSTALLER.search(path)
                     or {"download", "data-dl", "data-store"} & item.attrs.keys()):
                 errors.append(f"{page.route}:{item.line} has a download link")
+            if ((item.tag == "a" and not value.startswith("#") and re.match(r"^/buy(?:/|$)", path, re.I))
+                    or "data-buy" in item.attrs):
+                errors.append(f"{page.route}:{item.line} has a buy link")
         for item in page.elements:
             if item.tag in {"s", "strike", "del"} and MONEY.search(item.value):
                 errors.append(f"{page.route}:{item.line} has a crossed-out price")
@@ -206,6 +240,19 @@ def check_release_copy(pages):
             if any(re.search(RELEASE, sentence, re.I) and re.search(DATE, sentence, re.I)
                    for sentence in re.split(r"[!?\x00]|\.\s+", copy)):
                 errors.append(f"{page.route} names a release date")
+    return errors
+
+
+def check_launch_forms(pages):
+    errors = []
+    for page in pages:
+        if page.route not in {"/buy/", "/download/", "/pricing/"}:
+            continue
+        forms = page.with_tag("form")
+        buttons = page.with_tag("button")
+        if (len(forms) != 1 or forms[0].attrs.get("id") != "sub-form"
+                or len(buttons) != 1 or buttons[0].attrs.get("type") != "submit"):
+            errors.append(f"{page.route} needs the launch signup as its only button")
     return errors
 
 
@@ -244,9 +291,10 @@ def main():
     pages = [Page(path) for path in sorted(SITE.rglob("*.html"))]
     checks = [
         ("Internal links and assets", check_links(pages)),
-        ("Page headings and metadata", check_heads(pages)),
+        ("Page headings, social tags and JSON-LD", check_heads(pages)),
         ("Robots directives and sitemap", check_sitemap(pages)),
         ("Pre-release links and copy", check_release_copy(pages)),
+        ("Launch signup forms", check_launch_forms(pages)),
         ("Config prices", check_prices(pages)),
         ("og.png is 1200 x 630", check_png("og.png", (1200, 630))),
         ("icon-192.png is 192 x 192", check_png("icon-192.png", (192, 192))),

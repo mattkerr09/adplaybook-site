@@ -8,6 +8,9 @@ Checked 30 November 2026.
 
 AdPlaybook is still in development. AdPlaybook Pro goes on sale with the app.
 Pro costs $39 once. There is no subscription. One Pro key covers up to 3 computers at a time. The refund period is 30 days.
+Free lets you make ads and see every one as a marked preview, with the line from your site that each line of ad text came from.
+Pro saves the clean picture and motion ads in every export size. It groups the files into one ZIP per platform.
+Turning on Pro lets you save ads you already made.
 
 ## Computers
 
@@ -24,7 +27,7 @@ The app checks finished files against the placement rules and holds back files t
 ## Privacy and support
 
 The AI models run on your computer. Your product photos, finished ads, and crash notes stay there.
-The app uses the internet to read the website you enter, get the writing model once on first use, check your license key with the payment provider, and check for app updates.
+The app uses the internet to read the website you enter, get the writing model from Hugging Face once on first use, check your license key with Dodo Payments, and check adplaybook.app for updates.
 
 Email support@adplaybook.app for help.
 

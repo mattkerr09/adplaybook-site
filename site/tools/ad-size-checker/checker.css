@@ -369,16 +369,6 @@
   font-size: 1rem;
 }
 
-.nav-menu {
-  margin-inline-start: auto;
-}
-
-.nav [aria-current="page"] {
-  color: var(--white);
-  text-decoration: underline;
-  text-underline-offset: .3em;
-}
-
 @media (max-width: 740px) {
   .wrap {
     width: calc(100% - 2rem);
