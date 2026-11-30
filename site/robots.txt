@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adplaybook.app/sitemap.xml
