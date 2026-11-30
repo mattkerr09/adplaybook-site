@@ -17,6 +17,7 @@ SITE = TOOLS.parent / "site"
 HOME = SITE / "index.html"
 CHECKER = "/tools/ad-size-checker/"
 KIT = runpy.run_path(str(TOOLS / "jsonld.py"))
+CHROME = runpy.run_path(str(TOOLS / "build_chrome.py"))
 
 
 def load_specs():
@@ -87,9 +88,10 @@ def platform_sizes(specs):
 
     lines = ['      <div class="home-platforms">']
     for platform, (pictures, videos) in platforms.items():
+        label = "YouTube Shorts" if platform == "YouTube" else platform
         lines.extend([
             '        <div class="home-platform">',
-            f"          <h3>{escape(platform)}</h3>",
+            f"          <h3>{escape(label)}</h3>",
             "          <dl>",
         ])
         if pictures:
@@ -104,7 +106,7 @@ def platform_sizes(specs):
             ])
         lines.extend([
             "          </dl>",
-            f'          <a href="{CHECKER}">Ad size checker for {escape(platform)}</a>',
+            f'          <a href="{CHECKER}">Ad size checker for {escape(label)}</a>',
             "        </div>",
         ])
     lines.append("      </div>")
@@ -140,7 +142,8 @@ def build(page, config, specs, download):
                          f'        <p class="lede" id="home-video-lengths">Video lengths are {escape(lengths)} seconds. '
                          "Use the checker to see the rules for where you plan to run your ad.</p>")
     page = replace_block(page, "platform-sizes", platform_sizes(specs))
-    return replace_block(page, "schema", schema(page, config, values, released))
+    page = replace_block(page, "schema", schema(page, config, values, released))
+    return CHROME["build"](page, "/")
 
 
 def main():

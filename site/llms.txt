@@ -1,49 +1,34 @@
 # AdPlaybook
 
-> AdPlaybook makes picture and short motion ads from your website and product photos. The app makes the ads on your computer.
+> AdPlaybook makes picture and short motion ads from your website and product photos. It runs on your computer.
 
 Checked 30 November 2026.
 
-## Release and price
-
-AdPlaybook is still in development. AdPlaybook Pro goes on sale with the app.
-Pro costs $39 once. There is no subscription. One Pro key covers up to 3 computers at a time. The refund period is 30 days.
-Free lets you make ads and see every one as a marked preview, with the line from your site that each line of ad text came from.
-Pro saves the clean picture and motion ads in every export size. It groups the files into one ZIP per platform.
-Turning on Pro lets you save ads you already made.
-
-## Computers
-
-AdPlaybook is being built for macOS 14 or later on Macs with Apple silicon. The Windows x64 version is not out yet.
-
-## How AdPlaybook makes ads
-
-Give the app your website address and product photos. You can pick a brand color too.
-Each line of ad text is traced to your own site. You can see which line it came from. The writing model picks lines from the site.
-
-The app makes JPEG picture ads and short MP4 motion ads sized for Meta, TikTok, Google, and YouTube Shorts. Motion ads are 6, 10, or 15 seconds.
-The app checks finished files against the placement rules and holds back files that fail.
-
-## Privacy and support
-
-The AI models run on your computer. Your product photos, finished ads, and crash notes stay there.
-The app uses the internet to read the website you enter, get the writing model from Hugging Face once on first use, check your license key with Dodo Payments, and check adplaybook.app for updates.
-
+AdPlaybook is still in development. It is being built for macOS 14 or later on Macs with Apple silicon. The Windows x64 version is not out yet.
+It makes ads for Meta, TikTok, Google, and YouTube Shorts. Video lengths are 6, 10, and 15 seconds.
+Free lets you make ads and see them with a Preview mark. The app shows where each line of ad text came from on your site.
+Pro saves clean picture and motion ads in every export size and groups the files into one ZIP per platform.
+Pro goes on sale with the app. It will cost $39 once. One Pro key covers up to 3 computers at a time. You can ask for a refund within 30 days of purchase.
+Your product photos, finished ads, and crash notes stay on your computer. The app goes online to read your site, get the writing model on first use, check your license key, and check for updates.
 Email support@adplaybook.app for help.
 
-## Pages
+## Sections
 
-- [Ad size checker](https://adplaybook.app/tools/ad-size-checker/): Check the size and shape of a picture or video in your browser.
-- [Pricing](https://adplaybook.app/pricing/): The one-time Pro price, computers per key, and refund period.
-- [Free vs Pro](https://adplaybook.app/free-vs-pro/): A guide to the two plans.
-- [Download and launch email](https://adplaybook.app/download/): Computer requirements and launch email signup.
-- [About](https://adplaybook.app/about/): Who makes the app and where its ad text comes from.
-- [Privacy](https://adplaybook.app/privacy/): What stays on your computer and when the app goes online.
-- [Terms](https://adplaybook.app/terms/): Pro payments, keys, and refunds.
-- [Support](https://adplaybook.app/support/): Help with keys, refunds, and computer requirements.
-
-## Purchase and help pages
-
-- [Buy](https://adplaybook.app/buy/): Pro release status.
-- [Thank you](https://adplaybook.app/thank-you/): Where to enter a Pro key after purchase.
-- [Page not found](https://adplaybook.app/404.html): Links to help you find the page you need.
+- [Home](https://adplaybook.app/) shows what AdPlaybook does.
+- [Ad size checker](https://adplaybook.app/tools/ad-size-checker/) checks picture and video sizes in your browser.
+- [Ad copy checker](https://adplaybook.app/check/) checks character limits in your browser.
+- [Ad specs](https://adplaybook.app/specs/) lists platform rules and links to their sources.
+- [Learn](https://adplaybook.app/learn/) collects answers and guides about making ads.
+- [Ads by business](https://adplaybook.app/for/) lists guides for different kinds of businesses.
+- [How-to guides](https://adplaybook.app/how-to/) cover writing, testing, and fixing ads.
+- [Ad strategies](https://adplaybook.app/strategies/) covers ways to plan ad campaigns.
+- [Comparisons](https://adplaybook.app/vs/) links to dated plan guides.
+- [Pricing](https://adplaybook.app/pricing/) explains payment and refunds.
+- [Free vs Pro](https://adplaybook.app/free-vs-pro/) lists what each plan includes.
+- [Launch email](https://adplaybook.app/download/) covers computer requirements and signup.
+- [Offline use](https://adplaybook.app/offline/) explains when the app needs an internet connection.
+- [About](https://adplaybook.app/about/) introduces the maker and the app.
+- [Privacy](https://adplaybook.app/privacy/) explains what stays on your computer and when the app goes online.
+- [Terms](https://adplaybook.app/terms/) covers payments, keys, and refunds.
+- [Support](https://adplaybook.app/support/) answers questions about keys and computer requirements.
+- [Contact](https://adplaybook.app/contact/) shows who publishes the app and how to report a problem.

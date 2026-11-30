@@ -19,7 +19,7 @@ PLATFORMS = ("google", "linkedin", "meta", "microsoft-advertising", "pinterest",
 ROUTES = ("/check/", "/specs/", *(f"/specs/{name}/" for name in PLATFORMS))
 NUMBER = re.compile(r"\d+(?:[.,]\d+)*")
 DATE = re.compile(r"\b\d{4}-\d{2}-\d{2}\b")
-OLD_COPY = re.compile(r"\$149\b|\bAPI\s+key\b|\bcampaign\s+app\b|strategies/", re.I)
+OLD_COPY = re.compile(r"\$149\b|\bAPI\s+key\b|\bcampaign\s+app\b", re.I)
 LOCAL_PATH = re.compile(
     r"""\bfile:|(?:^|[\s"'(=])(?:[A-Z]:[\\/]|\\\\|~/|/(?:Users|home|tmp|private|var|Volumes|mnt)/)""",
     re.I | re.M,
@@ -153,13 +153,8 @@ def check_limits(originals, pages):
 
 def check_links(pages):
     missing = {}
-    home_missing = not (SITE / "index.html").exists()
-    skipped_home = False
     for route, page in pages.items():
         for href in page.references:
-            if href == "/" and home_missing:
-                skipped_home = True
-                continue
             try:
                 url = urlsplit(urljoin(BASE + route, href))
             except ValueError:
@@ -173,8 +168,6 @@ def check_links(pages):
                 target /= "index.html"
             if not target.resolve().is_relative_to(SITE) or not target.is_file():
                 missing.setdefault(path, set()).add(route)
-    if skipped_home:
-        print("NOTE home page not on this branch yet")
     return [f"{path} from {', '.join(sorted(routes))}" for path, routes in sorted(missing.items())]
 
 
@@ -184,7 +177,8 @@ def check_old_copy(pages):
         for path in sorted((SITE / folder).rglob("*")):
             if path.is_file():
                 text = unescape(path.read_text(encoding="utf-8"))
-                if OLD_COPY.search(text) or LOCAL_PATH.search(text):
+                content = re.sub(r"<!-- chrome:begin footer -->.*?<!-- chrome:end footer -->", "", text, flags=re.S)
+                if OLD_COPY.search(text) or LOCAL_PATH.search(text) or "strategies/" in content.casefold():
                     errors.append(str(path.relative_to(SITE)))
     for route, page in pages.items():
         if OLD_COPY.search("".join(page.visible_text)):

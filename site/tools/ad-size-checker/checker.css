@@ -391,10 +391,6 @@
   #placement-results details {
     padding-inline: .3rem;
   }
-
-  .foot .links {
-    margin-left: 0;
-  }
 }
 
 @media (max-width: 370px) {

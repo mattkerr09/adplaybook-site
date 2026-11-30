@@ -39,28 +39,7 @@
 ${faq_schema}</head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="nav">
-  <div class="wrap nav-in">
-    <a class="brand" href="/">AdPlaybook</a>
-    <nav class="nav-links" aria-label="Main">
-      <a href="/tools/ad-size-checker/">Ad size checker</a>
-      <a href="/pricing/">Pricing</a>
-      <a href="/free-vs-pro/">Free vs Pro</a>
-      <a href="/support/">Support</a>
-    </nav>
-    <details class="nav-menu">
-      <summary aria-label="Open menu">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </summary>
-      <nav class="nav-menu-panel" aria-label="Main">
-        <a href="/tools/ad-size-checker/">Ad size checker</a>
-        <a href="/pricing/">Pricing</a>
-        <a href="/free-vs-pro/">Free vs Pro</a>
-        <a href="/support/">Support</a>
-      </nav>
-    </details>
-  </div>
-</header>
+${header}
 <div class="mesh" aria-hidden="true"><b class="m1"></b><b class="m2"></b><b class="m3"></b></div>
 <div class="grid-ovl" aria-hidden="true"></div>
 <main id="main">
@@ -68,17 +47,7 @@ ${faq_schema}</head>
 ${content}
 </div></div>
 </main>
-<footer>
-  <div class="wrap foot">
-    <div>AdPlaybook<br><span class="checked">Checked <time datetime="${checked_at}" data-checked>${checked_date}</time></span></div>
-    <nav class="links" aria-label="Footer">
-      <a href="/privacy/">Privacy</a>
-      <a href="/terms/">Terms</a>
-      <a href="/about/">About</a>
-      <a href="mailto:support@adplaybook.app">support@adplaybook.app</a>
-    </nav>
-  </div>
-  <div class="wrap foot kco"><a href="https://kerrandcompanyholdings.com/">Made by Kerr &amp; Company</a></div>
-</footer>
+<div class="wrap page-checked">Checked <time datetime="${checked_at}" data-checked>${checked_date}</time></div>
+${footer}
 </body>
 </html>

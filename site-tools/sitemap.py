@@ -5,7 +5,7 @@ Writes sitemap.xml for every page in SITE_DIR (index.html files and other .html 
 lastmod for each: the page's own <time datetime="..." data-checked> date if it has one, otherwise the
 date of the file's last git commit, otherwise its modified time. Pages marked noindex, 404.html and
 anything under shots/ are left out. --include-noindex is for the kit's demo only (every demo page is noindex
-on purpose); it still leaves out thank-you pages. Never use it on a live site. Families (/vs/, /learn/, /how-to/, /best/, /for/, /tools/) come
+on purpose); it still leaves out buy and thank-you pages. Never use it on a live site. Families (/vs/, /learn/, /how-to/, /best/, /for/, /tools/) come
 out grouped because the list is sorted by path. Python 3 standard library only.
 """
 
@@ -28,7 +28,7 @@ class RobotsMeta(HTMLParser):
         attrs = dict(attrs)
         if (attrs.get("name") or "").lower() == "robots":
             directives = re.split(r"[,\s]+", (attrs.get("content") or "").lower())
-            self.noindex |= "noindex" in directives
+            self.noindex |= bool({"none", "noindex"}.intersection(directives))
 
 
 def lastmod(path, text):
@@ -66,7 +66,7 @@ def main():
                 continue
             p = os.path.join(root, f)
             rel = os.path.relpath(p, a.site).replace(os.sep, "/")
-            if f == "thank-you.html" or "thank-you" in rel.split("/"):
+            if {"buy", "thank-you", "buy.html", "thank-you.html"}.intersection(rel.split("/")):
                 continue
             with open(p, encoding="utf-8", errors="replace") as page:
                 text = page.read()

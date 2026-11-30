@@ -16,13 +16,6 @@ SITE = ROOT / "site"
 ORIGIN = "https://adplaybook.app"
 HOST = urlsplit(ORIGIN).hostname
 SECTIONS = {"for", "how-to", "strategies", "contact", "offline"}
-CARRIED_OVER = {
-    "/learn/audience-floors-by-platform/",
-    "/learn/what-an-unsubstantiated-claim-costs/",
-    "/specs/",
-    "/specs/linkedin/",
-    "/specs/meta/",
-}
 OLD_COPY = re.compile(
     r"\$149\b|\b(?:API key|your own key|nine platforms|9 platforms|campaign builder|Download for)\b",
     re.IGNORECASE,
@@ -82,7 +75,7 @@ class Page(HTMLParser):
         if tag == "link" and "canonical" in (attrs.get("rel") or "").lower().split():
             self.canonicals.append(attrs.get("href"))
         if tag == "a" and attrs.get("href") is not None:
-            self.links.append((attrs["href"], (attrs.get("class") or "").split()))
+            self.links.append(attrs["href"])
         if attrs.get("id"):
             self.ids.add(attrs["id"])
         if tag == "a" and attrs.get("name"):
@@ -179,11 +172,11 @@ def check_dollars(pages, originals):
     return issues
 
 
-def check_links(pages, live_paths):
+def check_links(pages):
     issues = []
     targets = {}
     for path, page in pages.items():
-        for href, classes in page.links:
+        for href in page.links:
             try:
                 link = urlsplit(urljoin(ORIGIN + path, href))
             except ValueError:
@@ -198,12 +191,6 @@ def check_links(pages, live_paths):
                 issues.append(f"{path} links outside site/ to {href}")
                 continue
             if not file.is_file():
-                if target in CARRIED_OVER and page_file(ROOT, target).is_file():
-                    continue
-                # The required launch nav already links to the home page. This branch
-                # has the live home page, and site/index.html is outside this job.
-                if href == "/" and "brand" in classes and "/" in live_paths and (ROOT / "index.html").is_file():
-                    continue
                 issues.append(f"{path} links to missing {href}")
             elif fragment:
                 if target == path:
@@ -260,7 +247,7 @@ def main():
         result("No retired product wording", old_copy),
         result("No local file paths", local_files),
         result("Dollar amounts other than $39 use original sentences", check_dollars(pages, originals)),
-        result("Internal links resolve, with the carried-over targets and shared home link", check_links(pages, live_paths)),
+        result("Internal links resolve under site/", check_links(pages)),
     ]
     return 0 if all(checks) else 1
 

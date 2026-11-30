@@ -39,7 +39,6 @@ class Element:
     attrs: dict
     line: int
     text: list = field(default_factory=list)
-    in_crumbs: bool = False
 
     @property
     def value(self):
@@ -60,9 +59,6 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         item = Element(tag, {k: v or "" for k, v in attrs}, self.getpos()[0])
-        item.in_crumbs = bool(self.open and self.open[-1].in_crumbs) or (
-            tag == "nav" and item.attrs.get("aria-label", "").lower() == "breadcrumb"
-        )
         self.elements.append(item)
         if tag in BLOCK_TAGS:
             self.copy.append("\0")
@@ -131,12 +127,6 @@ def check_links(pages):
             if url.hostname != HOST or url.scheme not in {"http", "https"}:
                 continue
             path = unquote(url.path) or "/"
-            if path == "/":
-                brand = "brand" in item.attrs.get("class", "").split()
-                if not (value and key == "href" and item.tag == "a" and (brand or item.in_crumbs)
-                        and not url.query and not url.fragment):
-                    errors.append(label)
-                continue
             target = (SITE / path.lstrip("/")).resolve()
             if target.is_dir() and path.endswith("/"):
                 target = (target / "index.html").resolve()
@@ -194,7 +184,8 @@ def check_heads(pages):
 
 
 def check_sitemap(pages):
-    expected = {BASE + page.route for page in pages if page.route not in NOINDEX}
+    launch_urls = {BASE + route for route in LAUNCH_PAGES}
+    expected = {BASE + route for route in LAUNCH_PAGES - NOINDEX}
     errors = []
     try:
         tree = ElementTree.parse(SITE / "sitemap.xml")
@@ -205,8 +196,8 @@ def check_sitemap(pages):
         noindex = any(re.search(r"\bnoindex\b", value, re.I) for value in page.meta("robots"))
         if noindex != (page.route in NOINDEX):
             errors.append(f"{page.route} has the wrong robots setting")
-    if len(urls) != len(set(urls)) or set(urls) != expected:
-        errors.append("sitemap entries do not match the indexable pages")
+    if len(urls) != len(set(urls)) or set(urls) & launch_urls != expected:
+        errors.append("sitemap entries do not match the indexable launch pages")
     return errors
 
 
@@ -288,7 +279,9 @@ def check_png(name, size):
 
 
 def main():
-    pages = [Page(path) for path in sorted(SITE.rglob("*.html"))]
+    files = [SITE / route.lstrip("/") / "index.html" if route.endswith("/") else SITE / route.lstrip("/")
+             for route in sorted(LAUNCH_PAGES)]
+    pages = [Page(path) for path in files if path.is_file()]
     checks = [
         ("Internal links and assets", check_links(pages)),
         ("Page headings, social tags and JSON-LD", check_heads(pages)),

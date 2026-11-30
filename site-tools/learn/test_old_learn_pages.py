@@ -17,7 +17,6 @@ from test_learn_pages import (
 
 ROOT = SITE.parent
 INDEX = "/learn/"
-LEGACY_FOLDERS = ("/specs/", "/for/", "/how-to/", "/strategies/")
 DROPPED_FOLDERS = ("/vs", "/offline", "/download")
 RETIRED_COPY = re.compile(
     r"\$\s*149\b|\bapi[\s-]+keys?\b|\byour\s+own\s+key\b|"
@@ -134,11 +133,7 @@ def resolves(root, path):
     return target.is_relative_to(root) and target.is_file()
 
 
-def check_links(page, original):
-    carried = set()
-    if original is not None:
-        carried = {urlsplit(href).path for href, _ in source_links(original)
-                   if href == "/check/" or href.startswith(LEGACY_FOLDERS)}
+def check_links(page, is_guide):
     errors = []
     for item, href in page.link_attrs():
         label = f"{page.route}:{item.line} {href!r}"
@@ -150,11 +145,12 @@ def check_links(page, original):
         if url.scheme not in ("http", "https") or url.hostname != HOST:
             continue
         path = unquote(url.path) or "/"
-        dropped = original is not None and any(path.rstrip("/") == folder or path.startswith(folder + "/")
-                                               for folder in DROPPED_FOLDERS)
+        dropped = is_guide and item.in_main and any(
+            path.rstrip("/") == folder or path.startswith(folder + "/") for folder in DROPPED_FOLDERS
+        )
         if not href.strip() or dropped:
             errors.append(label)
-        elif path != "/" and not resolves(SITE, path) and not (path in carried and resolves(ROOT, path)):
+        elif not resolves(SITE, path):
             errors.append(label)
         elif url.fragment and path == page.route and not any(
             element.attrs.get("id") == unquote(url.fragment) for element in page.elements
@@ -206,8 +202,8 @@ def main():
             f"{p.route} contains {sentence!r}" for p, old in pairs
             for sentence in sorted(set(price_sentences(p)) - set(price_sentences(old)))
         ]),
-        ("Internal links resolve or carry over from the live guides", [
-            error for route, p in pages.items() for error in check_links(p, originals.get(route))
+        ("Internal links resolve under site/", [
+            error for route, p in pages.items() for error in check_links(p, route in guide_routes)
         ]),
         ("Learn index links to every guide", check_index(pages.get(INDEX), guide_routes)),
     ]

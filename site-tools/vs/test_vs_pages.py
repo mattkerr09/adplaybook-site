@@ -142,8 +142,6 @@ def check_links(pages):
             if url.hostname != "adplaybook.app" or url.scheme not in ("http", "https"):
                 continue
             path = unquote(url.path) or "/"
-            if path == "/" and not url.fragment:
-                continue
             target = SITE / path.lstrip("/")
             if target.is_dir():
                 target /= "index.html"
@@ -221,7 +219,7 @@ def main():
         ("Three visible questions and answers match the FAQ JSON-LD", [
             route for route, (page, _) in comparisons.items() if not check_faq(page)
         ]),
-        ("All internal links resolve in site/ or link to /", check_links(pages)),
+        ("All internal links resolve in site/", check_links(pages)),
     ]
     # Keep the original dates in the test while allowing later reads to be data changes.
     read_days = {rival["read_at"][:10] for rival in rivals.values()}

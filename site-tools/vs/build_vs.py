@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the comparison pages from dated pricing reads."""
+"""Build the rival pages from dated plan reads."""
 
 import argparse
 from datetime import date, datetime, timezone
@@ -16,16 +16,17 @@ HERE = Path(__file__).resolve().parent
 SITE = HERE.parents[1] / "site"
 BASE = "https://adplaybook.app/vs/"
 PRO_PRICE = "$39 once"
+CHROME = run_path(str(HERE.parent / "build_chrome.py"))
 SALE_NOTE = "This was a sale price on the day we read it. Check their page for today's price."
-SCOPE = """  <h2>What we did not check</h2>
-  <p>We did not test the output, speed, features or support of the tools we compared with AdPlaybook.</p>"""
+SCOPE = """  <h2>About these plan guides</h2>
+  <p>We read the listed plans and prices on the dates shown.</p>"""
 ADPLAYBOOK_PLANS = f"""  <h2 id="adplaybook-plans">AdPlaybook plans</h2>
   <div class="tbl-wrap">
     <table aria-labelledby="adplaybook-plans">
       <thead><tr><th scope="col">Plan</th><th scope="col">Price</th><th scope="col">What you get</th></tr></thead>
       <tbody>
         <tr><th scope="row">Free</th><td>Free</td><td>Make picture and motion ads from your website and product photos. See where each line of ad text came from on your site.</td></tr>
-        <tr><th scope="row">Pro</th><td>{PRO_PRICE}</td><td>Use one key on up to 3 computers at a time.</td></tr>
+        <tr><th scope="row">Pro</th><td>{PRO_PRICE}</td><td>One Pro key covers up to 3 computers at a time.</td></tr>
       </tbody>
     </table>
   </div>
@@ -43,10 +44,10 @@ def display_day(day):
 
 def index_content(rivals):
     links = "\n".join(
-        f'    <li><a href="/vs/{slug}/">{escape(rival["name"])} vs AdPlaybook</a></li>'
+        f'    <li><a href="/vs/{slug}/">{escape(rival["name"])} plan guide</a></li>'
         for slug, rival in rivals.items()
     )
-    return f"""  <h1>Compare AdPlaybook plans and prices</h1>
+    return f"""  <h1>AdPlaybook and other ad makers</h1>
   <ul>
 {links}
   </ul>
@@ -57,11 +58,6 @@ def rival_content(rival, day, faq):
     name = escape(rival["name"])
     url = escape(rival["pricing_url"])
     plans = rival["plans"]
-    monthly_rate = any(plan["billing_basis"].lower().startswith("per month") for plan in plans)
-    audience = (
-        f"{name} has plans for people who want a price shown by the month."
-        if monthly_rate else f"If you are considering {name}, check its plan prices below."
-    )
     rows = []
     for plan in plans:
         price = escape(plan["price"])
@@ -69,7 +65,7 @@ def rival_content(rival, day, faq):
             price += "<br><small>Sale price</small>"
         rows.append(
             f'        <tr><th scope="row">{escape(plan["name"])}</th>'
-            f'<td>{price}</td><td>{escape(plan["billing_basis"])}</td></tr>'
+            f'<td data-rival-price="{escape(plan["name"])}">{price}</td><td>{escape(plan["billing_basis"])}</td></tr>'
         )
     plan_rows = "\n".join(rows)
     sale_note = (
@@ -79,8 +75,8 @@ def rival_content(rival, day, faq):
         f"    <details><summary>{escape(question)}</summary><p>{escape(answer)}</p></details>"
         for question, answer in faq
     )
-    return f"""  <h1>{name} alternative that you pay for once</h1>
-  <p class="lede">AdPlaybook is for people who want to make picture and motion ads from their website and product photos. {audience}</p>
+    return f"""  <h1>{name} and AdPlaybook</h1>
+  <p class="lede">Find the plans listed by {name} on the date below. AdPlaybook makes picture and motion ads from your website and product photos.</p>
   <h2>{name} plans</h2>
   <div class="tbl-wrap">
     <table>
@@ -123,10 +119,12 @@ def render_pages(rivals, dates):
                     for question, answer in faq
                 ],
             }) + "\n"
+        route = canonical.removeprefix("https://adplaybook.app")
         page = template.substitute(
             title=escape(title), description=escape(description),
             canonical=escape(canonical), checked_at=day, checked_date=display_day(day),
             content=content, faq_schema=faq_schema,
+            header=CHROME["header"](route), footer=CHROME["footer"](),
         )
         reader = kit["PageReader"]()
         reader.feed(page)
@@ -139,8 +137,8 @@ def render_pages(rivals, dates):
     names = [rival["name"] for rival in rivals.values()]
     name_list = ", ".join(names[:-1]) + " and " + names[-1]
     yield "vs/index.html", render(
-        "AdPlaybook comparisons | Plans and prices",
-        f"Find plan prices for {name_list}, with read dates and links to their pricing pages. See how AdPlaybook charges.",
+        "AdPlaybook and other ad makers | Plan guides",
+        f"Find dated plan details for {name_list}. Each guide links to the source and explains what AdPlaybook offers.",
         BASE, max(dates.values()), index_content(rivals),
     )
     for slug, rival in rivals.items():
@@ -154,8 +152,8 @@ def render_pages(rivals, dates):
              "AdPlaybook is still in development. You can sign up for an email when it is ready."),
         )
         yield f"vs/{slug}/index.html", render(
-            f"{name} alternative | Pay once for AdPlaybook Pro",
-            f"See the prices we read on the {name} pricing page. Compare its plans with AdPlaybook Free and see how you will pay for Pro.",
+            f"{name} and AdPlaybook | Plan details",
+            f"See the plans we read on the {name} pricing page and when we read them. Find out what comes with AdPlaybook Free and Pro.",
             BASE + slug + "/", day, rival_content(rival, day, faq), faq,
         )
 
