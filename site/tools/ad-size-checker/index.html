@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en" data-kit-layout="showcase" data-kit-type="clean">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ad size checker for pictures and videos | AdPlaybook</title>
+<meta name="description" content="Check the shape, size, and length of an ad for Meta, TikTok, Google, or YouTube. See the placement rules and keep-clear areas. Free in your browser.">
+<link rel="canonical" href="https://adplaybook.app/tools/ad-size-checker/">
+<meta name="robots" content="index,follow">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#060814">
+<meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob:; media-src blob:; font-src 'self'; connect-src https://kerr-subscribe.kerrco.workers.dev; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://adplaybook.app/tools/ad-size-checker/">
+<meta property="og:site_name" content="AdPlaybook">
+<meta property="og:title" content="Ad size checker for pictures and videos | AdPlaybook">
+<meta property="og:description" content="Check the shape, size, and length of an ad and see where it fits. Your file stays in your browser.">
+<meta property="og:image" content="https://adplaybook.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AdPlaybook">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ad size checker for pictures and videos | AdPlaybook">
+<meta name="twitter:description" content="Check picture and video ad sizes in your browser.">
+<meta name="twitter:image" content="https://adplaybook.app/og.png">
+<!-- look:font /fonts/clashdisplay-500.woff2 -->
+<link rel="stylesheet" href="/starter-critical.css">
+<link rel="stylesheet" href="/starter.css">
+<link rel="stylesheet" href="./checker.css">
+<script defer src="/site-config.js"></script>
+<script defer src="/starter.js"></script>
+<script type="module" src="./page.mjs"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Ad size checker",
+      "url": "https://adplaybook.app/tools/ad-size-checker/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://adplaybook.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Ad size checker",
+          "item": "https://adplaybook.app/tools/ad-size-checker/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://adplaybook.app/tools/ad-size-checker/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I use the same picture in a feed and a Story?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Meta lists different shapes for Feed and Stories. Check both rows before using one picture for both."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why can my picture have the right shape and still be too small?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Shape compares width to height. Some placements, such as Google Performance Max, also need a minimum width and height in pixels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What shape should I use for a YouTube Shorts ad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the vertical shape in the Shorts row under Video. The preview shows where to keep text and logos clear of the edges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the TikTok carousel file size have to be under the listed limit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TikTok lists the carousel picture size limit as a recommendation. The checker flags files over that weight as a recommendation too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a square picture fit more than one placement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Meta, TikTok, and Google all list square picture placements. Compare the minimum size and file weight for each row."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to checker</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><img src="/favicon.svg" width="24" height="24" alt="">AdPlaybook</a>
+    <nav class="nav-links" aria-label="Ad tools">
+      <a href="/tools/ad-size-checker/" aria-current="page">Ad size checker</a>
+      <a href="/check/">Copy limit checker</a>
+      <a href="/specs/">Specs</a>
+    </nav>
+    <details class="nav-menu">
+      <summary aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </summary>
+      <nav class="nav-menu-panel" aria-label="Ad tools">
+        <a href="/tools/ad-size-checker/" aria-current="page">Ad size checker</a>
+        <a href="/check/">Copy limit checker</a>
+        <a href="/specs/">Specs</a>
+      </nav>
+    </details>
+  </div>
+</header>
+<main id="main">
+  <section class="tool-hero" aria-labelledby="tool-title">
+    <div class="wrap tool-intro">
+      <div>
+        <nav class="tool-crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Ad size checker</span></nav>
+        <h1 id="tool-title" class="h-xl">Ad size checker</h1>
+        <p class="lede">See where your picture or video fits before you run it. Check ad sizes for Meta, TikTok, Google, and YouTube.</p>
+      </div>
+      <div class="file-picker">
+        <div id="drop-zone">
+          <span class="picker-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="6" width="22" height="20" rx="4"/><circle cx="12" cy="13" r="2"/><path d="m6 22 6-4 4 3 5-6 6 6"/></svg>
+          </span>
+          <p class="drop-title">Drop a picture or video</p>
+          <p class="formats">PNG, JPG, WebP, GIF · MP4, MOV, WebM</p>
+          <label class="file-control">
+            <input id="ad-file" type="file" accept=".png,.jpg,.jpeg,.webp,.gif,.mp4,.mov,.webm,image/png,image/jpeg,image/webp,image/gif,video/mp4,video/quicktime,video/webm" aria-describedby="file-privacy" disabled>
+            <span class="btn btn-primary">Choose a file</span>
+          </label>
+        </div>
+        <p id="file-privacy" class="hero-check-privacy">Your file stays on this device. This page reads its size in your browser and sends nothing.</p>
+        <p id="file-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        <noscript><p>Turn on JavaScript to read a file in your browser.</p></noscript>
+      </div>
+    </div>
+  </section>
+  <section class="placements" aria-labelledby="placements-title">
+    <div class="wrap">
+      <div id="file-summary" class="file-summary" hidden>
+        <h2 id="file-name"></h2>
+        <dl id="file-metrics"></dl>
+      </div>
+      <div id="keep-clear" class="preview" hidden>
+        <div>
+          <h2 class="h-md">Keep-clear preview</h2>
+          <p>Keep key text and logos out of the shaded areas.</p>
+          <label for="preview-placement">Placement</label>
+          <select id="preview-placement"></select>
+          <ul id="preview-key" aria-live="polite"></ul>
+        </div>
+        <canvas id="preview-canvas" role="img" aria-label="Your file with the keep-clear areas shaded"></canvas>
+      </div>
+      <div class="placement-heading">
+        <div>
+          <h2 id="placements-title" class="h-md">Sizes by placement</h2>
+          <p>Compare your file with AdPlaybook’s export sizes and the platform limits listed here.</p>
+        </div>
+        <div class="media-switch" role="group" aria-label="File type">
+          <button type="button" data-media="pictures" aria-pressed="true" aria-controls="placement-results">Pictures</button>
+          <button type="button" data-media="videos" aria-pressed="false" aria-controls="placement-results">Video</button>
+        </div>
+      </div>
+      <p id="video-note" class="video-note" hidden>AdPlaybook plans to make videos in <span id="export-lengths"></span> second cuts. The table shows where we have dated platform size rules.</p>
+      <div id="placement-results"></div>
+    </div>
+  </section>
+  <section class="size-faq" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <h2 id="faq-title" class="h-md">Ad size questions</h2>
+      <div class="faq">
+        <details>
+          <summary>Can I use the same picture in a feed and a Story?</summary>
+          <p>Meta lists different shapes for Feed and Stories. Check both rows before using one picture for both.</p>
+        </details>
+        <details>
+          <summary>Why can my picture have the right shape and still be too small?</summary>
+          <p>Shape compares width to height. Some placements, such as Google Performance Max, also need a minimum width and height in pixels.</p>
+        </details>
+        <details>
+          <summary>What shape should I use for a YouTube Shorts ad?</summary>
+          <p>Use the vertical shape in the Shorts row under Video. The preview shows where to keep text and logos clear of the edges.</p>
+        </details>
+        <details>
+          <summary>Does the TikTok carousel file size have to be under the listed limit?</summary>
+          <p>TikTok lists the carousel picture size limit as a recommendation. The checker flags files over that weight as a recommendation too.</p>
+        </details>
+        <details>
+          <summary>Can a square picture fit more than one placement?</summary>
+          <p>Yes. Meta, TikTok, and Google all list square picture placements. Compare the minimum size and file weight for each row.</p>
+        </details>
+      </div>
+      <p class="related-tool">You can check your ad text with the <a href="/check/">copy limit checker</a>.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap sub-wrap">
+    <form id="sub-form" class="sub" method="post" hidden>
+      <h2 class="sub-label">Get one email when AdPlaybook is ready</h2>
+      <p class="sub-why">AdPlaybook for Mac and Windows will make ads in every size here from your product photos and your website, on your computer. It will cost <span data-cfg="price.regular_line">$39 once</span>.</p>
+      <div class="sub-row">
+        <label for="sub-email">Email address</label>
+        <input id="sub-email" name="email" type="email" required autocomplete="email" autocapitalize="off" spellcheck="false">
+        <button type="submit" class="btn btn-primary btn-sm">Email me at launch</button>
+      </div>
+      <input type="hidden" name="source" value="adplaybook-launch">
+      <div class="sub-hp" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <p class="sub-fine"><a href="/privacy/">Privacy</a></p>
+      <p class="sub-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+  <div class="wrap foot">
+    <div>AdPlaybook</div>
+    <nav class="links" aria-label="Footer">
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+      <a href="mailto:support@adplaybook.app">support@adplaybook.app</a>
+    </nav>
+  </div>
+  <div class="wrap foot kco"><a href="https://kerrandcompanyholdings.com/">Made by Kerr &amp; Company</a></div>
+</footer>
+</body>
+</html>
