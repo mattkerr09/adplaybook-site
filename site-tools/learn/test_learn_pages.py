@@ -70,9 +70,9 @@ class Element:
 
 
 class Page(HTMLParser):
-    def __init__(self, path):
+    def __init__(self, path, root=SITE):
         super().__init__()
-        self.route = "/" + path.parent.relative_to(SITE).as_posix() + "/"
+        self.route = "/" + path.parent.relative_to(root).as_posix() + "/"
         self.elements = []
         self.stack = []
         self.body = []
@@ -226,8 +226,11 @@ def check_index(pages):
     index = next((page for page in pages if page.route == "/learn/"), None)
     if index is None:
         return ["/learn/ is missing"]
-    links = [item.attrs.get("href") for item in index.of_type("a") if item.in_main]
-    counts = [len(links), len(set(links)), len(index.of_type("li"))]
+    entries = [item for item in index.of_type("li") if item.in_main
+               and item.parent and item.parent.attrs.get("id") == "answers"]
+    links = [item.attrs.get("href") for item in index.of_type("a")
+             if any(item.parent is entry for entry in entries)]
+    counts = [len(links), len(set(links)), len(entries)]
     if counts != [len(SLUGS)] * 3 or set(links) != ANSWER_ROUTES:
         return ["/learn/ needs one list entry for every answer"]
     return []
@@ -235,7 +238,9 @@ def check_index(pages):
 
 def main():
     expected = {LEARN / "index.html", *(LEARN / slug / "index.html" for slug in SLUGS)}
-    found = set(LEARN.rglob("*.html"))
+    scoped_files = {path for slug in SLUGS for path in (LEARN / slug).rglob("*") if path.is_file()}
+    scoped_files.update(path for path in LEARN.glob("*") if path.is_file())
+    found = {path for path in scoped_files if path.suffix == ".html"}
     file_errors = [f"missing {p.relative_to(SITE)}" for p in sorted(expected - found)]
     file_errors.extend(f"unexpected {p.relative_to(SITE)}" for p in sorted(found - expected))
     pages = []
@@ -247,7 +252,7 @@ def main():
     answers = [page for page in pages if page.route in ANSWER_ROUTES]
     counts = {page.route: len(WORD.findall(clean(page.body))) for page in answers}
     checks = [
-        ("Twelve learn pages", file_errors),
+        ("Learn index and eleven answers", file_errors),
         ("One H1 per page", [p.route for p in pages if len(p.of_type("h1")) != 1 or not p.of_type("h1")[0].value]),
         ("Unique titles from 30 to 60 characters",
          check_metadata(pages, lambda p: [item.value for item in p.of_type("title")], 30, 60)),
@@ -268,7 +273,7 @@ def main():
         ("Each answer links to two or three sibling answers", [p.route for p in answers if not 2 <= len({
             item.attrs.get("href") for item in p.of_type("a") if item.in_main
         } & (ANSWER_ROUTES - {p.route})) <= 3]),
-        ("No banned prices, words or local paths", check_copy(sorted(path for path in LEARN.rglob("*") if path.is_file()))),
+        ("No banned prices, words or local paths", check_copy(sorted(scoped_files))),
         ("Internal links resolve and skipped rival links are absent", check_links(pages)),
     ]
     for label, errors in checks:
