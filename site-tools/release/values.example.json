@@ -1,0 +1,10 @@
+{
+  "buy_url": "https://example.invalid/adplaybook-pro",
+  "hub_slug": "rehearsal-adplaybook",
+  "mac_url": "https://example.invalid/AdPlaybook-example-mac.dmg",
+  "windows_url": "https://example.invalid/AdPlaybook-example-win.exe",
+  "version": "99.88.77",
+  "mac_size": "123 MB",
+  "windows_size": "234 MB",
+  "release_date": "2099-01-02"
+}
