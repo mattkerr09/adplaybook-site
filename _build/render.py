@@ -1151,8 +1151,14 @@ from content import DMG as DOWNLOAD  # noqa: E402
 # Cookieless and carries no personal data, but the privacy page discloses it by
 # name regardless — it previously claimed there was no script at all, which was
 # false the moment this went live.
-ANALYTICS = ('<script defer data-domain="adplaybook.app" '
-             'src="https://plausible.io/js/script.js"></script>'
+# Our own Plausible server since 2026-12-03 (RULES 82); plausible.io removed.
+ANALYTICS = ('<!-- Privacy-friendly analytics by Plausible -->\n'
+             '<script async src="https://stats.kerrandcompanyholdings.com/js/pa-ZjkWffWKp7Xya4NHAWDwx.js"></script>\n'
+             '<script>\n'
+             '  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},'
+             'plausible.init=plausible.init||function(i){plausible.o=i||{}};\n'
+             '  plausible.init()\n'
+             '</script>'
              # Sled affiliate attribution. It sets a ta_ref cookie only when a
              # visitor arrives through an affiliate link, so an ordinary visitor
              # gets no cookie at all — which is why the privacy page describes it
