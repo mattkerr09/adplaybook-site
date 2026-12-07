@@ -157,7 +157,7 @@ def _bnpl_section() -> str:
 #: STATIC buy link does nothing at all — measured with a baseline on this very
 #: product: bare 0 mentions / return_url 0 / redirect_url 1, and the session
 #: field reads back as "return_url":"https://adplaybook.app/thank-you/".
-CHECKOUT = ("https://checkout.dodopayments.com/buy/pdt_0NlgduBtaHbj0V2WvTCqG"
+CHECKOUT = ("https://checkout.dodopayments.com/buy/pdt_0Nt544PCxpejY1o7R69xO"
             "?redirect_url=https%3A%2F%2Fadplaybook.app%2Fthank-you%2F")
 
 
