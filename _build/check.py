@@ -656,7 +656,7 @@ def main() -> int:
         html = re.sub(r"<style\b[^>]*>.*?</style>", "", html,
                       flags=re.S | re.I)
         for m in re.findall(r'class="([^"]+)"', html):
-            used.update(m.split())
+            used.update(c for c in m.split() if not c.startswith("plausible-event-name="))
     for name in sorted(used - defined):
         fails.append(f"class .{name} is used in HTML but defined nowhere in the CSS")
 
