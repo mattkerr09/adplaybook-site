@@ -337,6 +337,14 @@ def without_spans(page, spans):
     return "".join(copy)
 
 
+# A platform's own button label, quoted in a q that cites the guide it was read from. Each entry is
+# one exact label on one page (the app records it in backend/adkit/platforms/linkedin.json).
+PLATFORM_LABELS = {
+    ("/specs/linkedin/", "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/ads/"
+                         "account-structure/create-and-manage-creatives"): {"Unlock Full Document"},
+}
+
+
 def wording(pages, llms):
     errors = []
     exempt = []
@@ -345,6 +353,8 @@ def wording(pages, llms):
         quotes = [span for span in page.quote_spans
                   if span[0].attrs.get("cite") == page.rival.get("pricing_url")
                   and span[0].value in {plan["quote"] for plan in page.rival.get("plans", [])}]
+        quotes += [span for span in page.quote_spans
+                   if span[0].value in PLATFORM_LABELS.get((page.route, span[0].attrs.get("cite")), ())]
         exempt.extend(f"{page.route}:{item.line}" for item, _, _ in quotes)
         try:
             fields = [without_spans(page, quotes), *public_fields(page)]

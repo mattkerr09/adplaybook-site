@@ -25,7 +25,7 @@ RIVAL_INTROS = {
     "canva": "Canva showed a Free plan as well as its paid plans. The Pro row gives the price for one person. The Business row gives a price per person.",
 }
 SCOPE = """  <h2>About these plan guides</h2>
-  <p>We read the listed plans and prices on the dates shown.</p>"""
+  <p>We read the listed plans and prices on the dates shown. We did not test the output, speed, features or support of these tools.</p>"""
 ADPLAYBOOK_PLANS = """  <h2 id="adplaybook-plans">AdPlaybook plans</h2>
   <div class="tbl-wrap">
     <table aria-labelledby="adplaybook-plans">
