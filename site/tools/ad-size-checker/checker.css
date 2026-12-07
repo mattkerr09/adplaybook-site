@@ -23,7 +23,7 @@
   gap: .55rem;
   margin-bottom: .9rem;
   color: var(--grey);
-  font-size: .85rem;
+  font-size: .875rem;
 }
 
 .tool-crumbs a {
@@ -92,7 +92,7 @@
 .formats {
   margin: 0 0 .55rem;
   color: var(--grey);
-  font-size: .85rem;
+  font-size: .875rem;
 }
 
 .file-control {
@@ -263,7 +263,7 @@
 }
 
 #placement-results summary {
-  font-size: .85rem;
+  font-size: .875rem;
 }
 
 #placement-results summary::after {

@@ -21,7 +21,8 @@ export default defineConfig({
     { name: 'phone-light', use: { viewport: phone, colorScheme: 'light', hasTouch: true } },
     {
       name: 'phone-dark',
-      use: { viewport: phone, colorScheme: 'dark', hasTouch: true, reducedMotion: 'reduce' },
+      // Playwright 1.62 applies reducedMotion only through contextOptions; the spec reads use.reducedMotion.
+      use: { viewport: phone, colorScheme: 'dark', hasTouch: true, reducedMotion: 'reduce', contextOptions: { reducedMotion: 'reduce' } },
     },
     { name: 'zoom-200', use: { viewport: { width: 640, height: 400 }, colorScheme: 'light' } },
   ],

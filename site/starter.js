@@ -127,6 +127,22 @@ window.SITE_CONFIG = /* config:begin */ {
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest ? e.target.closest('.nav-menu-panel a') : null;
     if (a) { var d = a.closest('details'); if (d) d.open = false; }
+    // The skip link must move focus into main, not only scroll: main is not focusable on its own.
+    var skip = e.target && e.target.closest ? e.target.closest('a.skip[href^="#"]') : null;
+    var target = skip && document.getElementById(skip.getAttribute('href').slice(1));
+    if (target) {
+      if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+      target.focus();
+    }
+  });
+  // Escape closes the open phone menu and gives focus back to its button.
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var d = document.querySelector('details.nav-menu[open]');
+    if (!d) return;
+    d.open = false;
+    var s = d.querySelector('summary');
+    if (s) s.focus();
   });
 })();
 
@@ -424,10 +440,18 @@ window.SITE_CONFIG = /* config:begin */ {
   if (window.__kitSub) return; window.__kitSub = true;
   var f = document.getElementById('sub-form'); if (!f) return;
   var C = (window.SITE_CONFIG || {}).signup || {}, msg = f.querySelector('.sub-msg'), go = f.querySelector('button');
+  // Show our own error in the status line, linked to the field, instead of the browser's bubble.
+  f.noValidate = true;
+  if (msg && !msg.id) msg.id = 'sub-msg';
   f.addEventListener('submit', function (e) {
     e.preventDefault();
     var email = (f.email.value || '').trim();
-    if (email.indexOf('@') < 1) { msg.textContent = C.bad_email || ''; msg.className = 'sub-msg is-bad'; f.email.focus(); return; }
+    if (email.indexOf('@') < 1 || !f.email.checkValidity()) {
+      msg.textContent = C.bad_email || ''; msg.className = 'sub-msg is-bad';
+      f.email.setAttribute('aria-invalid', 'true'); f.email.setAttribute('aria-describedby', msg.id);
+      f.email.focus(); return;
+    }
+    f.email.removeAttribute('aria-invalid');
     go.disabled = true; msg.textContent = ''; msg.className = 'sub-msg';
     var body = new URLSearchParams(new FormData(f)); body.set('site', location.hostname);
     fetch(C.endpoint || f.action, { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' }, body: body })

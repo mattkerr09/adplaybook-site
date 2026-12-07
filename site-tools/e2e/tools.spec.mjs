@@ -67,7 +67,9 @@ for (const [name, path] of [['home', '/'], ['download', '/download/']]) {
       'An invalid email must never be submitted').toEqual([]);
   });
 
-  test(`${path} signup sends only email and page name in the blocked request`, async ({ page }) => {
+  // The fields are the subscribe worker's contract (~/ops/subscribe-worker/worker.js): email, the
+  // form's source, the site host, and the empty website honeypot. Nothing else may be sent.
+  test(`${path} signup sends only the subscribe worker's fields in the blocked request`, async ({ page }) => {
     await page.goto(path);
     const form = page.locator('#sub-form');
     const address = 'browser-check@example.test';
@@ -84,7 +86,10 @@ for (const [name, path] of [['home', '/'], ['download', '/download/']]) {
     expect(request.failure()?.errorText, 'The signup request must be aborted before it is sent').toContain('ERR_ABORTED');
     expect(request.method()).toBe('POST');
     expect(request.headers()['content-type']).toMatch(/^application\/x-www-form-urlencoded\b/i);
+    const source = await form.locator('input[name="source"]').inputValue();
     expect([...new URLSearchParams(request.postData() ?? '')].sort(),
-      'The signup body must have exactly email and page fields').toEqual([['email', address], ['page', name]]);
+      'The signup body must have exactly email, site, source and the empty honeypot').toEqual([
+      ['email', address], ['site', new URL(page.url()).hostname], ['source', source], ['website', ''],
+    ]);
   });
 }

@@ -74,7 +74,7 @@
   background:var(--glass);color:var(--white);font:inherit;font-size:1rem;}
 .hero-check-row input::placeholder{color:var(--grey-dim);opacity:1;}
 .hero-check-row input:focus{outline:2px solid var(--accent-fg);outline-offset:1px;}
-.hero-check-privacy{margin:.8rem 0 0;font-size:.84rem;line-height:1.5;color:var(--grey-dim);}
+.hero-check-privacy{margin:.8rem 0 0;font-size:.875rem;line-height:1.5;color:var(--grey-dim);}
 .hero-check-result{margin-top:1.1rem;padding-top:1rem;border-top:1px solid var(--hair);font-size:.94rem;color:var(--grey);}
 .hero-check-result[hidden],.hero-check-next[hidden]{display:none;}
 .hc-items{list-style:none;padding:0;margin:.6rem 0;display:grid;gap:.35rem;}
@@ -246,11 +246,11 @@ footer{position:relative;border-top:1px solid var(--hair);padding:0 0 2.8rem;col
 .sub-why{margin:.5rem 0 1rem;color:var(--grey);font-size:.9rem;line-height:1.6;}
 .sub-row{display:flex;gap:.55rem;justify-content:center;flex-wrap:wrap;}
 .sub-row[hidden]{display:none;}
-.sub-row label{flex:0 0 100%;text-align:left;font-size:.85rem;color:var(--grey);}
+.sub-row label{flex:0 0 100%;text-align:left;font-size:.875rem;color:var(--grey);}
 .sub-row input{flex:1 1 15rem;min-width:0;padding:.62rem .85rem;border-radius:10px;border:1px solid var(--hair-lit);
   background:var(--glass);color:var(--white);font:inherit;font-size:.94rem;}
 .sub-row input:focus{outline:2px solid var(--accent-fg);outline-offset:1px;}
-.sub-fine{margin:.6rem 0 0;font-size:.8rem;line-height:1.5;color:var(--grey-dim);}
+.sub-fine{margin:.6rem 0 0;font-size:.875rem;line-height:1.5;color:var(--grey-dim);}
 .sub-fine a{color:inherit;}
 .sub-msg{margin:.7rem 0 0;font-size:.86rem;min-height:1.2em;color:var(--grey);}
 .sub-msg.is-bad{color:var(--warn);}
@@ -261,8 +261,12 @@ footer{position:relative;border-top:1px solid var(--hair);padding:0 0 2.8rem;col
 .foot-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));padding-block:1.5rem .2rem;}
 .foot-groups p{margin:0 0 .5rem;font-weight:600;color:var(--white);}
 .foot-groups ul{display:grid;gap:.35rem;list-style:none;margin:0;padding:0;}
-.page-checked{margin-block:1rem;color:var(--grey-dim);font-size:.8rem;}
-.kco{margin-top:1.4rem;padding-top:1.1rem;border-top:1px solid var(--hair);font-size:.84rem;}
+.page-checked{margin-block:1rem;color:var(--grey-dim);font-size:.875rem;}
+/* Text below 14 px fails the browser suite (site-tools/e2e/site.spec.mjs); small inside a table cell keeps 14 px. */
+td small{font-size:.875rem;}
+/* main takes focus from the skip link (starter.js) without a ring around the whole page. */
+main[tabindex="-1"]:focus{outline:none;}
+.kco{margin-top:1.4rem;padding-top:1.1rem;border-top:1px solid var(--hair);font-size:.875rem;}
 .kco a{text-decoration:underline;text-underline-offset:2px;}
 
 /* == component: found-question == */

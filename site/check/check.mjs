@@ -78,4 +78,27 @@ export function setupChecker(page) {
   draw();
 }
 
-if (typeof document !== 'undefined') setupChecker(document);
+// This page's security policy blocks starter.js (it has no network access), so the two keyboard
+// rules from starter.js's nav component live here too: the skip link focuses main, and Escape
+// closes the phone menu and returns focus to its button.
+export function setupKeyboard(doc) {
+  doc.addEventListener('click', (event) => {
+    const skip = event.target?.closest?.('a.skip[href^="#"]');
+    const target = skip && doc.getElementById(skip.getAttribute('href').slice(1));
+    if (!target) return;
+    if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+    target.focus();
+  });
+  doc.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    const menu = doc.querySelector('details.nav-menu[open]');
+    if (!menu) return;
+    menu.open = false;
+    menu.querySelector('summary')?.focus();
+  });
+}
+
+if (typeof document !== 'undefined') {
+  setupChecker(document);
+  setupKeyboard(document);
+}
