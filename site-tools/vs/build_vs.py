@@ -130,6 +130,7 @@ def render_pages(rivals, dates):
             content=content, faq_schema=faq_schema,
             header=CHROME["header"](route), footer=CHROME["footer"](),
         )
+        page = CHROME["analytics_head"](page, config.get("analytics", {}).get("script", ""))
         reader = kit["PageReader"]()
         reader.feed(page)
         values = kit["Values"](config, datetime(day.year, day.month, day.day, tzinfo=timezone.utc))

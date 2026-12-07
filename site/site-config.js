@@ -15,6 +15,9 @@ window.SITE_CONFIG = /* config:begin */ {
     "support_email": "support@adplaybook.app",
     "language": "en"
   },
+  "analytics": {
+    "script": ""
+  },
   "org": {
     "name": "Kerr & Company",
     "legal_name": "Kerr & Company LLC",

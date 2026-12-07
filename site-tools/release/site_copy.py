@@ -31,24 +31,22 @@ def downloads(config):
     app = config["app"]
     day = date.fromisoformat(app["release_date"])
     label = f"{day:%B} {day.day}, {day.year}"
-    mac_url = escape(config["downloads"]["mac"])
-    win_url = escape(config["downloads"]["win"])
     mac_size = escape(config["download_sizes"]["mac"])
     win_size = escape(config["download_sizes"]["win"])
     version = escape(app["version"])
     return f"""<section aria-labelledby="installers-title">
     <h2 id="installers-title">Installers</h2>
     <p>Version <span data-cfg="app.version">{version}</span>. Released <time datetime="{day}">{label}</time>.</p>
-    <p><a class="btn btn-primary" href="{mac_url}" rel="nofollow noopener">Download for Mac</a> ·
+    <p><a class="btn btn-primary" href="/dl/?platform=mac">Download for Mac</a> ·
       <span data-cfg="download_sizes.mac">{mac_size}</span></p>
-    <p><a class="btn btn-primary" href="{win_url}" rel="nofollow noopener">Download for Windows</a> ·
+    <p><a class="btn btn-primary" href="/dl/?platform=win">Download for Windows</a> ·
       <span data-cfg="download_sizes.win">{win_size}</span></p>
   </section>"""
 
 
 def page_copy(route, page, config, signup_endpoint):
     if signup_endpoint:
-        page = page.replace(f" {signup_endpoint};", ";").replace("connect-src;", "connect-src 'self';")
+        page = page.replace(f" {signup_endpoint}", "").replace("connect-src;", "connect-src 'self';")
     if route == "/" or route.startswith("/vs/"):
         return page
     if route == "/download/":
@@ -75,16 +73,13 @@ def page_copy(route, page, config, signup_endpoint):
         page = page.replace(f"<li>Pro will cost {PRICE}.</li>",
                             f"<li>Pro costs {PRICE}. {buy_link('free-vs-pro')}</li>")
     elif route == "/contact/":
-        page = page.replace("Check when Pro goes on sale", "Buy Pro")
+        page = page.replace('<a href="/pricing/">Check when Pro goes on sale</a>', buy_link("contact"))
     elif route == "/support/":
         page = page.replace('For an email when the app is ready, <a href="/download/">sign up for launch news</a>.',
                             '<a href="/download/">Download AdPlaybook</a> for Mac or Windows.')
     elif route == "/privacy/":
         page = page.replace("and what the launch signup sends.", "and what this website sends.").replace(
             "    <p>If you sign up for the launch email, the form sends your email address to kerr-subscribe.kerrco.workers.dev.</p>\n", "",
-        ).replace(
-            "When sales open, checkout links go through kerr-affiliate-hub.kerrco.workers.dev.",
-            "The checkout opens when you choose to buy Pro. The installer link opens when you choose a download.",
         )
     elif route == "/learn/pay-once-ai-ad-maker-windows/":
         page = page.replace(

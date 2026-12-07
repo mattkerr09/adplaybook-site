@@ -25,6 +25,7 @@ KIT = run_path(str(TOOLS / "jsonld.py"))
 LOAD_CONFIG = KIT["load_config"]
 WHOLE = run_path(str(TOOLS / "test_whole_site.py"))
 LOCAL_PATH = WHOLE["LOCAL_PATH"]
+STATS_SCRIPT = WHOLE["STATS_SCRIPT"]
 IMAGE_TYPES = frozenset(".apng .avif .bmp .gif .ico .jfif .jpeg .jpg .png .svg .svgz .tif .tiff .webp".split())
 FONT_TYPES = frozenset(".woff .woff2 .ttf .otf .eot .ttc".split())
 CSS_COMMENT = re.compile(r"/\*.*?\*/", re.S)
@@ -388,7 +389,14 @@ def page_scripts(page, scripts):
 
     for item in scripts:
         if "src" in item.attrs:
-            add_file(item.attrs["src"], page.route)
+            src = item.attrs["src"]
+            if STATS_SCRIPT.fullmatch(src):
+                continue
+            if src == "/plausible-init.js":
+                if not local_file(src, page.route):
+                    errors.append(f"{page.route}: missing {src}")
+                continue
+            add_file(src, page.route)
         elif item.attrs.get("type", "").lower() not in DATA_SCRIPTS:
             inline += 1
             imports(item.value, page.route)
@@ -472,18 +480,7 @@ def check_head(page):
     return errors
 
 
-def rehearsal_links(config):
-    if config["app"].get("released") is not True:
-        return {}
-    example = json.loads((TOOLS / "release/values.example.json").read_text(encoding="utf-8"))
-    buy = config.get("checkout", {}).get("url")
-    mac, win = (config["downloads"].get(key) for key in ("mac", "win"))
-    if (buy, mac, win) != (example["buy_url"], example["mac_url"], example["windows_url"]):
-        return {}
-    return {"/buy/": {buy}, "/download/": {mac, win}}
-
-
-def check_links(page, support_addresses, sample_links):
+def check_links(page, support_addresses, released):
     errors = {name: [] for name in ("HTTPS links", "Safe external links and new tabs",
                                      "No local or staging links", "Support mailto")}
     editorial, company_links = [], 0
@@ -498,12 +495,14 @@ def check_links(page, support_addresses, sample_links):
         if url.scheme == "http":
             errors["HTTPS links"].append(label)
         host = url.hostname or ""
-        rehearsal = item.tag == "a" and key == "href" and value in sample_links
         private_web_address = url.scheme in {"http", "https"} and (
             PRIVATE_HOST.search(host) or "." not in host or re.fullmatch(r"[\d.]+", host)
             or ":" in host or host.endswith((".pages.dev", ".github.io"))
         )
-        if LOCAL_PATH.search(unquote(value)) or url.scheme == "file" or (private_web_address and not rehearsal):
+        forwarder = (released and item.tag == "a" and key == "href" and "data-forward" in item.attrs
+                     and url.scheme == "https" and url.netloc == "kerr-affiliate-hub.kerrco.workers.dev"
+                     and page.route in {"/buy/", "/dl/"} and url.path == page.route + "adplaybook")
+        if LOCAL_PATH.search(unquote(value)) or url.scheme == "file" or (private_web_address and not forwarder):
             errors["No local or staging links"].append(label)
         if url.scheme == "mailto" and unquote(url.path).lower() not in support_addresses:
             errors["Support mailto"].append(label)
@@ -532,9 +531,7 @@ def privacy(pages, config):
     navigation = {("site", "logo"), ("org", "url"), ("person", "url"),
                   ("downloads", "mac"), ("downloads", "win"), ("store", "url"),
                   ("cost_compare", "source_url"), ("checkout", "url")}
-    if config["app"].get("released") is True and not any(
-        "data-found-box" in item.attrs for page in pages for item in page.elements
-    ):
+    if not any("data-found-box" in item.attrs for page in pages for item in page.elements):
         navigation.add(("hub", "base"))
     used = set()
     for section, fields in config.items():
@@ -574,7 +571,11 @@ def privacy(pages, config):
     section = page.ids.get("website-privacy", [])
     if len(section) != 1:
         return ["Privacy needs one website-privacy section"]
-    named = {match[0].lower() for match in PUBLIC_HOST.finditer(section[0].value)}
+    copy = section[0].value
+    named = {match[0].lower() for match in PUBLIC_HOST.finditer(copy)}
+    stats = "stats.kerrandcompanyholdings.com"
+    if stats in used and "Plausible" in copy:
+        named.add(stats)
     return [*(f"Privacy omits {host}" for host in sorted(used - named)),
             *(f"Privacy lists {host}, missing from site code" for host in sorted(named - used))]
 
@@ -747,7 +748,6 @@ def main():
         addresses |= set(re.findall(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+", "".join(contact.main_text).lower()))
     config = LOAD_CONFIG(SITE / "site-config.js")
     released = config["app"].get("released") is True
-    sample_links = rehearsal_links(config)
     for page in pages:
         css, css_errors = page_css(page)
         rules = [rule for text, _ in css for rule in css_rules(CSS_COMMENT.sub("", text))]
@@ -759,7 +759,7 @@ def main():
                              "Table headers and scope", "No positive tabindex", "Visible focus style",
                              "Reduced motion"), ()),
             **access, **check_weight(page, css, css_errors), **check_head(page),
-            **check_links(page, addresses, sample_links.get(page.route, ())),
+            **check_links(page, addresses, released),
         }
         counts = Counter(normal(item.value).casefold() for item in page.with_tag("p") if normal(item.value))
         checks["No repeated paragraphs"] = [repr(value) for value, count in counts.items() if count > 1]

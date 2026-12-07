@@ -10,8 +10,10 @@ python3 -I site-tools/release/test_release_flip.py
 
 The test builds a release copy in a temp folder and runs the full gate on
 it. It also checks that every file in `site/` stayed byte for byte the same.
+Run `python3 -I site-tools/test_analytics_buy_dl.py` while the analytics
+setting is empty to test both analytics states and the forwarders.
 To keep a copy for review, run these commands. The links in this copy use
-`example.invalid`.
+the public forwarder address. Keep the rehearsal offline.
 
 ```sh
 rehearsal_work=$(mktemp -d) &&
@@ -21,6 +23,13 @@ rehearsal_work=$(mktemp -d) &&
 ```
 
 ## Release day
+
+To turn on analytics, set `"script": ""` under `"analytics"` in
+`site/site-config.js` to the real Plausible script filename. Use the
+`pa-` filename ending in `.js` from the Kerr & Company stats server.
+The flip rebuilds the copy of the config in `starter.js` and adds the
+script to every page. Run `python3 -I site-tools/build_chrome.py` if you
+need to refresh the source pages too.
 
 1. **HUMAN** Fill in the release values. Make a private working folder and
    copy `values.example.json` to it as `values.json`. Use public links and
@@ -34,7 +43,7 @@ rehearsal_work=$(mktemp -d) &&
    | Key | Where to get it |
    | --- | --- |
    | `buy_url` | Copy the public checkout link for AdPlaybook Pro from the Dodo product page. Check that Dodo returns buyers to `https://adplaybook.app/thank-you/`. |
-   | `hub_slug` | Copy the AdPlaybook product slug used in the affiliate hub config. Checkout and both installers use the direct links from this file. |
+   | `hub_slug` | Use `adplaybook`. The link service must have the Dodo checkout and both installer URLs for this slug. |
    | `mac_url` | Copy the direct link to the Apple silicon installer from the GitHub release. |
    | `windows_url` | Copy the direct link to the Windows x64 installer from the same release. |
    | `mac_size` | Copy the size of the Mac installer from the GitHub release. Include the unit, such as MB. |
@@ -56,8 +65,8 @@ rehearsal_work=$(mktemp -d) &&
    ```
 
 3. **HUMAN** Run the full gate on the copy. The `--root` form requires every
-   check to pass. The local check follows page links and compares release
-   links with the values file. Test the actual checkout and both downloads
+   check to pass. The local check verifies that Buy and installer links go
+   through `/buy/` and `/dl/`. Test the actual checkout and both downloads
    in a browser during the live checks.
 
    ```sh
@@ -78,7 +87,9 @@ rehearsal_work=$(mktemp -d) &&
    released files as the deploy. It compares live files with that folder.
    Use the released sitemap to make the IndexNow payload. Click through
    Buy, open the thank-you page, and check the Mac and Windows installers
-   before sending the sitemap or announcing the release.
+   before sending the sitemap or announcing the release. Check that
+   Plausible receives a page view, Buy, Download and Purchase. Monthly
+   Signup runs on the launch signup form before release.
 
 6. **HUMAN** If the release needs to roll back, follow the rollback steps
    in [DEPLOY.md](DEPLOY.md). Restore the Pages artifact from the old tag,

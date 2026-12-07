@@ -27,7 +27,7 @@ GATE = (
 )
 CHANGED_ASSETS = {
     "site-config.js", "starter.js", "llms.txt", "sitemap.xml",
-    "home/samples.mjs", "buy/page.mjs", "tools/ad-size-checker/page.mjs", "tools/ad-size-checker/browser.mjs",
+    "home/samples.mjs", "tools/ad-size-checker/page.mjs", "tools/ad-size-checker/browser.mjs",
 }
 
 
@@ -136,7 +136,7 @@ def rehearse(work):
         after = hashes(root)
         assert before.keys() == after.keys(), before.keys() ^ after.keys()
         changed = {name for name in before if before[name] != after[name]}
-        needed = {"site-config.js", "starter.js", "index.html", "home/samples.mjs", "buy/index.html", "download/index.html",
+        needed = {"site-config.js", "starter.js", "index.html", "home/samples.mjs", "buy/index.html", "dl/index.html", "download/index.html",
                   "pricing/index.html", "llms.txt"}
         assert needed <= changed, needed - changed
         unexpected = {name for name in changed - CHANGED_ASSETS if not name.endswith(".html")}

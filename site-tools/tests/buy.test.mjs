@@ -3,67 +3,117 @@ import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
-import { checkoutUrl } from "../release/buy.mjs";
+import { runInNewContext } from "node:vm";
+import { forwardTarget } from "../../site/buy/page.mjs";
 
 const configScript = readFileSync(new URL("../../site/site-config.js", import.meta.url), "utf8");
 const siteConfig = JSON.parse(configScript.split("/* config:begin */")[1].split("/* config:end */")[0]);
-const checkout = "https://example.invalid/adplaybook-pro?code=rehearsal";
-const released = {
-  app: { released: true },
-  checkout: { url: checkout },
-};
+const released = { ...siteConfig, app: { ...siteConfig.app, released: true } };
+const hub = "https://kerr-affiliate-hub.kerrco.workers.dev";
 
-test("buy stays on the signup page until the app is released", () => {
-  for (const config of [undefined, {}, { app: { released: true } }, { ...released, app: { released: false } }]) {
-    assert.equal(checkoutUrl(config, "?src=app-settings"), null);
+test("forwarders stay off until release", () => {
+  for (const kind of ["buy", "dl"]) {
+    for (const config of [undefined, {}, { app: { released: true } }, { ...released, app: { released: false } }]) {
+      assert.equal(forwardTarget(config, kind, "?src=app-settings&platform=win"), null);
+    }
   }
 });
 
-test("buy forwards valid source tags and drops other query values", () => {
-  for (const source of ["app-make-ads", "app-settings", "a", "a".repeat(40), "app-8"]) {
-    assert.equal(checkoutUrl(released, `?src=${source}&to=other`), checkout + "&metadata_src=" + source);
+test("Buy keeps valid source tags and ignores other query values", () => {
+  for (const source of ["home", "free-vs-pro", "app-settings", "a".repeat(40)]) {
+    assert.deepEqual(forwardTarget(released, "buy", `?src=${source}&to=other`), {
+      url: `${hub}/buy/adplaybook?src=${source}`,
+      name: "Buy",
+      props: { src: source },
+    });
   }
-  assert.equal(checkoutUrl(released, "?src=app%2Dsettings"), checkout + "&metadata_src=app-settings");
-  const fixed = checkout + "&metadata_src=fixed";
-  assert.equal(checkoutUrl({ ...released, checkout: { url: fixed } }, "?src=app-settings"), fixed);
-});
-
-test("buy keeps the checkout URL as given when the tag is missing or invalid", () => {
-  for (const query of ["", "?src=", "?src=App", "?src=a_b", "?src=a%2Fb", "?src=a%0A",
-    "?src=a+b", "?src=a%26to%3Db", "?src=" + "a".repeat(41)]) {
-    assert.equal(checkoutUrl(released, query), checkout, query);
+  assert.equal(forwardTarget(released, "buy", "?src=app%2Dsettings").props.src, "app-settings");
+  for (const query of ["", "?src=", "?src=App", "?src=a%2Fb", "?src=a%0A", "?src=a%26to%3Db", "?src=" + "a".repeat(41)]) {
+    assert.equal(forwardTarget(released, "buy", query).url, `${hub}/buy/adplaybook?src=buy-page`, query);
   }
 });
 
-test("the installed Buy page uses its config and the expected browser behavior", async () => {
+test("Download keeps the requested platform and ignores other query values", () => {
+  for (const platform of ["mac", "win"]) {
+    assert.deepEqual(forwardTarget(released, "dl", `?platform=${platform}&to=other`), {
+      url: `${hub}/dl/adplaybook?platform=${platform}`,
+      name: "Download",
+      props: { platform },
+    });
+  }
+  assert.equal(forwardTarget(released, "dl", "?platform=other").props.platform, "mac");
+});
+
+test("the pre-release Buy page still shows its signup form", async () => {
   const form = { hidden: true };
-  const redirects = [];
-  globalThis.window = {
-    SITE_CONFIG: siteConfig,
-    location: { search: "?src=app-make-ads", replace: (url) => redirects.push(url) },
-  };
+  globalThis.window = { SITE_CONFIG: { ...released, app: { released: false } } };
   globalThis.document = {
-    getElementById(id) {
-      assert.equal(id, "sub-form");
-      return form;
-    },
+    querySelectorAll: () => [],
+    getElementById: (id) => id === "sub-form" ? form : null,
   };
   try {
-    await import("../../site/buy/page.mjs");
-    if (siteConfig.app.released) {
-      assert.equal(form.hidden, true);
-      assert.deepEqual(redirects, [checkoutUrl(siteConfig, "?src=app-make-ads")]);
-    } else {
-      assert.equal(form.hidden, false);
-      assert.deepEqual(redirects, []);
-    }
+    await import("../../site/buy/page.mjs?signup");
+    assert.equal(form.hidden, false);
   } finally {
     delete globalThis.document;
     delete globalThis.window;
   }
 });
 
-test("the static Buy fallback and browser script match the release config", () => {
+test("forwarders send once, then leave with or without the analytics callback", async () => {
+  for (const [kind, search, platform, delivery] of [
+    ["buy", "?src=contact", undefined, "callback"],
+    ["dl", "?platform=win", "win", "timeout"],
+    ["dl", "?platform=mac", "mac", "disabled"],
+  ]) {
+    const links = kind === "buy" ? [{ dataset: { forward: kind } }] :
+      ["mac", "win"].map(value => ({ dataset: { forward: kind, platform: value } }));
+    const actions = [];
+    let timeout, callback;
+    globalThis.document = { querySelectorAll: () => links };
+    globalThis.window = {
+      SITE_CONFIG: released,
+      location: { search, replace: url => actions.push(["redirect", url]) },
+      setTimeout: fn => { timeout = fn; return 1; },
+      clearTimeout: () => {},
+    };
+    if (delivery !== "disabled") {
+      window.plausible = (name, options) => {
+        actions.push([name, options.props]);
+        callback = options.callback;
+      };
+    }
+    try {
+      const { url, name, props } = forwardTarget(released, kind, search);
+      await import(`../../site/buy/page.mjs?${delivery}`);
+      assert.equal(links.find(link => link.dataset.platform === platform).href, url);
+      if (delivery === "disabled") {
+        assert.deepEqual(actions, [["redirect", url]]);
+      } else {
+        assert.deepEqual(actions, [[name, props]]);
+        if (delivery === "callback") callback();
+        timeout();
+        callback();
+        assert.deepEqual(actions, [[name, props], ["redirect", url]]);
+      }
+    } finally {
+      delete globalThis.document;
+      delete globalThis.window;
+    }
+  }
+});
+
+test("the analytics init queues one Purchase per thank-you load", () => {
+  const source = readFileSync(new URL("../../site/plausible-init.js", import.meta.url), "utf8");
+  for (const pathname of ["/", "/buy/", "/dl/", "/thank-you/", "/thank-you/index.html"]) {
+    const window = { location: { pathname } };
+    runInNewContext(source, { window });
+    const events = Array.from(window.plausible.q ?? [], args => args[0]);
+    assert.deepEqual(events, pathname.startsWith("/thank-you/") ? ["Purchase"] : []);
+  }
+});
+
+test("the static fallback links match the site's release config", () => {
   const build = fileURLToPath(new URL("../build_buy.mjs", import.meta.url));
   execFileSync(process.execPath, [build, "--check"], { stdio: "pipe" });
 });

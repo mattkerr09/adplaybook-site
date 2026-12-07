@@ -17,6 +17,9 @@ window.SITE_CONFIG = /* config:begin */ {
     "support_email": "support@adplaybook.app",
     "language": "en"
   },
+  "analytics": {
+    "script": ""
+  },
   "org": {
     "name": "Kerr & Company",
     "legal_name": "Kerr & Company LLC",
@@ -177,9 +180,11 @@ window.SITE_CONFIG = /* config:begin */ {
     each('[data-sale-countdown]', function (el) { if (on) el.textContent = fmt(P.countdown_format, { left: left() }); });
     each('[data-dl][data-src]', function (el) {
       var k = el.getAttribute('data-dl'); if (k === 'auto' || !k) k = plat();
-      var to = (C.downloads || {})[k]; if (to) { el.href = hub('dl', el.getAttribute('data-src'), to); el.rel = 'nofollow noopener'; }
+      if (C.app.released && (C.downloads || {})[k]) { el.href = '/dl/?platform=' + k; el.rel = 'nofollow noopener'; }
     });
-    each('[data-buy][data-src]', function (el) { el.href = hub('buy', el.getAttribute('data-src')); el.rel = 'nofollow noopener'; });
+    each('[data-buy][data-src]', function (el) {
+      if (C.app.released) { el.href = '/buy/?src=' + encodeURIComponent(el.getAttribute('data-src')); el.rel = 'nofollow noopener'; }
+    });
     each('[data-store][data-src]', function (el) { if (C.store && C.store.url) { el.href = hub('dl', el.getAttribute('data-src'), C.store.url); el.rel = 'nofollow noopener'; } });
     if (!on && timer) { clearInterval(timer); timer = null; }
   }
@@ -191,7 +196,6 @@ window.SITE_CONFIG = /* config:begin */ {
 (function () {
   if (window.__kitSend) return; window.__kitSend = true;
   var C = window.SITE_CONFIG || {}, S = C.send_link || {}, site = (C.site && C.site.url) || location.origin;
-  function ev(name, props) { try { if (window.plausible) window.plausible(name, { props: props }); } catch (e) {} }
   function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; }
   function copy(t, done) {
     try { if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(function () { done(true); }, function () { done(false); }); return; } } catch (e) {}
@@ -206,7 +210,7 @@ window.SITE_CONFIG = /* config:begin */ {
       s.appendChild(el('p', 'sendlink-url'));
       var w = s.appendChild(el('p', 'sendlink-ways'));
       var c = w.appendChild(el('button', 'btn btn-ghost', S.copy)); c.type = 'button';
-      c.addEventListener('click', function () { copy(url, function (ok) { s.firstChild.textContent = ok ? S.copied : S.other; ev('Send Link Result', { result: ok ? 'copy' : 'copy-failed' }); }); });
+      c.addEventListener('click', function () { copy(url, function (ok) { s.firstChild.textContent = ok ? S.copied : S.other; }); });
       w.appendChild(el('a', 'btn btn-ghost', S.email));
       w.appendChild(el('a', 'btn btn-ghost', S.sms));
       host.parentNode.insertBefore(s, host.nextSibling);
@@ -222,13 +226,12 @@ window.SITE_CONFIG = /* config:begin */ {
   function send(b) {
     var url = site.replace(/\/$/, '') + location.pathname + '?utm_source=phone-share&utm_medium=share';
     var data = { title: S.title, text: S.text, url: url };
-    ev('Send Link', { where: b.getAttribute('data-send-link') || 'page' });
     if (typeof navigator.share === 'function') {
-      navigator.share(data).then(function () { box(b, url, S.shared, false); ev('Send Link Result', { result: 'shared' }); },
-        function () { box(b, url, S.other, true); ev('Send Link Result', { result: 'cancelled' }); });
+      navigator.share(data).then(function () { box(b, url, S.shared, false); },
+        function () { box(b, url, S.other, true); });
       return;
     }
-    copy(url, function (ok) { box(b, url, ok ? S.copied : S.other, true); ev('Send Link Result', { result: ok ? 'copied' : 'copy-failed' }); });
+    copy(url, function (ok) { box(b, url, ok ? S.copied : S.other, true); });
   }
   document.addEventListener('click', function (e) {
     var b = e.target && e.target.closest ? e.target.closest('[data-send-link]') : null;
@@ -381,7 +384,6 @@ window.SITE_CONFIG = /* config:begin */ {
       var current = ++request; next.hidden = true;
       out.hidden = false; out.querySelector('.hc-status').textContent = f.getAttribute('data-running');
       out.querySelector('.hc-items').textContent = ''; out.querySelector('.hc-summary').textContent = '';
-      try { if (window.plausible) window.plausible('Hero Check'); } catch (err) {}
       Promise.resolve().then(function () { return window.kitHeroCheck(v); }).then(function (r) {
         if (current !== request) return;
         var items = r.items == null ? [] : r.items;

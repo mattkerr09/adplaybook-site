@@ -12,7 +12,7 @@ import shutil
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
-from urllib.parse import unquote, urlsplit
+from urllib.parse import unquote, urljoin, urlsplit
 from xml.etree import ElementTree
 
 
@@ -33,7 +33,7 @@ CONFIG_FIELDS = {
 TOOLS = (
     "check.sh", "jsonld.py", "sitemap.py", "build_chrome.py", "build_buy.mjs",
     "build_ad_specs.py", "home/build_home.py", "home/picture-size.mjs",
-    "release/buy.mjs", "release/site_copy.py", "release/values.example.json",
+    "release/site_copy.py", "release/values.example.json",
     "vs/build_vs.py", "vs/page.html", "vs/rivals.json",
     "test_launch_pages.py", "test_whole_site.py",
 )
@@ -77,14 +77,14 @@ def read_values(path, *, allow_example=False):
         if value != value.strip() or PLACEHOLDER.search(unquote(value)):
             errors.append(f"{key} has a placeholder or extra space")
             continue
-        if not allow_example and key in {"hub_slug", "version", "release_date"} and value == example[key]:
+        if not allow_example and key in {"version", "release_date"} and value == example[key]:
             errors.append(f"{key} still has the rehearsal value")
             continue
         try:
             if key.endswith("_url"):
                 valid = https_destination(value, allow_example and value == example[key])
             elif key == "hub_slug":
-                valid = re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", value)
+                valid = value == "adplaybook"
             elif key == "version":
                 valid = re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+(?:[+-][a-zA-Z0-9.+-]+)?", value)
             elif key.endswith("_size"):
@@ -231,6 +231,45 @@ def output_placeholders(root, values):
             yield f"{path.relative_to(root)}:{line} has a placeholder"
 
 
+def forwarder_errors(pages, config, values, installer):
+    base = config["site"]["url"]
+    hub = config["hub"]["base"]
+    slug = config["hub"]["slug"]
+    buy_fallback = f"{hub}/buy/{slug}?src=buy-page"
+    dl_fallbacks = [f"{hub}/dl/{slug}?platform={platform}&src=dl-page" for platform in ("mac", "win")]
+    buy_links = set()
+    download_links = []
+    direct = {values["buy_url"], values["mac_url"], values["windows_url"]}
+    for route, page in pages.items():
+        anchors = [item for item in page.with_tag("a") if "href" in item.attrs]
+        fallbacks = [item.attrs["href"] for item in anchors if "data-forward" in item.attrs]
+        expected = {"/buy/": [buy_fallback], "/dl/": dl_fallbacks}.get(route, [])
+        if fallbacks != expected:
+            yield f"{route} has the wrong forwarder fallback links"
+        for item in anchors:
+            href = item.attrs["href"]
+            if href.startswith("#") or (href in expected and "data-forward" in item.attrs):
+                continue
+            url = urlsplit(urljoin(base + route, href))
+            path = unquote(url.path)
+            source = route.strip("/").replace("/", "-") or "home"
+            buy = (path.startswith("/buy/") or "checkout" in (url.hostname or "")
+                   or "data-buy" in item.attrs or item.value.startswith("Buy "))
+            download = (path.startswith("/dl/") or installer.search(path)
+                        or {"download", "data-dl"}.intersection(item.attrs))
+            if buy and href == f"/buy/?src={source}":
+                buy_links.add(route)
+            elif download and href in {"/dl/?platform=mac", "/dl/?platform=win"}:
+                if route == "/download/":
+                    download_links.append(href)
+            elif buy or download or url.geturl() in direct:
+                yield f"{route} skips a forwarder or has the wrong query: {href}"
+    if not {"/", "/pricing/", "/free-vs-pro/", "/contact/"} <= buy_links:
+        yield "Home, Pricing, Free vs Pro and Contact need Buy links"
+    if sorted(download_links) != ["/dl/?platform=mac", "/dl/?platform=win"]:
+        yield "/download/ needs one Download link per platform"
+
+
 def release_errors(root, config, values):
     whole = run_path(str(root.parent / "site-tools/test_whole_site.py"))
     pages = {page.route: page for page in (whole["Page"](file) for file in sorted(root.rglob("*.html")))}
@@ -245,31 +284,18 @@ def release_errors(root, config, values):
             yield f"{route} still has the launch signup form"
     if RELEASE_WORDS.search(llms):
         yield "/llms.txt has launch wording"
-    for route in ("/buy/", "/thank-you/"):
+    for route in ("/buy/", "/dl/", "/thank-you/"):
         page = pages[route]
         if not any("noindex" in re.split(r"[,\s]+", value.lower()) for value in page.meta("robots")):
             yield f"{route} needs noindex"
     buy = pages["/buy/"]
-    _, _, block = buy.path.read_text(encoding="utf-8").partition("<!-- buy:begin -->")
-    block, _, _ = block.partition("<!-- buy:end -->")
-    checkout = [unescape(url) for url in re.findall(r'\bhref="([^"]*)"', block)]
-    if checkout != [values["buy_url"]]:
-        yield "/buy/ needs one checkout link tied to buy_url"
+    yield from forwarder_errors(pages, config, values, whole["LAUNCH"]["INSTALLER"])
     price = config["price"]["regular_line"]
     if price not in buy.visible_copy:
         yield "/buy/ needs the Pro price"
     if not any(item.attrs.get("href") == "/download/" for item in pages["/"].with_tag("a")):
         yield "Home needs a Download link"
-    if not any(item.attrs.get("href", "").split("?", 1)[0] == "/buy/"
-               for route in ("/", "/pricing/", "/free-vs-pro/") for item in pages[route].with_tag("a")):
-        yield "Home, Pricing or Free vs Pro needs a Buy link"
     download = pages["/download/"]
-    urls = [item.attrs["href"] for item in download.with_tag("a") if "href" in item.attrs]
-    expected = {values["mac_url"], values["windows_url"]}
-    installer = whole["LAUNCH"]["INSTALLER"]
-    if ({url for url in urls if url in expected or installer.search(urlsplit(url).path)} != expected
-            or any(urls.count(url) != 1 for url in expected)):
-        yield "/download/ needs exactly the two installer links from the values file"
     for key in ("version", "mac_size", "windows_size"):
         if not re.search(rf"(?<![\w.]){re.escape(values[key])}(?![\w+-]|\.\d)", download.visible_copy):
             yield f"/download/ needs {key}"
