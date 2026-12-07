@@ -145,7 +145,9 @@ def build(specs):
         platform = PLATFORMS[output_id.split("_", 1)[0]]
         if not output["sources"]:
             raise ValueError(f"{output_id} has no sources")
-        for source in output["sources"]:
+        # The app keeps safe-zone evidence under safe_zone_basis (app 6d304a9).
+        basis = output.get("safe_zone_basis", {}).get("sources", [])
+        for source in output["sources"] + basis:
             citation(source)
             if source["placement"].startswith("YouTube vertical ") and source["field"] == "safe zone":
                 if source not in shorts_sources:
