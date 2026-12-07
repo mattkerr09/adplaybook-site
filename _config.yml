@@ -40,6 +40,10 @@ exclude:
   - .claude/
   - docs/        # audits and analysis written for us, not for readers
   - scripts/     # gates, not content
+  - site/        # the rebuilt site; served only through the Pages artifact (docs-site-deploy/DEPLOY.md)
+  - site-tools/  # its builders, checks and browser suite
+  - docs-site-deploy/
+  - workers/
   - DEPLOY.md
   - README.md
   - .gitignore
