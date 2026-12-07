@@ -15,7 +15,7 @@ from xml.etree import ElementTree
 SITE = Path(__file__).resolve().parents[1] / "site"
 BASE = "https://adplaybook.app"
 HOST = urlsplit(BASE).hostname
-NOINDEX = {"/404.html", "/buy/", "/thank-you/"}
+NOINDEX = {"/404.html", "/buy/", "/dl/", "/thank-you/"}
 LAUNCH_PAGES = NOINDEX | {
     "/about/", "/download/", "/free-vs-pro/", "/pricing/",
     "/privacy/", "/support/", "/terms/", "/tools/ad-size-checker/",
@@ -46,10 +46,10 @@ class Element:
 
 
 class Page(HTMLParser):
-    def __init__(self, path):
+    def __init__(self, path, root=SITE):
         super().__init__()
         self.path = path
-        relative = path.relative_to(SITE).as_posix()
+        relative = path.relative_to(root).as_posix()
         self.route = "/" + (relative[:-len("index.html")] if path.name == "index.html" else relative)
         self.elements = []
         self.open = []
@@ -209,7 +209,7 @@ def check_release_copy(pages):
                 path = unquote(urlsplit(urljoin(BASE + page.route, value)).path)
             except ValueError:
                 continue  # The link check reports malformed URLs.
-            if ("/dl/" in path.lower() or INSTALLER.search(path)
+            if ((item.tag == "a" and not value.startswith("#") and ("/dl/" in path.lower() or INSTALLER.search(path)))
                     or {"download", "data-dl", "data-store"} & item.attrs.keys()):
                 errors.append(f"{page.route}:{item.line} has a download link")
             if ((item.tag == "a" and not value.startswith("#") and re.match(r"^/buy(?:/|$)", path, re.I))

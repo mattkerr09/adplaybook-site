@@ -18,9 +18,8 @@ TOOLS = Path(__file__).resolve().parent
 LAUNCH = run_path(str(TOOLS / "test_launch_pages.py"))
 SITE, BASE, HOST = (LAUNCH[key] for key in ("SITE", "BASE", "HOST"))
 RIVALS = json.loads((TOOLS / "vs/rivals.json").read_text(encoding="utf-8"))
-NOINDEX = {"/buy/", "/thank-you/", "/404.html"}
-# The launch pages load all scripts and stylesheets from this site.
-ALLOWED_REMOTE_LOADS = frozenset()
+NOINDEX = LAUNCH["NOINDEX"]
+STATS_SCRIPT = run_path(str(TOOLS / "build_chrome.py"))["STATS_SCRIPT"]
 SUPPORT = "support@adplaybook.app"
 KEY_STEPS = ("On the Make ads screen, find AdPlaybook Pro, paste the key into "
              "the License key box and click Turn on Pro.")
@@ -198,7 +197,7 @@ def links_and_edges(pages):
     return errors, edges
 
 
-def unreachable(edges):
+def unreachable(edges, released):
     reached = {"/"}
     queue = deque([("/", 0)])
     while queue:
@@ -208,7 +207,8 @@ def unreachable(edges):
         for target in sorted(edges.get(route, set()) - reached):
             reached.add(target)
             queue.append((target, clicks + 1))
-    return sorted(edges.keys() - reached)
+    unlinked = set() if released else {"/buy/", "/dl/"}
+    return sorted(edges.keys() - reached - unlinked)
 
 
 def crawl_files(pages):
@@ -531,11 +531,11 @@ def images(pages):
 def remote_loads(pages):
     errors = []
 
-    def check(value, route):
+    def check(value, route, allow_stats=False):
         try:
             url = urlsplit(urljoin(BASE + route, value))
             same_origin = url.scheme == "https" and url.hostname == HOST and url.port in (None, 443)
-            if not same_origin and url.geturl() not in ALLOWED_REMOTE_LOADS:
+            if not same_origin and not (allow_stats and STATS_SCRIPT.fullmatch(value)):
                 errors.append(f"{route} loads {value!r}")
         except ValueError:
             errors.append(f"{route} has an invalid resource URL {value!r}")
@@ -549,7 +549,7 @@ def remote_loads(pages):
                  item.attrs.get("as") in {"script", "style"})
             )
             if resource:
-                check(value, page.route)
+                check(value, page.route, allow_stats=item.tag == "script")
         for item in page.elements:
             if item.tag == "style" or (item.tag == "script" and item.attrs.get("type", "") in {"module", ""}):
                 for value in REMOTE_IMPORT.findall(item.value):
@@ -574,7 +574,7 @@ def main():
         ("All 58 live paths exist under site/", live_paths(pages)),
         ("Every page uses the generated header and footer", chrome()),
         ("All internal page links and assets resolve", links),
-        ("Every page is within three clicks of Home", unreachable(edges)),
+        ("Linked pages are within three clicks of Home", unreachable(edges, released)),
         ("Sitemap lists exactly the indexable pages", crawl_files(pages)),
         ("llms.txt lists every section and robots.txt allows crawling", crawl_sections(pages, llms)),
         ("Unique titles, descriptions and canonicals with one H1 per page", metadata(pages)),

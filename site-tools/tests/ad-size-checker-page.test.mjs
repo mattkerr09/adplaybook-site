@@ -37,6 +37,8 @@ test("the page loads its own assets and links only to allowed addresses", () => 
       if (key === "content" && !/^(?:https?:)?\/\//i.test(value)) continue;
       const url = new URL(value, origin);
       if (url.origin === origin || value === "mailto:support@adplaybook.app") continue;
+      if (key === "src" && /^<script\s/i.test(tag) && /^pa-[A-Za-z0-9]+\.js$/.test(config.analytics?.script)
+        && value === `https://stats.kerrandcompanyholdings.com/js/${config.analytics.script}`) continue;
       assert.match(tag, /^<a\s/i, tag);
       assert.ok(sources.has(url.href) || url.href === "https://kerrandcompanyholdings.com/", tag);
     }

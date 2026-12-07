@@ -20,7 +20,8 @@
   - robots: "index,follow" everywhere; "noindex" only on the demo and thank-you pages.
   - CSP: scripts only from the site itself, plus the ONE inline head script, allowed by its sha256.
     That script sets html classes before first paint: js, handheld / win / mac and sale-dismissed (a
-    dismissed sale bar stays hidden), queues Plausible, and loads /starter.css without blocking render.
+    dismissed sale bar stays hidden) and loads /starter.css without blocking render.
+    build_chrome.py adds the Plausible init and script tags and allows the stats host when analytics.script is set.
     site-config.js and starter.js are deferred: nothing blocks the first paint. DM Sans has a metric-matched
     fallback. If you change one character of the inline script, recompute the hash:
       printf '%s' '<script body>' | openssl dgst -sha256 -binary | base64
@@ -67,11 +68,5 @@
 <noscript><link rel="stylesheet" href="/starter.css"></noscript>
 <script defer src="/site-config.js"></script>
 <script defer src="/starter.js"></script>
-<!-- Plausible: either the site's own pa- script through Plausible's proxy set-up (CSP stays script-src 'self'), or our
-     own Plausible server's script, https://stats.kerrandcompanyholdings.com/js/pa-<id>.js (Matthew's order, 25 Nov; add
-     https://stats.kerrandcompanyholdings.com to script-src). Plausible's hosted https://plausible.io/js/ is allowed only
-     until every site has moved. check.sh allows just these two. Never a copy of the script on a static host: it never updates.
-     The queue and init() are in the head script above. Add a goal for every event the page sends. -->
-<script async src="/js/{{plausible_script_file}}"></script>
 <!-- jsonld:begin home -->
 <!-- jsonld:end -->

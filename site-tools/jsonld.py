@@ -15,7 +15,7 @@ KIND is one of:
     about     Organization, Person, WebPage
     page      Organization, WebPage                         (privacy, terms, support, 404, thank-you)
 Every page gets a dateModified: WebPage.dateModified (Article.dateModified on articles), from the page's
-<time datetime="..." data-checked>, or today's date when the page has none.
+<time datetime="..." data-checked>, the existing schema date, or today's date on first build.
 FAQPage is built from the page's own <details> inside the element with class "faq": the summary is
 the question, the rest of the <details> is the answer. It is left out when a page has no .faq.
 SoftwareApplication includes offers and the app version when the app is released.
@@ -23,7 +23,8 @@ So the schema always mirrors what the page shows (blueprint section 6, P12).
 
 What it stamps from the config (same rules as starter.js):
     data-cfg="key"                text of the element (dotted path, or price_line, sale_line, sale_line_short, price_now)
-    data-dl / data-buy / data-store + data-src    href through the hub, with src=
+    data-dl / data-buy + data-src                 href through the site's released forwarders
+    data-store + data-src                        href through the hub, with src=
     data-sale-only                hidden unless the dated sale is running
     data-cost-compare             the Pro card's dated, sourced cost-over-time line from "cost_compare" (hidden when empty)
 
@@ -285,7 +286,7 @@ def graph(kind, cfg, v, page):
         faq = {"@type": "FAQPage", "@id": (page.canonical or base + "/") + "#faq",
                "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}}
                               for q, ans in page.faq]}
-    # Every page carries a WebPage with dateModified (the page's "Checked" date, else today), so search and the AI
+    # Every page carries a WebPage with dateModified, so search and the AI
     # assistants always see when it was last checked.
     modified = page.checked or v.now.date().isoformat()
     wp = {"@type": "WebPage", "@id": (page.canonical or base + "/") + "#webpage", "url": page.canonical or base + "/",
@@ -347,12 +348,14 @@ def stamp(text, v, cfg):
             return tag
         if "data-dl" in attrs:
             k = attrs.get("data-dl") or "auto"
-            to = cfg.get("downloads", {}).get("mac" if k == "auto" else k)
-            if not to:
+            platform = "mac" if k == "auto" else k
+            if cfg["app"].get("released") is not True or not cfg.get("downloads", {}).get(platform):
                 return tag
-            href = v.hub("dl", src, to)
+            href = f"/dl/?platform={platform}"
         elif "data-buy" in attrs:
-            href = v.hub("buy", src)
+            if cfg["app"].get("released") is not True:
+                return tag
+            href = f"/buy/?src={quote(src, safe='')}"
         elif "data-store" in attrs:
             to = cfg.get("store", {}).get("url")
             if not to:
@@ -433,6 +436,8 @@ def build(path, cfg, v, critical, look, studio_css):
     if m:
         page = PageReader()
         page.feed(new)
+        if not page.checked and (previous := re.search(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})"', m[0])):
+            page.checked = previous[1]
         scripts = schema_scripts(graph(m.group(1), cfg, v, page))
         new = BEGIN.sub(lambda _: f"<!-- jsonld:begin {m.group(1)} -->\n{scripts}\n<!-- jsonld:end -->", new, count=1)
     return text, new

@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#060814">
 <meta name="theme-color" content="#060814" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://stats.kerrandcompanyholdings.com; style-src 'self'; img-src 'self'; font-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; connect-src 'self' https://stats.kerrandcompanyholdings.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -69,6 +69,10 @@
 }
 </script>
 <!-- jsonld:end -->
+<!-- analytics:begin -->
+<script src="/plausible-init.js"></script>
+<script async src="https://stats.kerrandcompanyholdings.com/js/pa-ZjkWffWKp7Xya4NHAWDwx.js"></script>
+<!-- analytics:end -->
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -115,7 +119,8 @@
     <h2 id="website-privacy-title">What this website sends</h2>
     <p>These pages load from adplaybook.app.</p>
     <p>If you sign up for the launch email, the form sends your email address to kerr-subscribe.kerrco.workers.dev.</p>
-    <p>When sales open, checkout links go through kerr-affiliate-hub.kerrco.workers.dev.</p>
+    <p>Buy and Download go through a link service run by Kerr &amp; Company. It counts the click, then opens Dodo Payments checkout or the download.</p>
+    <p>When analytics is on, Plausible records page views and the Buy, Download, Purchase, and Monthly Signup events. It uses no cookies.</p>
     <p>The <a href="/tools/ad-size-checker/">Ad size checker</a> reads your file in your browser. Your file stays on your device.</p>
   </section>
   <h2>Privacy questions</h2>
