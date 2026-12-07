@@ -1,0 +1,8 @@
+{
+  "name": "adplaybook-browser-checks",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "1.62.1"
+  }
+}
