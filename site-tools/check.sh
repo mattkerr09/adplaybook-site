@@ -250,7 +250,7 @@ class Page(HTMLParser):
         except ValueError:
             return
         host = url.hostname or ""
-        if "kerr-affiliate-hub" in host or (host != "checkout.dodopayments.com" and HUB_PATH.search(url.path)):
+        if "kerr-affiliate-hub" in host or HUB_PATH.search(url.path):
             if not any(value.strip() for value in parse_qs(url.query).get("src", ())):
                 fail("hub-src", self.rel, line, href[:90])
 
