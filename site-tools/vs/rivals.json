@@ -1,0 +1,124 @@
+{
+  "zeely": {
+    "name": "Zeely",
+    "pricing_url": "https://zeely.ai/price/",
+    "read_at": "2026-11-30T16:18:00Z",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$29.95",
+        "billing_basis": "Per month. 2,500 credits.",
+        "quote": "Starter $29.95 per month",
+        "sale_on_read_date": true
+      },
+      {
+        "name": "Plus",
+        "price": "$49.95",
+        "billing_basis": "Per month. 5,000 credits.",
+        "quote": "Plus $49.95 per month",
+        "sale_on_read_date": true
+      },
+      {
+        "name": "Growth",
+        "price": "$79.95",
+        "billing_basis": "Per month. 10,000 credits.",
+        "quote": "$79.95 per month",
+        "sale_on_read_date": true
+      }
+    ]
+  },
+  "creatify": {
+    "name": "Creatify",
+    "pricing_url": "https://creatify.ai/pricing",
+    "read_at": "2026-11-30T16:18:00Z",
+    "plans": [
+      {
+        "name": "Pro",
+        "price": "$27",
+        "billing_basis": "Per month, billed yearly. 280 credits per month.",
+        "quote": "$27 / month 280 credits / mo",
+        "sale_on_read_date": true
+      },
+      {
+        "name": "Standard",
+        "price": "$10",
+        "billing_basis": "Per month, billed yearly.",
+        "quote": "Standard $10 / month"
+      },
+      {
+        "name": "Ultra",
+        "price": "$47",
+        "billing_basis": "Per month, billed yearly.",
+        "quote": "Ultra $47 / month",
+        "sale_on_read_date": true
+      },
+      {
+        "name": "Business",
+        "price": "From $136",
+        "billing_basis": "Per month.",
+        "quote": "Business From $136 / month"
+      },
+      {
+        "name": "Free",
+        "price": "Free",
+        "billing_basis": "10 credits per month.",
+        "quote": "The Free Plan includes 10 monthly credits."
+      }
+    ]
+  },
+  "adcreative-ai": {
+    "name": "AdCreative.ai",
+    "pricing_url": "https://www.adcreative.ai/",
+    "read_at": "2026-11-30T16:18:23Z",
+    "plans": [
+      {
+        "name": "Starter",
+        "price": "$20",
+        "billing_basis": "Per month, billed yearly. 20 credits per month.",
+        "quote": "$20 /month*",
+        "sale_on_read_date": true
+      },
+      {
+        "name": "Pro",
+        "price": "$125",
+        "billing_basis": "Per month, billed yearly. 300 credits per month.",
+        "quote": "$125 /month*",
+        "sale_on_read_date": true
+      },
+      {
+        "name": "Ultimate",
+        "price": "$500",
+        "billing_basis": "Per month, billed yearly.",
+        "quote": "$500 /month*",
+        "sale_on_read_date": true
+      }
+    ]
+  },
+  "canva": {
+    "name": "Canva",
+    "pricing_url": "https://www.canva.com/pricing/",
+    "read_at": "2026-11-30T16:18:23Z",
+    "plans": [
+      {
+        "name": "Pro",
+        "price": "US$ 9",
+        "billing_basis": "Per month for one person.",
+        "quote": "US$ 9",
+        "sale_on_read_date": true
+      },
+      {
+        "name": "Business",
+        "price": "US$ 12.50",
+        "billing_basis": "Per month per person.",
+        "quote": "US$ 12.50",
+        "sale_on_read_date": true
+      },
+      {
+        "name": "Free",
+        "price": "US$ 0",
+        "billing_basis": "Per month for one person.",
+        "quote": "US$ 0 /month for one person"
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+# AdPlaybook
+
+> AdPlaybook makes picture and short motion ads from your website and product photos. It runs on your computer.
+
+Checked 30 November 2026.
+
+AdPlaybook is still in development. Mac needs Apple silicon and macOS 14 or later. There is no Intel build. The Windows x64 version is not out yet. It needs a 64-bit PC and the Microsoft WebView2 Runtime. We are confirming AdPlaybook itself on a real Windows PC. See [what you need](https://adplaybook.app/download/#what-you-need) for disk space and other requirements.
+It makes ads for Meta, TikTok, Google, and YouTube Shorts. Video lengths are 6, 10, and 15 seconds.
+Free lets you make ads and see them with a Preview mark. The app shows where each line of ad text came from on your site.
+Pro saves clean picture and motion ads in every export size and groups the files into one ZIP per platform.
+Pro goes on sale with the app. It will cost $39 once. One Pro key covers up to 3 computers at a time. You can ask for a refund within 30 days of purchase.
+Your product photos, finished ads, and crash notes stay on your computer. Go online for the first model download and each time the app reads your public product page. Pro key checks and update checks are optional and use the internet.
+Email support@adplaybook.app for help.
+
+## Questions
+
+- **What do I need to make an ad?** Have your website address and product photos ready. On first use, the app needs an internet connection to get the writing model.
+- **Where does the ad text come from?** The writing model picks lines from your site. The app shows where each line of ad text came from.
+- **Do my photos or ads leave my computer?** Your product photos and finished ads stay on your computer.
+- **What can I do with Free?** You can make ads and see them on screen with a Preview mark. Pro lets you save the clean files.
+- **How much will Pro cost?** AdPlaybook Pro will cost $39 once.
+- **Can I use AdPlaybook on my Mac?** The Mac version needs macOS 14 or later and Apple silicon.
+
+## Plan guides
+
+The guides use prices read on 30 November 2026.
+
+- [Zeely](https://adplaybook.app/vs/zeely/) listed monthly prices for Starter, Plus and Growth.
+- [Creatify](https://adplaybook.app/vs/creatify/) listed monthly prices with yearly bills for Pro, Standard and Ultra.
+- [AdCreative.ai](https://adplaybook.app/vs/adcreative-ai/) showed monthly prices with yearly bills for Starter, Pro and Ultimate.
+- [Canva](https://adplaybook.app/vs/canva/) listed a Pro price for one person and a Business price per person.
+
+## Sections
+
+- [Home](https://adplaybook.app/) shows what AdPlaybook does.
+- [Ad size checker](https://adplaybook.app/tools/ad-size-checker/) checks picture and video sizes in your browser.
+- [Ad copy checker](https://adplaybook.app/check/) checks character limits in your browser.
+- [Ad specs](https://adplaybook.app/specs/) lists platform rules and links to their sources.
+- [Learn](https://adplaybook.app/learn/) collects answers and guides about making ads.
+- [Ads by business](https://adplaybook.app/for/) lists guides for different kinds of businesses.
+- [How-to guides](https://adplaybook.app/how-to/) cover writing, testing, and fixing ads.
+- [Ad strategies](https://adplaybook.app/strategies/) covers ways to plan ad campaigns.
+- [Comparisons](https://adplaybook.app/vs/) links to dated plan guides.
+- [Pricing](https://adplaybook.app/pricing/) explains payment and refunds.
+- [Free vs Pro](https://adplaybook.app/free-vs-pro/) lists what each plan includes.
+- [Launch email](https://adplaybook.app/download/) covers computer requirements and signup.
+- [Offline use](https://adplaybook.app/offline/) explains when the app needs an internet connection.
+- [About](https://adplaybook.app/about/) introduces the maker and the app.
+- [Privacy](https://adplaybook.app/privacy/) explains what stays on your computer and when the app goes online.
+- [Terms](https://adplaybook.app/terms/) covers payments, keys, and refunds.
+- [Support](https://adplaybook.app/support/) answers questions about keys and computer requirements.
+- [Contact](https://adplaybook.app/contact/) shows who publishes the app and how to report a problem.

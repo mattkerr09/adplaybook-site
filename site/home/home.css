@@ -1,0 +1,181 @@
+.home-hero {
+  padding: clamp(3rem, 7vw, 6rem) 0 clamp(3rem, 6vw, 5.5rem);
+}
+
+.home-hero.hero::before {
+  content: none;
+}
+
+.home-hero.hero .h-xl {
+  max-width: 22ch;
+  margin-inline: auto;
+  font-size: clamp(2.25rem, 5.3vw, 4.25rem);
+  text-wrap: balance;
+}
+
+.home-hero .lede {
+  margin: 1rem auto 0;
+  max-width: 45ch;
+}
+
+.home-hero .buy-block,
+.home-hero .cta {
+  margin-top: 1.75rem;
+}
+
+.home-hero .btn-primary {
+  background: var(--white);
+  color: var(--black);
+  box-shadow: none;
+}
+
+.home-hero .sub {
+  padding: 1.2rem clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid var(--hair-lit);
+  border-radius: var(--r);
+  background: var(--panel);
+  text-align: left;
+}
+
+.home-hero .sub-label {
+  margin-bottom: .65rem;
+}
+
+.home-hero .sub-msg:empty {
+  min-height: 0;
+  margin: 0;
+}
+
+.home-section {
+  border-top: 1px solid var(--hair);
+  padding: clamp(2.75rem, 5vw, 4.5rem) 0;
+}
+
+.home-section::before {
+  content: none;
+}
+
+.home-platforms,
+.home-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .9rem;
+}
+
+.home-platform {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.2rem;
+  border: 1px solid var(--hair);
+  border-radius: var(--r-sm);
+  background: var(--panel);
+}
+
+.home-platform h3 {
+  margin: 0;
+  font-size: 1.17rem;
+}
+
+.home-platform dl {
+  margin: .85rem 0 1rem;
+}
+
+.home-platform dt {
+  font-weight: 600;
+}
+
+.home-platform dd {
+  margin: .2rem 0 .8rem;
+  color: var(--grey);
+}
+
+.home-platform a {
+  margin-top: auto;
+  color: var(--accent-fg);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.home-gallery figure {
+  margin: 0;
+}
+
+.home-gallery figcaption {
+  margin-top: .45rem;
+  color: var(--grey);
+}
+
+.home-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1rem 2rem;
+  margin: 1.4rem 0 0;
+  padding-inline-start: 1.4rem;
+}
+
+.home-steps li::marker {
+  color: var(--accent-fg);
+  font-weight: 700;
+}
+
+.home-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr);
+  align-items: start;
+  gap: 1rem clamp(1.5rem, 5vw, 5rem);
+}
+
+.home-split > h2 {
+  margin: 0;
+  text-wrap: balance;
+}
+
+.home-copy,
+.home .price-card p {
+  color: var(--grey);
+}
+
+.home-copy > :first-child {
+  margin-top: 0;
+}
+
+.home-copy > :last-child,
+.home .price-card p {
+  margin-bottom: 0;
+}
+
+.home .price-card {
+  box-shadow: none;
+}
+
+.home .pc-name {
+  font-size: 1.1rem;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.home .faq {
+  margin: 0;
+}
+
+.home-plan-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem 1.5rem;
+  padding: 0;
+  margin: 1rem 0 0;
+  list-style: none;
+}
+
+@media (max-width: 720px) {
+  .home-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .home-hero .sub-row button {
+    width: 100%;
+  }
+}
