@@ -9,7 +9,7 @@ concurrency:
   group: adplaybook-pages
   cancel-in-progress: false
 
-# Each action is pinned to the full commit SHA of the tag in its comment (read 2026-12-07).
+# Each action is pinned to the full commit SHA of the tag in its comment (read 2026-12-07; all run on Node 24).
 jobs:
   build:
     if: github.ref == 'refs/heads/main'
@@ -18,10 +18,10 @@ jobs:
       contents: read
       pages: read
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
       - name: Run the site gate
@@ -42,8 +42,8 @@ jobs:
             39a190ab445d73f57af4ed54a6992c18.txt .pages-publish/
           cp -R img .pages-publish/img
           python3 -I site-tools/check_live_urls.py --root .pages-publish
-      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
-      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: .pages-publish
 
@@ -59,4 +59,4 @@ jobs:
     steps:
       - name: Deploy to Pages
         id: deployment
-        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
