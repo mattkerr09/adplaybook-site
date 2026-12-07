@@ -207,6 +207,21 @@ for (const path of paths) {
   });
 }
 
+test('The home hero free checker link is visible and reachable by Tab', async ({ page }) => {
+  await openPage(page, '/');
+  const link = page.locator('.home-hero > .wrap > .home-free-check')
+    .getByRole('link', { name: 'Check your ad copy, free', exact: true });
+  await expect(link).toBeVisible();
+  await page.keyboard.press('Tab');
+  await expect(page.locator('a[href="#main"]')).toBeFocused();
+  await page.keyboard.press('Enter');
+  for (let step = 0; step < 10; step++) {
+    await page.keyboard.press('Tab');
+    if (await link.evaluate(element => element === document.activeElement)) return;
+  }
+  await expect(link).toBeFocused();
+});
+
 test.describe('phone menu', () => {
   test.skip(({ hasTouch }) => !hasTouch, 'The menu check runs in the two phone projects');
   for (const path of paths) {

@@ -158,6 +158,9 @@ def build(page, config, specs, download):
     page = replace_block(page, "requirements", '      <p>Mac needs Apple silicon and macOS 14 or later. '
                          '<a href="/download/#what-you-need">See what you need</a>.</p>')
     page = replace_block(page, "hero-action", hero_action(released, download))
+    page = replace_block(page, "free-checker", '      <p class="home-free-check">'
+                         '<a class="btn btn-ghost plausible-event-name=Free+checker" href="/check/">'
+                         'Check your ad copy, free</a></p>')
     page = replace_block(page, "final-action", final_action(released))
     if released:
         page = released_copy(page)
