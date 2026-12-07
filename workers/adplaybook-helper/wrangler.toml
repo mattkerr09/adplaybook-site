@@ -1,0 +1,9 @@
+name = "adplaybook-helper"
+main = "src/mcp.js"
+compatibility_date = "2026-09-01"
+workers_dev = false
+# Add the route when the helper is ready to go live.
+# routes = [{ pattern = "adplaybook.app/mcp", zone_name = "adplaybook.app" }]
+
+[observability]
+enabled = false
