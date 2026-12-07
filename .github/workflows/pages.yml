@@ -1,0 +1,62 @@
+name: AdPlaybook Pages
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: adplaybook-pages
+  cancel-in-progress: false
+
+# Each action is pinned to the full commit SHA of the tag in its comment (read 2026-12-07).
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24'
+      - name: Run the site gate
+        shell: bash
+        run: |
+          node --test site-tools/tests/
+          bash site-tools/check.sh site
+          python3 -I site-tools/jsonld.py site --check
+          python3 -I site-tools/test_whole_site.py
+          python3 -I site-tools/test_site_quality.py
+          python3 -I site-tools/build_chrome.py --check
+      - name: Make the publish folder
+        shell: bash
+        run: |
+          mkdir .pages-publish
+          cp -R site/. .pages-publish/
+          cp CNAME updater.json 2aa951d12c45a6d1c298538cd74e8fef.txt \
+            39a190ab445d73f57af4ed54a6992c18.txt .pages-publish/
+          cp -R img .pages-publish/img
+          python3 -I site-tools/check_live_urls.py --root .pages-publish
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: .pages-publish
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to Pages
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
