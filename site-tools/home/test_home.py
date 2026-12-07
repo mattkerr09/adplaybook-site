@@ -3,6 +3,7 @@
 
 from copy import deepcopy
 from html import unescape
+from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
@@ -104,15 +105,39 @@ def check_release_links(page, config):
             "found an Offer while unreleased")
 
 
+class PlausibleTags(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.count = 0
+
+    def handle_starttag(self, tag, attrs):
+        if any(name == "class" and any(token.startswith("plausible-event-name=")
+                                      for token in (value or "").split())
+               for name, value in attrs):
+            self.count += 1
+
+
+def check_free_checker(text):
+    link = ('<p class="home-free-check"><a class="btn btn-ghost plausible-event-name=Free+checker" '
+            'href="/check/">Check your ad copy, free</a></p>')
+    require(text.count(link) == 1, "expected one counted Free checker link to /check/")
+    tags = PlausibleTags()
+    tags.feed(text)
+    tags.close()
+    require(tags.count == 1, "expected exactly one element with a Plausible event class")
+
+
 def check_release_switch(text, config, specs):
     download = (SITE / "download/index.html").read_text(encoding="utf-8")
     config = deepcopy(config)
+    template = HOME_BUILD["replace_block"](text, "free-checker", "")
     for released in (False, True):
         config["app"]["released"] = released
-        updated = HOME_BUILD["build"](text, config, specs, download)
+        updated = HOME_BUILD["build"](template, config, specs, download)
         require(('id="sub-form"' in updated) != released, "release flag did not switch the form")
         require(('href="#sub-email"' in updated) != released, "release flag did not switch the final link")
         require(('href="/download/"' in updated) == released, "release flag did not switch the download link")
+        check_free_checker(updated)
 
 
 def check_links(page):
@@ -153,6 +178,7 @@ def main():
         ("FAQ matches the page", lambda: check_faq(page, text)),
         ("Sizes come from the specs", lambda: check_sizes(page, specs)),
         ("Video lengths are 6, 10, and 15 seconds", lambda: check_lengths(page, specs)),
+        ("One counted Free checker link", lambda: check_free_checker(text)),
         ("Home build is up to date", check_build),
         ("Empty sample gallery has no images", lambda: check_samples(page)),
         ("No banned copy", lambda: check_copy(page, text)),
