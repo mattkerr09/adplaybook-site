@@ -4,6 +4,7 @@ import os
 from pathlib import Path
 import subprocess
 import sys
+import tempfile
 import unittest
 
 
@@ -22,6 +23,41 @@ MARKERS = (
     b"Codex " + b"job",
 )
 
+# Tool invocations in the local --look mode, not notes.
+ALLOWED_LINES = {
+    ("site-tools/check.sh", b'GATE=(python3 -I "$HOME/ops/'
+     b'bin/load-gate.py" --max 6 --wait 600 --owner "Article Studio")'),
+    ("site-tools/check.sh", b'SHOTS="$HOME/ops/' b'bin/site-look-shots.py"'),
+    ("site-tools/check.sh", b'"${GATE[@]}" && date -u +"start lighthouse %Y-%m-%dT%H:%M:%SZ"'
+     b' && nice -n 10 "$HOME/ops/' b'bin/lighthouse-mobile.sh" "$URL"'),
+}
+
+
+def find_violations(root, paths):
+    violations = []
+    for name in sorted(set(paths)):
+        path = root / name
+        if name.startswith(("docs/", "docs-site-deploy/")):
+            violations.append(f"{name}: internal notes directory")
+        try:
+            if path.is_symlink():
+                data = os.fsencode(os.readlink(path))
+            else:
+                data = path.read_bytes()
+        except OSError as exc:
+            violations.append(f"{name}: could not read file: {exc.strerror}")
+            continue
+
+        markers = [marker for marker in MARKERS if marker in data]
+        if markers:
+            for number, line in enumerate(data.split(b"\n"), 1):
+                if (name, line.strip()) in ALLOWED_LINES:
+                    continue
+                for marker in markers:
+                    if marker in line:
+                        violations.append(f"{name}:{number}: {marker.decode()}")
+    return violations
+
 
 class PublicRepoTests(unittest.TestCase):
     def test_no_internal_notes(self):
@@ -35,29 +71,26 @@ class PublicRepoTests(unittest.TestCase):
             output = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT)
             paths = (os.fsdecode(path) for path in output.split(b"\0") if path)
 
-        violations = []
-        for name in sorted(set(paths)):
-            path = ROOT / name
-            if name.startswith(("docs/", "docs-site-deploy/")):
-                violations.append(f"{name}: internal notes directory")
-            try:
-                if path.is_symlink():
-                    data = os.fsencode(os.readlink(path))
-                else:
-                    data = path.read_bytes()
-            except OSError as exc:
-                violations.append(f"{name}: could not read file: {exc.strerror}")
-                continue
-
-            markers = [marker for marker in MARKERS if marker in data]
-            if markers:
-                for number, line in enumerate(data.split(b"\n"), 1):
-                    for marker in markers:
-                        if marker in line:
-                            violations.append(f"{name}:{number}: {marker.decode()}")
-
+        violations = find_violations(ROOT, paths)
         if violations:
             self.fail("Internal notes check failed:\n" + "\n".join(violations))
+
+    def test_check_sh_comment_with_marker_is_flagged(self):
+        name = "site-tools/check.sh"
+        data = (ROOT / name).read_bytes()
+        comment = b'# SHOTS="$HOME/ops/' b'bin/site-look-shots.py"'
+        data = data.rstrip(b"\n") + b"\n"
+        line_number = data.count(b"\n") + 1
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            path = root / name
+            path.parent.mkdir()
+            path.write_bytes(data + comment + b"\n")
+            self.assertEqual(
+                find_violations(root, [name]),
+                [f"{name}:{line_number}: " + "ops/" + "bin/"],
+            )
 
 
 ARCHIVE = False
