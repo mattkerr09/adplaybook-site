@@ -35,6 +35,7 @@ import shutil
 import sys
 from datetime import date
 from pathlib import Path
+from runpy import run_path
 from typing import Any, Dict, List
 
 SITE = Path(__file__).resolve().parents[1]
@@ -50,8 +51,7 @@ BUILT = date.today().isoformat()
 #   datePublished  the first commit that added the page's file; today for a new page.
 #   dateModified   the previous render's date, unless the page's CONTENT changed
 #                  since — then today. "Content" is the page minus the parts that
-#                  carry dates, so a rebuild that changes nothing changes nothing,
-#                  and the sitemap's lastmod (from PAGES) stops moving on its own.
+#                  carry dates, so a rebuild that changes nothing changes nothing.
 # A caller that knows better — a spec read from a platform's docs on a date, a
 # legal page with an effective date — still passes `modified=` and wins.
 #: Types that get a dateline, <time datetime> and Open Graph article times.
@@ -1332,7 +1332,7 @@ rather than leaving a gap you cannot see.</p>
 <a href="/llms.txt">llms.txt</a></p>
 <p><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> ·
 <a href="/contact/">Contact</a></p>
-<p>Published by <a href="https://kerrandcompanyholdings.com/">Kerr &amp; Company LLC</a>, Grand Rapids, Michigan. Free to
+<p>Published by <a href="https://kerrandcompanyholdings.com/" rel="nofollow noopener">Kerr &amp; Company LLC</a>, Grand Rapids, Michigan. Free to
 download and free forever on one website. $149 once &middot;&nbsp;or&nbsp;4&nbsp;&times;&nbsp;$37.25 in the US, for unlimited websites.</p>
 </div></footer>
 <script>/* Keep this script in the body so the toggle button exists when the script runs. */
@@ -1891,15 +1891,20 @@ def main() -> int:
     from checker import build as build_checker  # noqa: E402
     build_checker(page, specs)
 
-    # sitemap
-    urls = "".join(
-        f"<url><loc>{BASE_URL}{p}</loc><lastmod>{m}</lastmod></url>"
-        for p, m in sorted(set(PAGES))
-    )
-    (SITE / "sitemap.xml").write_text(
+    sitemap = run_path(str(SITE / "site-tools/sitemap.py"))
+    output = SITE / "sitemap.xml"
+    has_git = sitemap["has_git_history"](SITE)
+    previous = {} if has_git else sitemap["saved_dates"](output)
+    urls = []
+    for path in sorted({path for path, _ in PAGES}):
+        url = BASE_URL + path
+        source = SITE / path.strip("/") / "index.html"
+        day = sitemap["git_lastmod"](source) if has_git else previous.get(url)
+        urls.append(sitemap["sitemap_entry"](url, day))
+    output.write_text(
         '<?xml version="1.0" encoding="UTF-8"?>'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        f"{urls}</urlset>\n")
+        f"{''.join(urls)}</urlset>\n")
 
     # ---- hand-maintained pages must not rot on a release --------------------
     #

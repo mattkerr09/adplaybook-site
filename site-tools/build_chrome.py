@@ -85,7 +85,7 @@ def footer():
   <nav class="wrap foot foot-groups" aria-label="Footer">
 """ + "\n".join(groups) + """
   </nav>
-  <div class="wrap foot kco"><a href="https://kerrandcompanyholdings.com/" rel="noopener">Made by Kerr &amp; Company</a></div>
+  <div class="wrap foot kco"><a href="https://kerrandcompanyholdings.com/" rel="nofollow noopener">Made by Kerr &amp; Company</a></div>
 </footer>""")
 
 
