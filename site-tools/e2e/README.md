@@ -48,7 +48,7 @@ check that broke and details such as the URL, text, or Tab number.
 Look at each page in both themes. Judge whether the spacing, images,
 contrast, and reading order work. Try actual browser zoom at 200 percent.
 Check that the focus marker is easy to see and that the phone menu is easy
-to use. Follow the [manual browser checklist](../../docs-site-deploy/BROWSER-CHECKS.md).
+to use.
 
 ## Offline server check
 

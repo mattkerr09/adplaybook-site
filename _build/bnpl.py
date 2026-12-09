@@ -9,11 +9,7 @@ mentions have been serving on the live page since. Corrected 2026-08-23.
 The mechanism was never wrong, and that is the part worth keeping: `processor()`
 below derives the answer from the CHECKOUT url rather than from a belief written
 down anywhere, so BNPL_LIVE could not be true while the button still pointed at
-Polar. The gate stayed honest while the prose describing it rotted — which is
-the failure mode, because the prose is what the next person reads. The same
-mistake was found the same day in ops/bin/bnpl-claim-gate.py, whose docstring
-still required "a Stripe checkout, because Polar cannot" long after every
-checkout was Dodo.
+Polar. The check stayed accurate after the notes about the checkout went out of date.
 
 `check.py` still fails the build if this copy reaches a served page while the
 checkout is Polar. That guard is not obsolete — it is simply satisfied now.

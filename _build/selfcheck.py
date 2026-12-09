@@ -27,10 +27,9 @@ reduction, 40 variants in 9 seconds. They are there to be caught.
 
 TWO THINGS THE FIRST DRAFT GOT WRONG, both found by shipping it.
 
-**It planted social proof.** "Trusted by 4,000 marketers" and "Rated 4.9 out of
-5" went live, and ops/bin/traction-gate.py caught them on the homepage —
-correctly. A fabricated traction claim printed in order to refute it is still
-that string, published, on our own domain, where a search snippet or an answer
+**It planted social proof.** A check caught made-up claims about customer counts
+and ratings on the homepage. A fabricated traction claim printed in order to
+refute it is still that string, published, on our own domain, where a search snippet or an answer
 engine can lift it away from the strike-through that makes it false. The gate
 cannot tell refutation from assertion, and neither can a snippet. Exempting the
 gate was the wrong repair: it guards six sites and its worth comes from having

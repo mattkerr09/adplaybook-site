@@ -1335,12 +1335,7 @@ rather than leaving a gap you cannot see.</p>
 <p>Published by <a href="https://kerrandcompanyholdings.com/">Kerr &amp; Company LLC</a>, Grand Rapids, Michigan. Free to
 download and free forever on one website. $149 once &middot;&nbsp;or&nbsp;4&nbsp;&times;&nbsp;$37.25 in the US, for unlimited websites.</p>
 </div></footer>
-<script>/* THIS MUST STAY IN THE BODY. On 2026-08-13 the identical handler was
-placed inside the pre-paint <head> script on kerrandcompanyholdings.com, where it
-ran before <body> existed, so getElementById returned null and no listener was
-ever attached. The button rendered perfectly and did nothing — and a dead toggle
-is indistinguishable from a live one in a screenshot. ~/ops/bin/theme-toggle-gate.py
-checks this position specifically. */
+<script>/* Keep this script in the body so the toggle button exists when the script runs. */
 (function(){{
   var b=document.getElementById("themeToggle");
   if(!b)return;

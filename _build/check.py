@@ -69,10 +69,7 @@ def check_no_unsubstituted_placeholders(pages: list, fails: list[str]) -> None:
 def check_referenced_assets(pages: list, fails: list[str]) -> None:
     """Absolute URLs must be URLs, and referenced local assets must exist.
 
-    Added because a real bug got through: og:image was rendered from `SITE`,
-    which in render.py is a filesystem Path, so every page shipped
-    `content="/Users/matthewkerr/adplaybook-site/og.png"`. The page validated,
-    the build was clean, and the card would simply not have loaded anywhere.
+    A local file path in the social image tag stops the image from loading for visitors.
 
     Two things a program can settle, so it should:
       * a src/href/content that looks like a local absolute path is never right

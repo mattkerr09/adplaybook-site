@@ -67,8 +67,7 @@ for (const [name, path] of [['home', '/'], ['download', '/download/']]) {
       'An invalid email must never be submitted').toEqual([]);
   });
 
-  // The fields are the subscribe worker's contract (~/ops/subscribe-worker/worker.js): email, the
-  // form's source, the site host, and the empty website honeypot. Nothing else may be sent.
+  // The signup request sends only the email, form source, site host, and empty website field.
   test(`${path} signup sends only the subscribe worker's fields in the blocked request`, async ({ page }) => {
     await page.goto(path);
     const form = page.locator('#sub-form');
