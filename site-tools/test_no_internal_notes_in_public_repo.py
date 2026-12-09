@@ -1,11 +1,13 @@
 """Check the tracked files, or run with --archive in an unpacked Git archive."""
 
+from io import BytesIO
 import os
 from pathlib import Path
 import re
 import subprocess
 import sys
 import tempfile
+import tokenize
 import unittest
 
 
@@ -24,6 +26,7 @@ MARKERS = (
     b"Codex " + b"job",
 )
 SITE_MARKERS = re.compile(rb"\b(?:RULES +[0-9]+|CEO)\b")
+PYTHON_COMMENT_MARKER = re.compile(r"\bCEO\b")
 
 # Tool invocations in the local --look mode, not notes.
 ALLOWED_LINES = {
@@ -62,6 +65,11 @@ def find_violations(root, paths):
                 if scan_site_markers:
                     for match in SITE_MARKERS.finditer(line):
                         violations.append(f"{name}:{number}: {match.group().decode()}")
+        if name.startswith(("_build/", "scripts/")) and path.suffix == ".py" and b"CEO" in data:
+            for token in tokenize.tokenize(BytesIO(data).readline):
+                if token.type == tokenize.COMMENT:
+                    for match in PYTHON_COMMENT_MARKER.finditer(token.string):
+                        violations.append(f"{name}:{token.start[0]}: {match.group()}")
     return violations
 
 
@@ -108,6 +116,21 @@ class PublicRepoTests(unittest.TestCase):
             self.assertEqual(
                 find_violations(root, [name]),
                 [f"{name}:1: RULES 60", f"{name}:2: CEO"],
+            )
+
+    def test_python_comments_with_ceo_are_flagged(self):
+        names = ["_build/example.py", "scripts/nested/example.py"]
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for name in names:
+                path = root / name
+                path.parent.mkdir(parents=True)
+                path.write_bytes(
+                    b'# CEO\nlabel = "# CEO"\nlabel = "example"  # CEO\n# CEOs\n'
+                )
+            self.assertEqual(
+                find_violations(root, names),
+                [f"{name}:{line}: CEO" for name in names for line in (1, 3)],
             )
 
 

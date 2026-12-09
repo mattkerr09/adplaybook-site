@@ -146,12 +146,9 @@ def _fig_ok(fg: str, sources: list) -> bool:
 #: header that names a text field (Headline, Body text, Description, ...) is a character count.
 _TEXTCOL_RE = re.compile(
     r"headline|body|description|primary|caption|title|tagline|subtitle|heading|char|text", re.I)
-#: v1 2026-09-24 (CEO): ROW-oriented tables. Microsoft Advertising lists limits as
-#: `Field | How many | Limit you type | Limit after substitution` — the field NAME is in the
-#: first cell and the count is in a `Limit`/`Limit you type` column, so the column-header rule
-#: saw zero on the most-searched page. A column whose header says limit/character holds char
-#: counts; a field-ish first column means the row's first cell names the field. "How many" is a
-#: COUNT column (no limit/char in its header), so it is never read as a character limit.
+#: In Microsoft Advertising tables, each row names the field in its first cell.
+#: Read character counts from columns with limit or character in the header.
+#: Skip the "How many" column because it counts fields.
 _FIELDCOL_RE = re.compile(
     r"\b(field|element|asset|placement|component|item|attribute|property|control|part)\b", re.I)
 _LIMITCOL_RE = re.compile(r"limit|charact|\bchars?\b", re.I)
@@ -254,11 +251,8 @@ def _cited_urls(raw: str) -> list:
 
 
 def survey(site_root: str = "."):
-    #: v1 2026-09-24 (CEO): survey EVERY platform spec page, not only pages that quote a source. A page
-    #: can carry checkable figures / character limits with no quoted phrase — Meta, Google and Reddit
-    #: did — and excluding them made the gate PASS by NOT LOOKING. Every /specs/<platform>/index.html is
-    #: now included; main() gives each a row and fails a page that cites a source but yields nothing
-    #: checkable, so a page can never be silently skipped.
+    #: Include every platform spec page. Pages without quotes can still have
+    #: figures or character limits to check.
     PAGE_FIGS.clear()
     PAGE_CHARLIMITS.clear()
     pages = {}
@@ -320,9 +314,8 @@ def main() -> int:
     #: ordinary loop run over them, and afterwards demands the loop REPORTED them. The
     #: assertions are on the observable outcome, not on a re-statement of the loop's own
     #: comparison, so they cannot agree with the implementation by construction. Three
-    #: capabilities are proven: quote detection, character-limit detection, and INCLUSION
-    #: (CEO 2026-09-24 — a page with figures but no quoted phrase must still be measured;
-    #: excluding those was the bug that hid Meta / Google / Reddit).
+    #: checks cover finding quotes, finding character limits, and measuring
+    #: pages that contain figures without quotes.
     SELF_PAGE = "__self_check_planted__"
     SELF_PAGE2 = "__self_check_inclusion__"
     if self_check and pages:
@@ -348,8 +341,8 @@ def main() -> int:
         blocked = any((not cache.get(u, "").strip()) or ("facebook.com" in u) for u in urls)
         checkable = len(quotes) + len(figs) + len(clims)
         reports.append((page, len(quotes), len(figs), len(clims), len(_sources), len(urls), blocked))
-        #: NO SILENT SKIPS (CEO 2026-09-24): a page that cites a source but has nothing checkable is not
-        #: measured, and that is a FAIL — loud, never a quiet omission.
+        #: Fail when a page cites a source but has nothing to check, so missing
+        #: checks show up in the report.
         if urls and checkable == 0:
             missing.append((page, "NO CHECKABLE ITEMS",
                             "cites a source but has no quote, figure or character limit to verify"))

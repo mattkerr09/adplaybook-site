@@ -1191,8 +1191,8 @@ def esc(s: Any) -> str:
 
 from content import PRICE_STR, BNPL_INLINE  # noqa: E402
 
-#: The end of every content page (CEO order 2026-09-24). Rival prices are the
-#: vendors' own month-to-month figures, dated and linked so they can be checked.
+#: Show this box at the end of content pages. Date and link the other vendors'
+#: monthly prices so readers can check them.
 PRODUCT_BOX = (
     '<aside class="box ok" aria-label="AdPlaybook">'
     '<p><strong>AdPlaybook writes the whole campaign</strong> &mdash; ad copy '
@@ -1886,8 +1886,8 @@ def main() -> int:
     from microsoft import build as build_microsoft  # noqa: E402
     build_microsoft(page, neighbours, _GUIDES)
 
-    # The free ad copy limit checker, rendered from the same platform files as
-    # /specs/ (CEO order 2026-09-24: the plan's link magnet). _build/checker.py.
+    # Build the free ad copy limit checker from the same platform files as
+    # /specs/ so both use the same limits.
     from checker import build as build_checker  # noqa: E402
     build_checker(page, specs)
 
