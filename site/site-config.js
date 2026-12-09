@@ -1,7 +1,7 @@
 /* site-config.js holds the site look, prices, sale dates, requirements, hub slugs and store URL.
    Run python3 -I site-tools/build_chrome.py to refresh the browser copy in starter.js.
    Run python3 -I site-tools/jsonld.py site to refresh values in the static pages and schema.
-   A price change also needs the same-day Bing and IndexNow send after deploy (RULES 60).
+   After deploying a price change, resubmit it to Bing and IndexNow that same day.
    Keep everything between config:begin and config:end strict JSON: double quotes, no comments, no
    trailing commas. jsonld.py reads it with a JSON parser.
    Never put an invented number here. Every price is the real price; every size and requirement is

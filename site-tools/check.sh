@@ -454,7 +454,7 @@ for p in files:
     if noindex and not re.search(r"(^|/)(demo/|thank-you(?:[./]|$)|404(?:[./]|$))", p):
         warns.append(f"WARN noindex       {rel}: this page tells search engines to skip it")
 
-# 23 Nov (CEO fix 131, Article Studio): Fontshare "Closed Source" fonts (ITF Free Font License, section 02) may be
+# Fontshare "Closed Source" fonts (section 02 of the ITF Free Font License) may be
 # self-hosted but never sit in a PUBLIC repo. A font file with one of these family names, in a folder whose git remote is
 # a public GitHub repo, fails. If gh can't tell, it warns. The list is the ITF families we know of; OFL fonts (DM Sans,
 # Inter, Space Grotesk, Geist, Archivo) pass.

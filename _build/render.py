@@ -1151,7 +1151,7 @@ from content import DMG as DOWNLOAD  # noqa: E402
 # Cookieless and carries no personal data, but the privacy page discloses it by
 # name regardless — it previously claimed there was no script at all, which was
 # false the moment this went live.
-# Our own Plausible server since 2026-12-03 (RULES 82); plausible.io removed.
+# Our own Plausible server replaced plausible.io on 2026-12-03.
 ANALYTICS = ('<!-- Privacy-friendly analytics by Plausible -->\n'
              '<script async src="https://stats.kerrandcompanyholdings.com/js/pa-ZjkWffWKp7Xya4NHAWDwx.js"></script>\n'
              '<script>\n'

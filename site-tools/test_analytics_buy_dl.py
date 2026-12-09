@@ -95,7 +95,7 @@ def main():
 
     source_pages = pages(SITE)
 
-    # Analytics runs on the live site before release (RULES 8), so the checked-in setting may be the real
+    # Analytics runs on the live site before release, so the checked-in setting may be the real
     # pa- filename. Either way every page must load exactly what the config says, and starter.js must agree.
     configured = LOAD_CONFIG(SITE / "site-config.js")["analytics"]["script"]
 

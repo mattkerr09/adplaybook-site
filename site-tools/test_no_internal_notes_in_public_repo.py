@@ -2,6 +2,7 @@
 
 import os
 from pathlib import Path
+import re
 import subprocess
 import sys
 import tempfile
@@ -22,6 +23,7 @@ MARKERS = (
     )),
     b"Codex " + b"job",
 )
+SITE_MARKERS = re.compile(rb"\b(?:RULES +[0-9]+|CEO)\b")
 
 # Tool invocations in the local --look mode, not notes.
 ALLOWED_LINES = {
@@ -49,13 +51,17 @@ def find_violations(root, paths):
             continue
 
         markers = [marker for marker in MARKERS if marker in data]
-        if markers:
+        scan_site_markers = name.startswith("site/") and SITE_MARKERS.search(data)
+        if markers or scan_site_markers:
             for number, line in enumerate(data.split(b"\n"), 1):
                 if (name, line.strip()) in ALLOWED_LINES:
                     continue
                 for marker in markers:
                     if marker in line:
                         violations.append(f"{name}:{number}: {marker.decode()}")
+                if scan_site_markers:
+                    for match in SITE_MARKERS.finditer(line):
+                        violations.append(f"{name}:{number}: {match.group().decode()}")
     return violations
 
 
@@ -90,6 +96,18 @@ class PublicRepoTests(unittest.TestCase):
             self.assertEqual(
                 find_violations(root, [name]),
                 [f"{name}:{line_number}: " + "ops/" + "bin/"],
+            )
+
+    def test_site_comments_with_rule_number_or_ceo_are_flagged(self):
+        name = "site/example.js"
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            path = root / name
+            path.parent.mkdir()
+            path.write_bytes(b"// RULES 60\n// CEO\n// CEOs\n// RULES\n")
+            self.assertEqual(
+                find_violations(root, [name]),
+                [f"{name}:1: RULES 60", f"{name}:2: CEO"],
             )
 
 
