@@ -27,6 +27,7 @@ jobs:
       - name: Run the site gate
         shell: bash
         run: |
+          python3 -I site-tools/test_no_internal_notes_in_public_repo.py
           node --test site-tools/tests/
           bash site-tools/check.sh site
           python3 -I site-tools/jsonld.py site --check
