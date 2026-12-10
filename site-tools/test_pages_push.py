@@ -84,6 +84,15 @@ class PagesPushTests(unittest.TestCase):
                          re.sub(r"\[\[[^\]]+\]\]", "", copy.answer),
                          *copy.context, *copy.conflict, *copy.example]
                 self.assertNotRegex(" ".join(plain), r"\d")
+                if copy.conflict:
+                    headings = {item.value: item.line for item in page.with_tag("h2")}
+                    paragraphs = {item.value: item.line for item in page.with_tag("p")}
+                    conflict = headings["Where other guides disagree"]
+                    context = headings["More about this placement"]
+                    for paragraph in copy.conflict:
+                        self.assertTrue(conflict < paragraphs[paragraph] < context)
+                    for paragraph in copy.context:
+                        self.assertGreater(paragraphs[paragraph], context)
         self.assertEqual(len(set(titles)), len(titles))
         self.assertEqual(len(set(descriptions)), len(descriptions))
 
@@ -112,11 +121,26 @@ class PagesPushTests(unittest.TestCase):
                 self.assertEqual(len(set(page.related)), 4)
                 self.assertFalse(set(page.related) - self.pages.keys())
                 self.assertNotIn(route, page.related)
+                self.assertEqual(links.count(QUALITY["COMPANY"]), 1)
                 for link in links:
+                    if link == QUALITY["COMPANY"]:
+                        continue
                     host = urlsplit(link).hostname or ""
                     self.assertFalse(any(host == sibling or host.endswith("." + sibling)
                                          for sibling in QUALITY["SIBLINGS"]), link)
                 self.assertEqual([form.attrs.get("id") for form in page.with_tag("form")], ["sub-form"])
+
+    def test_facebook_feed_image_shows_file_size_once_with_both_sources(self):
+        page = self.pages["/specs/meta/facebook-feed-image/"]
+        matches = [row for row in page.rows if row["td"] and row["td"][0].value == "30 MB"]
+        self.assertEqual(len(matches), 1)
+        row, = matches
+        self.assertEqual(row["th"][0].value, "File size limit")
+        self.assertEqual([link.attrs["href"] for link in row["a"]], [
+            "https://www.facebook.com/business/ads-guide/update/image",
+            "https://www.facebook.com/business/ads-guide/image/facebook-feed",
+        ])
+        self.assertEqual([time.attrs["datetime"] for time in row["time"]], ["2026-11-21", "2026-08-09"])
 
     def test_rules_keep_sources_and_dates(self):
         for route, page in self.pages.items():
