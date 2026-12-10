@@ -1,0 +1,282 @@
+# google/demand-gen-image-landscape-aspect-ratio
+Google landscape ad image aspect ratio
+Check the shared landscape ratio in the saved Demand Gen, Performance Max and Responsive Display image rows and see how to plan one wide source crop.
+What aspect ratio is a Google landscape ad image?
+
+The saved landscape shape for these Google ad images is [[1.91:1]]. Demand Gen, Performance Max and Responsive Display share this shape in the saved rows.
+
+A wide crop can show how a product fits beside another object. Put the important part of the scene across the picture and spend the shallower frame on useful context. If you also need a square, keep the original photo with space around the subject. Find a center for the square composition, then bring the necessary parts of the scene closer to it.
+
+## Lay out a keyboard beside a wrist rest
+
+Photograph both objects side by side at a slight angle. Use the wide crop to keep the ends of the rest and the space bar visible. If the objects look small, move the camera closer and use a simpler surface. Measure the exported shape. Check the crop in the campaign preview and see whether a shopper can tell the wrist rest and keyboard apart when the image is small.
+
+When one of the campaign previews crops away some of the scene, see whether the space bar and rest still meet at the center. That contact point explains the product better than more room at either side.
+
+# google/demand-gen-image-landscape-file-size
+Google ad image file size for Display and Demand Gen
+See the saved weight limit shared by Demand Gen, Performance Max and Responsive Display image assets, with a way to check several crops before upload.
+How large can a Google ad image file be?
+
+The saved Google ad image cap for the placements below is [[5 MB]]. Use the separate logo weight rule for a brand asset.
+
+Prepare the assets for the shapes you plan to use. Read the weight of each export because different photos can fill the same canvas with very different amounts of detail. Keep the editable file, the original photo and the version for upload in recognizable places. That makes it easier to replace an oversized image with a lighter copy in only the campaign that needs it.
+
+## Weigh wide and portrait photos of a folding stool
+
+Use a wide shot that shows the stool open beside a table. Take a portrait photo showing how thin it is when folded. Compare their exported weights separately. If the wide file is too heavy, try a simplified background and save a new test. In the campaign preview, look for the seam where the stool folds. Pick the file that keeps that line visible within the limit.
+
+Keep the folded photo at the same dimensions after any weight change. If the saved version has shrunk on both sides, compare it with the portrait size rule before replacing the original upload.
+
+# google/demand-gen-image-landscape-resolution
+Google landscape Display and Demand Gen image size
+See the wide image export dimensions for Demand Gen, Performance Max and Responsive Display, and learn which placement marks the size as recommended.
+What pixel size should a wide Google ad image be?
+
+The saved landscape dimensions are [[1200 x 628 px]] across these Google image rows. Performance Max marks them as recommended, while the other rows use them as export references.
+
+Choose a source with enough width for the actual crop. A wide frame can hold two parts of a product story, but each part needs to read in a small ad slot. Move the subject and any accessory together before choosing the canvas. Preview the wide crop for the campaign you are making, since sharing dimensions still leaves different slots and layouts.
+
+## Show a bench brush next to its dustpan
+
+Keep the mouth of the dustpan beside the brush head so it is clear that they go together. Export the wide layout and open it in the checker. If the brush handle touches the crop, try changing its angle slightly before pulling the whole scene back. Save the revised file and confirm the same dimensions after export. Open the Google preview to check the visible edges of both items.
+
+If you want a picture of the brush in use too, take it in the same wide direction. It can replace the static shot without needing a smaller product or extra empty space around the handle.
+
+# google/demand-gen-image-square-aspect-ratio
+Google square ad image aspect ratio
+Find the shared square shape for Demand Gen, Performance Max and Responsive Display product images, and choose a crop that works without wide margins.
+What shape should a square Google ad image be?
+
+The saved square Google ad image shape is [[1:1]] across the placements listed below. Use the square image rows for photos and the logo rows for brand artwork.
+
+A centered square can hold a compact subject without asking the shopper to scan from side to side. Start with an image where the action fits in the center even after you trim around it. Put a supporting detail near the object so the two read together in the square. Leave enough room for the part that explains the product.
+
+## Show how a round bike light clips on
+
+Use a square crop that holds the light and a short section of the handlebar. Keep the clamp visible beneath the lamp. If a wide source leaves the light barely visible after cropping, take a closer shot with the lamp at the center. Read the exported shape in the checker and compare the picture in the Google campaign preview. Use a separate square logo file where setup asks for one.
+
+Try the square with the wheel in the background only if it helps show where the lamp sits. If the extra detail makes the clamp harder to find, keep the closer photo.
+
+# google/demand-gen-image-square-resolution
+Google square ad image size in pixels
+See the square image dimensions saved for Demand Gen, Performance Max and Responsive Display, and how to check a close crop before you upload it.
+What pixel size should a square Google ad image be?
+
+The saved square image dimensions are [[1200 x 1200 px]] across these rows. Performance Max marks this as recommended, and the other rows use it as an export size.
+
+Check the square against a visible product feature. A picture of a small part can fill the canvas and still be unclear if the part is hard to place. Leave enough of the surrounding product to show what it does. Measure the final dimensions and then use the placement preview to see how much detail survives display.
+
+## Frame a square picture of a furniture foot
+
+Show the foot screwed into the bottom of a small table. Let the leg give the shopper context, then focus on the base where the foot levels the table. If the feet are sold as a set, keep the packaging for a separate crop. Save the close-up, measure the square and open the Google preview. Switch to a clearer angle when the screw disappears against the leg.
+
+A second preview earns its time when the light on the floor looks similar to the leveling foot. A plain card beneath the leg can make the round bottom much easier to recognize in the export.
+
+# google/performance-max-image-landscape-minimum-width
+Google Performance Max landscape minimum image size
+Find Google's saved landscape minimum width and height for Performance Max and check whether a wide crop still leaves enough pixels to show the product.
+What is the minimum size for a wide Performance Max image?
+
+The saved minimum for a Performance Max landscape image is [[600 x 314 px]]. Check both width and height after the wide crop.
+
+A landscape photo can lose more of its height than its width when you crop it as a narrow band. The minimum still applies to both sides. If the picture gets too small, look for usable space in the original photo above and below the object. Work from a larger source when you cannot gain that room without shrinking the useful detail.
+
+## Measure a side crop of a long window box
+
+Cut in toward the drainage tray under the box. Check the saved width and height. If the crop is too low in pixels, bring the crop edges out from the original photo or take a shot that frames the tray where you want it. Reopen the export and compare it with the minimum. Then look at the full preview and see whether the tray still has enough room.
+
+Compare the tray in the wider view with the product listing. If the shopper needs to see how it detaches, save a close detail for the listing and use the ad to show where it sits on the box.
+
+# google/performance-max-image-portrait-aspect-ratio
+Google Performance Max portrait image aspect ratio
+Check the saved Performance Max portrait image shape and see how to design an upright product photo that reads in the portrait campaign preview.
+What aspect ratio does a Performance Max portrait image use?
+
+The saved Performance Max portrait image shape is [[4:5]]. Use the portrait dimensions and minimum for that shape when you save the crop.
+
+Portrait makes room above the product for height or a hand in the frame. Start from an upright picture if that is the crop you need. A narrow slice from a wide photo gives you fewer useful pixels and can cut off a point about the product. Make the portrait around the main item and leave the smaller context to the text around the ad.
+
+## Show a long-handled bulb planter
+
+Photograph the planter upright so the top grip and the tube near the ground are visible. If the grip and tube cannot both read in a narrow crop, choose the product feature to show first. Measure the aspect ratio of the selected export. Compare it with the portrait preview in Google Ads, then save another crop for a square slot if the campaign calls for one.
+
+Give the grip a background different from its color. Darkening the rest of the room or taking the same photo against a blank wall can keep that upper part visible without putting another label beside it.
+
+# google/performance-max-image-portrait-minimum-width
+Google Performance Max portrait minimum image size
+Find the saved minimum width and height for a Google Performance Max portrait image, and see how to measure a tall crop before risking a fuzzy export.
+How small can a Performance Max portrait image be?
+
+The saved Performance Max portrait minimum is [[480 x 600 px]]. Check both measurements after cropping to the portrait shape.
+
+An upright crop can keep plenty of height while giving up the width it needs. Think about where the subject sits before making a tight crop around it. Pull out from the original picture to gain pixels if there is good detail on both sides. A different photo is worth it if the only way to get more pixels is to stretch a small area.
+
+## Check a cat scratching post image
+
+Frame the post and the edge of its base so the shopper can judge the height and support. Measure the exported crop. If one side falls under the minimum, take a wider crop from the camera file and keep the portrait shape during export. Review the view at ad size. The texture on the post still needs to be clear enough for a shopper to see what the surface is.
+
+Check the new width after any change that centers the post. If you need to trim more from the base to preserve the shape, keep the edge nearest the camera to show how the post stands.
+
+# google/performance-max-image-portrait-resolution
+Google Performance Max portrait image resolution
+Find the recommended Google Performance Max portrait dimensions and see how to plan a tall crop with space for the product features you need to show.
+What pixel size is a Performance Max portrait image?
+
+The saved recommended Performance Max portrait image size is [[960 x 1200 px]]. Use it to set up the canvas and review the smaller minimum separately.
+
+Measure the file after export so you can check both the editing canvas and the picture you will actually upload. Sometimes an editor saves a smaller copy for a site preview. Name the export for the campaign and the shape so you can pick it again later. Test the picture at a small size to decide what a viewer can read before adding captions or a short headline.
+
+## Photograph a standing kitchen scale
+
+Use a view that shows the upright dial above the base. Give the dial enough room to read while keeping the feet clear of the crop. Export the tall image and check both dimensions in the size checker. Look at the dial in the campaign preview. If the printed scale disappears, shoot closer to make the dial the main subject and save a second version.
+
+Look at how the scale sits beside the campaign headline. If both tell the shopper about a dial, put something else in the line, such as the sort of bowl that sits on the platform.
+
+# google/performance-max-image-square-minimum-width
+Google Performance Max square minimum image size
+Check the saved minimum pixels for a Performance Max square image and see how to test a close product crop before deciding if it needs a new source.
+What is Google's minimum for a Performance Max square image?
+
+The saved Performance Max square minimum is [[300 x 300 px]]. Measure the final crop on both sides and review the clarity of the product separately.
+
+Small square files often come from a photo saved for another use. Return to the camera original if you can. Use its extra room to build a square around the product and keep the details that show how the object works. The minimum is a useful check even if you plan an export at the larger recommended dimensions.
+
+## Test a close-up of a rubber door wedge
+
+Show how the little ridges meet the floor by putting the wedge under a door. Save a square crop and measure it. If the crop fits the minimum but the ridges look soft, inspect the camera image for a sharper shot. Use the better source to save the square again. Preview it in the campaign and see whether a shopper can tell a door wedge from a plain block.
+
+Take a careful look around the tip of the wedge. If the original shot blurs the part that fits beneath the door, bringing the crop in closer will make that blur more visible. Choose a new source with the tip in focus.
+
+# google/performance-max-logo-image-square-aspect-ratio
+Google square logo aspect ratio for ads
+Find the saved square logo shape for Performance Max and Responsive Display and see how to fit a brand mark without crowding the edges or stretching it.
+What shape should a Google square ad logo be?
+
+The saved square Google logo shape for Performance Max and Responsive Display is [[1:1]]. Export the whole logo canvas in that shape and keep the mark in proportion.
+
+A long wordmark can look small when you put it inside a square. Use a square version of your brand mark if you have one. Leave enough space around it for the shape to read in a small slot. Keep the product photo and logo as separate assets. If the photo needs to show the shop name, place that detail in the photo layout.
+
+## Prepare a square mark for a brush shop
+
+Use the simple brush outline the store already uses as its icon. Center it and check that the handle and bristles stay distinct at small size. Export the square, measure the aspect ratio in the checker and view it beside the product image in Google Ads. If the icon is too small, widen the mark within the canvas without changing its shape.
+
+The bristles and handle may merge when the icon is small. Give that join a clear shape in the artwork or pick the established simpler version of the brand mark. Recheck the edge space in the preview.
+
+# google/performance-max-logo-image-square-file-size
+Google Ads image file size limit for logos
+Check the saved file weight limit for square and wide Google ad logos, and prepare a clean small brand asset apart from the product photo.
+How large can a Performance Max or Display logo file be?
+
+The saved Google logo file cap for these Performance Max and Responsive Display rows is [[150 KB]]. Both square and wide logo exports share the saved weight rule.
+
+Logo geometry can be simple, but a logo file can still get heavy if it was saved over a photo or from a very large source. Prepare a fresh export from clean artwork. Judge the thin parts of the mark after saving, and compare the weight and dimensions separately. If you use square and wide logos, check both.
+
+## Check two logo exports for a garden shop
+
+Start with a simple sprout mark for the square file and a longer version with the shop name for the wide file. Measure their weights and make sure the lettering still reads in the wide preview. If a file is too heavy, remove photo texture from the artwork before lowering quality across the whole logo. Preview the revised file against the main ad image.
+
+Check the shape name and file name against each field before you upload. A lightweight horizontal design placed in a square slot can still need a fresh export, even if the weight is already acceptable.
+
+# google/performance-max-logo-image-square-resolution
+Google square ad logo resolution
+See the saved square logo dimensions for Google Performance Max and Responsive Display, then check a brand mark without using a product photo preset.
+What pixel size is a Google square ad logo?
+
+The saved square Google logo canvas is [[1200 x 1200 px]]. Responsive Display lists it as recommended, while the Performance Max checker row uses it as an export reference.
+
+The full canvas sets the size the checker reads. The art inside the canvas sets how large the logo looks in the placement. Leave a margin, then judge whether the mark takes up enough of the frame at a small viewing size. Open the logo preview in its own campaign field so you see it at the scale of a logo beside the main picture.
+
+## Save a square logo for a planter brand
+
+Use the outline of a pot over the short brand name if both form a recognizable mark. If the name is too small in the preview, test the icon on its own when that matches the existing brand. Measure the final square file and check the weight separately. Review it against the product photo and choose the version that is clear on its own.
+
+Open the version you actually sent to the preview. If a separate template resized the logo again, update the export setting and measure the replaced file. Keep the same artwork while you check what changed.
+
+# google/performance-max-logo-image-wide-aspect-ratio
+Google wide ad logo aspect ratio
+Find the long logo shape saved for Performance Max and Responsive Display and see how to place a name and mark in a shallow frame without stretching.
+What aspect ratio is a wide Google ad logo?
+
+The saved wide Google logo shape is [[4:1]] across Performance Max and Responsive Display. Use it for the whole logo canvas so your wordmark can stay in proportion.
+
+A wide logo creates a shallow slot for the name. Tall icons beside short lettering can take up too much of that height. Choose a layout of the mark made for horizontal use. If you have only a square source, look for artwork with the name beside the icon before you cut the square down.
+
+## Fit a long name beside a small anvil mark
+
+Start with the anvil to the left of the words and line up their centers. Make a wide test export and measure the shape. Preview it at the size of the placement. If the name is legible but the anvil becomes a blurred dot, use a wider gap or try the brand's plain wordmark. Save that horizontal asset separately from the mark used for square placements.
+
+If the anvil only reads at a large size, use it in the product picture or landing page where it has more room. A simple horizontal shop name in the ad can keep the identity clear without forcing the larger artwork into a shallow slot.
+
+# google/performance-max-logo-image-wide-resolution
+Google wide ad logo resolution
+Check the saved wide logo dimensions for Performance Max and Responsive Display and inspect how an exported wordmark fits in the shallow logo slot.
+What pixel size is a wide Google ad logo?
+
+The saved wide Google ad logo canvas is [[1200 x 300 px]]. Responsive Display marks it as recommended, and the Performance Max checker uses the same dimensions as an export size.
+
+The low height sets the space available for the words and icon. Use artwork with a clear baseline and check that the tall parts of letters remain in the frame. After saving, measure the whole file. Look at the actual mark in the preview so that large unused margins do not make it appear smaller than you expected.
+
+## Export a wide logo for a folding stool shop
+
+Use a plain wordmark and a small stool outline if that is already part of the brand. Align the outline so its legs do not reach below the name. Measure the final file and open the placement preview. If the letters are too small, use a shop wordmark with fewer parts or a simpler mark. Check the revised file weight along with its dimensions.
+
+Save a copy with a little less empty space below the feet and compare the preview again. Keep enough margin to preserve the outline. If that still leaves small letters, choose a clearer logo that the shop uses elsewhere.
+
+# google/responsive-display-logo-image-square-minimum-width
+Google Responsive Display square logo minimum size
+Find the saved width and height floor for a square Responsive Display logo and see how to check the real file before relying on a small brand icon.
+How small can a Google Responsive Display square logo be?
+
+The saved square Responsive Display logo minimum is [[128 x 128 px]]. Check the exported width and height separately from the recommended logo canvas.
+
+Tiny logo files often come from a site icon or a screen capture. That can work for planning the crop, but use clean artwork for the file you submit when the source edges are already fuzzy. Give the mark enough room to read after display scaling. Judge that in the placement preview beside the actual ad image.
+
+## Check a small mallet icon
+
+Start with the shop's site icon and measure the square you have. If it falls below the minimum or has a thin white edge from a screenshot, use the original mark to export another square. Check the revised file in the size checker. Look at the resulting logo next to the ad image. Keep the smaller source for the site icon and use a clean asset in the campaign.
+
+Use the light and dark versions of the icon if both are part of the brand, and check their individual exports. One may have more padding or have been saved at a different size even though the artwork looks similar in a file list.
+
+# google/responsive-display-logo-image-wide-minimum-width
+Google Responsive Display wide logo minimum size
+See the saved minimum dimensions for a Responsive Display wide logo, and check the width and height of a horizontal wordmark after export.
+What is the minimum for a wide Google Display logo?
+
+The saved minimum for a wide Responsive Display logo is [[512 x 128 px]]. Compare both sides with the floor after putting the artwork into a wide canvas.
+
+A familiar wide mark can have plenty of width but still fail on height. Check the outside dimensions of the file as well as the mark inside it. When you crop away empty space, keep the specified shape and measure again. Start over from the artwork when all you have is a compressed logo copied from the top of a website.
+
+## Check the height of a tool shop wordmark
+
+Set the shop name in its normal horizontal layout. Leave space below any letters that drop below the baseline. Export and read both dimensions in the size checker. If a saved website version falls under the minimum height, pull a fresh export from the source. See whether the words remain clear in the campaign preview once the file meets both measurements.
+
+If the logo is too small after the width and height pass, inspect the empty area around the letters. Move the artwork outward within the canvas or use the shop's wider wordmark. Resize the whole export only when you are starting again from the clean source.
+
+# google/search-rsa-description-length
+Google Ads responsive search description length
+Find the saved character cap per Google responsive search ad description, including the double-width language rule, and write a useful product line.
+How long can a Google responsive search ad description be?
+
+Google allows [[90]] characters per responsive search ad description in the saved rule. Characters in Korean, Japanese and Chinese use the counting rule shown below.
+
+A description should work with whatever headline it appears next to. Put a complete product detail in each field so a later combination still makes sense. Give a shopper a use, a fit or a reason to visit before you add longer context. If you translate the text, count it in the editor for the language the campaign actually uses.
+
+## Write descriptions for a countertop dish rack
+
+Try “Set plates and cups upright beside the sink.” Another line can describe handling the runoff if the product has a drain tray. Read each with the short product name as the headline. Replace a vague phrase about better kitchens with something the buyer can check on the linked page. Open the combined preview to see whether a repeated word can be used for a different useful detail.
+
+# google/search-rsa-headline-length
+Google Ads responsive search headline length
+Check Google's saved cap per responsive search ad headline, with the double-width language rule and a short product example built for search results.
+How long can a Google responsive search ad headline be?
+
+Google gives [[30]] characters per headline for responsive search ads in the saved rule. Check each headline on its own, including the language rule in the table.
+
+A search headline can echo what someone typed while naming a real item. Put useful distinctions into separate lines, each of which can sit alongside the others in an ad. Long product names may need a plain short version. Keep the words that help a shopper tell the item apart from a product that does a different job.
+
+## Write search headlines for an indoor boot tray
+
+Start with “Indoor boot tray” and try a separate line about the raised edge if it is a real feature. Read the combination next to your destination page. If two lines use the same product words, trade one for a useful detail about where the tray fits. Check the final character count for each field inside Google Ads and use the preview to see which lines make sense as a pair.
+
+If your headlines could run together, check what a shopper would read if the product name appears next to a different feature. Keep each line useful when it appears without the one you wrote first.

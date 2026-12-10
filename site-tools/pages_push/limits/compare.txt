@@ -1,0 +1,154 @@
+# compare/aspect-ratio
+Ad aspect ratios by platform
+Compare the saved square, wide and vertical ad shapes across platforms, with dates and placement sources to guide each crop of a product photo or clip.
+How do ad aspect ratios compare across platforms?
+
+Square [[1:1]] works for the listed Google square images, LinkedIn carousel cards and X image and video posts. For a full-height asset, check the tall placement because the shape and the space around controls both matter.
+
+Read the ratio as width to height. It tells you the outline of the artwork before you choose how many pixels to export. A still Pin uses a different portrait shape from an image for the Instagram Feed. An X video can also have wider options than its square starting point. Work from the row for the asset you are preparing, including its type. A short clip and a still can have different alternatives even when they share a square default.
+
+Start by making a list of the placements on your media plan. Mark the widest and tallest frames you expect to deliver before you take the main product photo. If you will use the same source, keep room above and on both sides. It is often faster to plan for two camera views than to try to fill both frames with bars or stretch a shot. Keep the platform preview open for the last check. Buttons and labels can change how much space the product has even if the file fits.
+
+## Build wide and tall drafts of a shelf light
+
+Shoot one view down the full length of a shelf and another that shows the light turning on above a small stack of books. Build a wide draft around the first image and a tall frame around the second. Use the table to select a supported shape for each placement. Check both exports and open both previews with the intended copy. If the light looks like a bright strip with no source, reframe the fixture before adding words to explain it.
+
+# compare/description-length
+Ad description character limits by platform
+Compare saved description limits and visibility rules for Google, LinkedIn, Pinterest and YouTube and learn when to write a separate description for each.
+How do ad description limits compare by platform?
+
+Google responsive search lists [[90]] characters per description. YouTube in-feed uses separate lines, LinkedIn separates its target from its maximum, and Pinterest has a longer field that the saved visibility notes say stays out of the promoted view.
+
+Before comparing numbers, look at the shape of the field. A search ad description can sit beneath a headline and should read as a complete idea. A YouTube description for an in-feed clip may be split into short lines or absent from the viewer's screen. The right rail on LinkedIn gives the text ad a smaller budget than the single image feed ad. The table lists those fields separately so your copy plan follows the layout you actually use.
+
+Keep the one fact a shopper needs in a field they are likely to see. Use a description for a detail that can stand on its own, such as what the product fits. When you move copy from one language to another, check the revised count in the platform editor. Google's saved rule has separate counting guidance for double-width characters.
+
+## Write descriptions for a workbench light
+
+On Google Search, prepare a line that says how the light attaches to the bench. For YouTube, start with a complete line about the product and use the next to invite the viewer to watch the clamp demonstration. On LinkedIn, preview the description beside the crop. On Pinterest, put the main point about the clamp in the visible title or picture. Read each version alongside the same product page. A viewer who opens the ad should find the detail the description suggests.
+
+## Where other guides disagree
+
+Other guides differ on the Pinterest description figure. Anyword gives a shorter limit than the saved Pinterest standard Pin spec. Use the correct format heading on the Pinterest help page.
+
+# compare/file-size
+Max ad file sizes by platform and placement
+Compare file weight caps and recommendations for image, logo and video ads, with the saved platform links and read dates beside each rule.
+How do maximum ad file sizes compare across platforms?
+
+Upload size depends on the asset and the placement. Google lists [[5 MB]] for the product image rows below, while a Google ad logo has a different weight limit and a video might have an entirely different budget.
+
+Keep a column in your asset list for each exported file. Record its weight after you save the file the platform will see. If the cap differs by upload route, as it does for a standard Pinterest Pin, include where you plan to upload. If one rule gives a lighter recommendation and a higher ceiling, treat the lighter number as a goal and review the preview when you need more detail. A TikTok carousel card has a recommended weight. The saved TikTok non-Spark video figure is an upload cap for a different asset.
+
+A lighter file may come from a simpler scene, a shorter clip or a change to export settings. It helps to check where the product tells its story. Keep the weight you need to show a small feature and remove work the shopper cannot see. Compare the exported file with its source and keep an editable version to return to later.
+
+## Check a group of assets for a seed organizer
+
+Make a still photo, a simple logo and a video of the compartments opening. Weigh each item separately. For a lighter still, take out some background before changing quality. For the clip, cut the long pause after the compartments close. Read the table for the intended placement after each export. Finish by checking the lids and labels in each real preview so the upload limit does not become the only signal of whether the ad works.
+
+# compare/file-types
+Ad image and video file types by platform
+Compare saved file format lists for several ad platforms, including special cases for animations and Spark posts, before you export a picture or clip.
+Which image and video file types can ad platforms use?
+
+The formats depend on the kind of ad. Meta Feed images list [[JPG, PNG]], while video ads use separate lists and some placements add conditions to the formats they share with others.
+
+Choose the type in the editor before saving. Giving a picture a different suffix leaves its contents unchanged. For a graphic or still photo, open what you exported at preview size and inspect the letters and product edges. For a clip, play the whole export and check the first frame, action and end card. A browser tool may open a file the platform does not accept, or the platform may list a type the browser cannot play. Use the actual upload preview to check format and visible behavior.
+
+Review animation guidance where it is given. The saved LinkedIn carousel list names a condition for GIF that matters when you prepare a series of stills. A TikTok Spark Ad also uses the original post and its caption, while the non-Spark rule covers a new in-feed upload. Check the file list for the format you picked.
+
+## Prepare a still and demo of a clamp-on mug holder
+
+Use a clear side photo for a still placement. Use a clip where the clamp moves into place for a video slot. Save the files separately and compare their extensions and weight with the corresponding rows. If you want to show the movement in a carousel built as stills, choose frames that show the clamp open and shut. Preview the cards in order to see whether the viewer can understand both steps with no motion.
+
+# compare/headline-length
+Ad headline character limits by platform
+Compare saved headline caps and shorter visibility targets for Meta, Google, LinkedIn, Pinterest, Reddit, X and YouTube before writing cross-platform ads.
+How do ad headline character limits compare?
+
+Headline rules differ by placement. Google responsive search ads allow [[30]] characters per headline, while the single image LinkedIn headline has separate visibility and maximum figures.
+
+A title can fit the field and still lose its last words in a small preview. If a row gives both figures, start with the shorter target. Use the remaining room for a detail that can be lost without changing the claim. For a hard cap, check the draft in the ad editor before setting up all your variants. YouTube in-feed and Pinterest both have short visibility targets with room for longer text in the editor. On X, keep the card title separate from the text of the post. For a Reddit image ad, confirm the saved figures before you use them because their read date is missing.
+
+Check a translation in the market that will see it. The Google search ads note treats some characters differently. Pinterest's standard Pin notes also describe visibility in double-byte languages. A shorter phrase can fit better than a direct translation of the longest approved line.
+
+## Write several headlines for a clip-on reading light
+
+Try “Clip a light to your book” in a short field. Use “Book light with a padded clip” in a format with more room if the pad is real and useful. Check both lines beside the photo of the clip. If a narrow preview keeps only the first part, the shopper should still know what is being sold.
+
+## Where other guides disagree
+
+LinkedIn headline figures differ across guides. The saved single image source gives a working visibility target and a separate hard cap. Choose the figure for the task you are doing.
+
+# compare/minimum-width
+Minimum ad image widths by platform
+Compare the saved image width floors and paired pixel minimums for Meta and Google before you crop or resize a product photo or a logo for an ad.
+How do minimum ad image widths compare by placement?
+
+Meta gives [[600 px]] as the Facebook Feed image width floor. Some other rows specify a width and a height, so measure both sides of those files after cropping.
+
+Read the named placement and shape before comparing floors. Meta's square Right Column image and portrait Facebook Feed image set different minimums. Google Performance Max gives a landscape minimum, a square minimum and a portrait minimum for its images. A logo uses different rows. A file can meet the width from one row and still be too short for a rule that needs both dimensions. Mark the asset type and shape on the export so you know where to compare it.
+
+Crop the source first. A phone picture or a camera image may have enough width across the original shot and lose most of it when you cut in on a product detail. Check the cropped pixels before enlarging. If the subject looks soft, choose a sharper original or take another photo with enough detail around the part you want to show.
+
+## Measure a crop of a foldaway wall hook
+
+Take a close picture that shows the hook folded down and the mounting plate fixed to the wall. Make a wide crop that can show the hook in use beside a bag. Make a separate tall crop around the plate. Open both files in the checker and compare each with the matching line in the table. If one is too small, go back to the original and try a crop with more useful pixels. Preview what survived the change at ad size.
+
+## Where other guides disagree
+
+The saved research records disagreement about Meta Feed portrait image size. The figures here are floors. Use the separate recommended resolution when you need a design canvas.
+
+# compare/primary-text-length
+Ad primary text character limits by platform
+Compare the saved primary text targets and caps for Facebook, Instagram, LinkedIn and X, then write an opening that works in the visible part of the ad.
+How do ad primary text limits compare?
+
+Facebook Feed image ads have a saved primary text range of [[50 to 150 characters]]. LinkedIn intro text has separate visibility targets and caps, and X post text needs room for the link.
+
+Check what the platform calls the field on the screen. Meta's primary text sits with the image and headline. LinkedIn's introductory text tells the reader what the ad is about before they look at a single image or swipe a set. On X, the post can carry the product story and link in the same field. Count the copy with the intended link in place. The same paragraph can work for several feeds if the opening gives a complete thought and the rest of the text is optional.
+
+In a narrow preview, ask whether you can tell what the product is from the first line and picture. If the answer sits later, start there. Move a long list of features to the landing page and use the text to connect the photo with a reason to click.
+
+## Open a product ad for a washable desk mat
+
+Try “Keep crumbs off the desk with a mat you can rinse” if the mat really is washable. Pair it with a photo of the mat on top of a desk. For a carousel, use the opening to suggest what the rest of the cards will show, such as how to clean or roll it. For an X post, put the real link in the draft and recheck the count.
+
+## Where other guides disagree
+
+LinkedIn intro text assumptions differ across third-party guides. Compare the short visibility target with the maximum for the specific format before you write a longer draft.
+
+# compare/resolution
+Ad image and video dimensions by platform
+Compare saved ad image and video pixels, see which figures are recommendations, exact sizes or export references, and pick the right canvas for a crop.
+How do recommended ad dimensions compare across platforms?
+
+Choose by placement and shape. [[1200 x 628 px]] appears in several saved wide image rules, with some rows treating it as a recommendation and others as an exact size or export reference.
+
+Read what each number means before copying it into your layout. Google's saved checker export sizes can be convenient when planning the art, while some TikTok card sizes are flagged as required. The Meta tall image checker carries a Facebook Stories reference in several other rows. Use that link for the source of the figure and check the exact Meta placement when you move beyond Facebook Stories. A video shape can look like a tall image shape and still have its own minimum or export dimensions.
+
+Make the image at the size that fits the campaign slot. Use a source with enough detail for that canvas. Keep labels outside the busiest parts of the picture. When opening a smaller preview, check if the product still looks like the same thing a shopper will find on the landing page.
+
+## Export a photo of a narrow entry bench for two slots
+
+Start with a wide photo that shows the full seat and the shoe storage below. For the portrait version, move closer and use the upright supports to show how the bench fits beside a door. Read the row for each slot before you save. Measure the pixels of the exports, then inspect the texture on the seat edge in both previews. Reshoot the portrait if making it from the wide version leaves a soft close-up.
+
+## Where other guides disagree
+
+The saved research records disagreement over Facebook and Instagram portrait Feed sizes. Check whether a guide is quoting the canvas size or the width floor before comparing its number with the table.
+
+# compare/video-length
+Video ad length limits across platforms
+Compare saved video ad length caps and working targets, with the format source and read date beside each rule for TikTok, YouTube, Pinterest and X.
+How long can video ads be on TikTok, YouTube, Pinterest and X?
+
+Video length depends on the ad format. TikTok non-Spark is listed as [[Up to 10 minutes]], and YouTube bumper ads use the much shorter [[6 seconds or shorter]] rule.
+
+A maximum gives you the end of the available time. A recommendation describes a clip size worth trying. A skip point tells you when the viewer can leave, even if a longer clip is allowed. Keep those figures separate when you plan the edit. YouTube uses different rules for bumper, in-stream, in-feed and Shorts. The X row combines a recommended length and a cap, while the saved Pinterest video Pin row lists a range and a shorter recommendation. The TikTok Spark row concerns the promoted organic post and its own saved guidance. Missing values in the format notes should send you to the campaign setup for the chosen subtype.
+
+Start with the point of the ad. Giving viewers a visible result early helps the edit work in a quick placement. If you want a longer demo, use the extra time to show how the product gets that result. Look at the actual clip duration after you add a title or hold on the final shot.
+
+## Cut a demo of a quick-release bike basket
+
+For a bumper, show the basket latch opening and the basket lifting off. For a longer edit, show where the bracket sits on the handlebars and how the basket returns. Check the length of each rendered file in the checker and compare with the right subtype. Watch both versions from a viewer's point of view and see whether the product appears soon enough to explain why they should keep watching.

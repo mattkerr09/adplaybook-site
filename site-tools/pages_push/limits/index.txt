@@ -1,0 +1,171 @@
+# index
+Ad limits and specs by rule
+Find ad headline, text, shape, pixel and file limits by placement, or compare a single rule across platforms with the saved source and date beside it.
+Where can I find the limit for an ad field or file?
+
+Start with the platform and the exact placement, then pick the field or file rule you need. If you are moving an ad between platforms, open the comparison for the rule before you reuse the copy or crop.
+
+An asset can meet one rule and still need work elsewhere. A shape is the outline of the picture and the pixel dimensions give the size of the file inside that shape. A minimum tells you when an asset is too small. A recommended size is a useful starting point for a new design. A cap on file weight applies to the export you upload. If the platform uses different asset types in the same campaign, match each file separately.
+
+For copy, write to the field you intend to fill. A headline is its own line, while the description can sit somewhere else or be left out of the view. Text targets can help you keep the important words visible. The upload cap gives you the total the editor will accept. Open the source linked beside a figure if you need to check its status or if the row carries an unverified label.
+
+## Check copy and pictures for an ad about a folding desk
+
+Make a short headline that names the desk and shows why it folds. Use a wide photo for a frame that can hold the desk open. Keep an upright view of the desk closed for a taller slot. Record the intended placement beside each export. Read the rules for the headline and photo separately, then use the platform preview to see whether they tell the same story. If a second campaign needs similar copy, compare its headline and picture rules before reusing the first pair.
+
+# compare
+Compare ad limits across platforms
+Compare the same ad rule across platforms, from headline length to video duration, with placement names, saved sources and read dates for each figure.
+How do common ad limits compare across platforms?
+
+Choose the rule you need to move between platforms, then read the entry for the destination placement. For example, an image width floor may give only the width or give both dimensions as a pair.
+
+Start with the labels beside each figure. A headline visibility target and a headline cap may be given for the same ad field. A file weight limit may refer to the logo while the larger cap nearby is for a product photo. Pay attention to the file role before comparing figures. Media rules can change with the shape even in the same campaign, so keep the platform, placement and asset together.
+
+For a campaign running in more than one place, write down the asset you want to reuse. If it is copy, check that the field has the same purpose and that the main words fit in each preview. If it is an image, see whether the same crop fits both canvases. For a video, check the length on the rendered clip and review the opening against each placement. A compact preview can leave space for just one product detail.
+
+## Move a folding crate ad into a second campaign
+
+Start with a square photo of the crate open and a headline that gives a reason to fold it. Open the aspect ratio and headline comparisons, then find the placements both campaigns will use. If the new placement asks for a wide picture, choose a side shot that shows how the crate fits in a trunk. Preview the earlier headline there. If it describes a detail outside the new crop, rewrite the line or pick a crop that shows it.
+
+# google
+Google ad image sizes and copy limits by rule
+Find Google Search copy limits and image, logo and file rules for Performance Max, Responsive Display and Demand Gen. Start with the asset you have.
+Which Google ad limit should I check first?
+
+Use the copy limits for responsive Search and the shape or file rules for the relevant Google image or logo asset. For example, the saved responsive search headline cap is [[30]] characters per headline.
+
+Search lines and picture assets are separate parts of the campaign plan. Decide which one you are editing before checking the rule. In responsive search, each headline and each description has its own budget. Preview the shorter lines in combination and check the double-width guidance when you are working in a language covered by it. For picture campaigns, choose the slot first. A horizontal logo and a horizontal photo can have different canvases, minimum sizes and weight rules.
+
+If you need a suite of image assets, save each file with a name for both the role and shape. That helps you keep logos away from pictures and tells the next person which rule to look up. A file at its minimum may still be too fuzzy to show meaningful detail. Check the finished export and the placement preview in addition to measuring its width and height.
+
+## Plan a Google campaign for a work apron
+
+Write a search headline that names the apron and a description that says what useful item can go in its pocket. For a wide picture, photograph the apron laid flat with its ties inside the frame. For a tall photo, show the apron on someone reaching into the pocket. Make a separate small logo asset. Use the appropriate rules for each file, then inspect how the name and the item sit together in the campaign preview.
+
+# linkedin
+LinkedIn ad limits for copy and image files
+Find LinkedIn character targets and caps, image sizes and file rules for the single image feed, carousel and desktop right rail text ad placements.
+Which LinkedIn ad limit applies to my placement?
+
+Choose a feed single image, carousel or right rail text ad first. The saved single image feed headline gives [[70]] characters as a visibility target and [[200]] as a maximum, while the other formats use their own fields and rules.
+
+In the feed, introductory text has room to tell a short story that leads into the picture. The image headline needs a shorter job. On a carousel the intro goes with the whole sequence, so put details that apply to one card where the viewer will see that card. The desktop right rail sets the title and description beside a much smaller image. Plan a compact cue for that slot.
+
+Inspect the saved file and the preview separately. The ad editor can show you where copy wraps, how big the picture will look and whether a later card deserves its own close-up. A bigger upload can still appear small on screen. Check the product edge or control you need to keep visible before you spend time on the fine print.
+
+## Plan a LinkedIn product ad for a folding footrest
+
+Use a single image of the rest beneath a desk to show its fit. Give the lead line one clear point, such as how the rest folds between uses. For a carousel, show the hinge in a later card and keep the introductory text about the whole product. If you also use a right rail text ad, save a simpler square image for it and write a line that fits beside it. Check each preview against the same listing.
+
+## Where other guides disagree
+
+Other guides differ on some LinkedIn headline and introductory text numbers. Open the guide for the exact field and check whether the figure is a visibility target or a hard cap.
+
+# meta
+Facebook and Instagram ad limits by rule
+Find the saved Meta image specs and copy targets by rule, with placement guides for Feed, Stories, Reels and the desktop Facebook Right Column.
+Which Facebook or Instagram ad limit should I use?
+
+Start with the placement and file type. The saved Facebook Feed image headline target is [[27]] characters, while Instagram Feed and the other image rows have their own copy or file guidance.
+
+For a feed image, decide whether your source fits the portrait or square crop you plan to use. Then check the pixel dimensions and the minimum separately. The checker has a group of full-height still image references based on the Facebook Stories guide. Confirm the intended Meta placement when using that reference for other slots. If the asset is moving, use the video setup to check what is needed before adapting a still layout.
+
+For copy, give the headline and primary text different jobs. The headline can name the product, and the primary text can give a use or reason to look. Compare them alongside the image in each preview. A file that measures correctly can still cover an important part of the product with a label or interface control, so keep the last check in the placement preview.
+
+## Build feed and Stories pictures for a slim tool tote
+
+Use the Feed portrait crop to show the tote next to a shelf with its handles up. A full-height Stories photo can show the same bag being lifted, with room around the hand and the bottom. Save the two pictures separately and measure each finished file. Look at the actual placement previews and move any label that covers the handle.
+
+## Where other guides disagree
+
+Third-party guides disagree on Facebook and Instagram Feed portrait sizes. Look up the recommended dimensions and the width floor in their own rows so you can tell what each number measures.
+
+# pinterest
+Pinterest ad copy and image limits by rule
+Find the saved Pinterest title and description rules, shapes and file limits for standard, video and Collections ads, with examples of checking a draft.
+Which Pinterest ad limit applies to my Pin?
+
+Choose standard Pin, video Pin or Collections before checking the artwork. The saved title limit for these formats is [[100]] characters, with a shorter visibility target in the title guide.
+
+The standard Pin has one picture to communicate the main idea. A tall crop can show how an item fits or use the blank space for a short label. A video Pin can show the thing move and may have other shapes to choose from. In a Collections ad, use the hero to show the setup and the smaller pictures to show the parts. Match whichever file you are about to upload with the named row.
+
+Treat title and description as separate fields. Put the words that identify the product early in the title. Review the description visibility notes when deciding where a useful feature belongs. In a preview where the description stays hidden, the image or video should carry enough of the story for a shopper to know what they are opening.
+
+## Pick an ad for a set of nesting cups
+
+Use a standard Pin to show a tall stack and a short title that names the cups. Use a video Pin if the point is how quietly they nest together. For Collections, open with the full set in the hero and show the cup rims or handles in the smaller images. Check the files and read each title in preview. Put the full colors and sizes on the product page where shoppers can compare them.
+
+## Where other guides disagree
+
+Anyword lists a shorter description limit than the saved standard Pin source. Use Pinterest's product spec for the format the ad editor shows, and check the visibility notes there too.
+
+# reddit
+Reddit Feed image ad limits by rule
+Find the saved Reddit Feed image headline, dimensions, crop, file weight and types. Check the platform guide where the recorded figures are unverified.
+Which Reddit Feed image ad limits should I check?
+
+Use the Reddit Feed image rule for the field or file you are preparing and confirm it in the platform editor. The saved headline cap is [[300]] characters, with no verified date for that row.
+
+Start by deciding what the picture should show and what the headline should add. A headline can name the item or describe its use, while the picture can tell a shopper how it looks in a real setting. An opening line that starts with a short useful point makes it easier to judge the narrow preview. Use the file type and cap from the actual Reddit upload screen once you confirm them.
+
+For the picture, start from a source with enough room around the item. Save the intended crop and check its dimensions, shape and weight as separate facts. Compare those with the confirmed rules. Some draft guides carry a saved platform link with no verified date. Treat the figure as a starting point for checking until you read the current placement spec or see what its editor accepts.
+
+## Prepare a Reddit Feed ad for a kitchen timer
+
+Photograph the timer beside a bowl so the shopper knows what it is for. In one draft, use the dial as the main subject with a short headline about how it sets. For another crop, show it being turned. Check the proportions and size of the saved image. Then preview it with the headline in the ad editor and see whether someone can spot the dial and understand the use without opening the listing first.
+
+Write down which Reddit spec and ad editor field you checked as you choose the picture. If you pass the asset to another uploader, give them the exact crop and the headline together so they can review the same version.
+
+# tiktok
+TikTok ad image and video limits by rule
+Find saved file limits and dimensions for TikTok non-Spark video, Spark Ads, carousel cards and Pangle images before you export an asset for upload.
+Which TikTok ad file rule applies to my placement?
+
+Choose the format first. The saved non-Spark in-feed video cap is [[500 MB]], while a carousel card is an image with its own size rules and Spark uses an existing post.
+
+Plan for the asset you will submit. An in-feed non-Spark clip can use the saved vertical, square or wide options. Choose the dimensions that go with the shape and verify the file type. Spark uses a different source because it draws on the post that already exists. Look at the caption and artwork on that post before setting up the promotion.
+
+For carousel images, plan the swipe sequence and check each export on its own. The saved wide, square and vertical card rows all give dimensions. TikTok Ad Network uses Pangle sources for its shapes and dimensions. Some values match carousel rows, but use the source for the actual placement when making a file. The captured carousel weight recommendation lacks a confirming Ad Network source.
+
+## Make a short product demo and a swipe set for a boot brush
+
+Use the clip to show dirt coming off the boot and falling into a tray. For the cards, take separate stills of the mounted brush and bristles. Open the clip and read its duration, shape and weight. Check the size and weight of each picture before putting the cards in order. In the previews, make sure the boot and brush stay clear where each format places its labels.
+
+## Where other guides disagree
+
+Outside guides give in-feed caption counts. The saved non-Spark source gives no count. For Spark, check the text on the original post because that is where its caption comes from.
+
+# x
+X ad text limits and file rules by placement
+Find the saved X copy budgets, card headline limits, image shapes, video file types and weights, with separate rules for posts with and without a link.
+Which X ad limit should I use for a promoted post?
+
+Check whether you are writing post text or a separate card headline before counting. The saved X post text budget with a link is [[257]] characters, out of [[280]] before links.
+
+Start with the ad you want a shopper to see. A promoted text post has to carry the product idea without the help of a picture. If you have an image, let it show the object and give the text a useful detail such as what it fits. A video can show the action the text describes. If you add a website card, check the separate card headline and picture rules.
+
+Use the file type and weight table for the ad's main asset before opening the preview. A square image and a square video can share a canvas but still have different export choices. Measure a thumbnail on its own when a video needs one. Plan separate wide or taller artwork if the chosen format needs it.
+
+## Promote a luggage strap with a post and a clip
+
+Try a post that tells shoppers the strap helps distinguish a bag. Add the actual link and check the copy budget before taking more words out. In the clip, show the buckle snapping shut. Use a still of the buckle for a separate image post so people can see how it fastens. Check both files for fit and preview the card with the destination included.
+
+If the same text leads into both formats, check whether its first words make sense beside the still. Keep the action in the video and use a separate line for the still if the photo can only show the closed buckle.
+
+# youtube
+YouTube ad copy and video limits by format
+Find the saved YouTube in-feed headline and description rules, Shorts shape and dimensions, and a comparison for checking video duration by format.
+Which YouTube ad limit applies to my format?
+
+For YouTube in-feed ads, check the headline and description fields. The saved in-feed description is [[70]] characters in total, with [[35]] per line. For Shorts, check the shape and dimensions of the finished video.
+
+The parts of the ad you need to prepare change with the slot. A thumbnail and a short headline can introduce an in-feed clip before it starts. Some views hide the description or headline, so preview the clip with and without them. Shorts uses a tall frame. Leave room for controls and check any text against the phone preview. For an in-stream or bumper placement, read the format rules for duration and make sure you chose the correct subtype.
+
+Keep the time budget and the crop separate. Trim the clip so its useful part lands early. Then check the file's shape and pixel dimensions after export. A tall scene inside a wide canvas still needs a fresh export before you submit it as a tall asset.
+
+## Plan different YouTube ads for a quick-release tripod
+
+Use a thumbnail that shows the latch and write a short headline that names the tripod. Make each in-feed description line useful on its own. In a Shorts cut, move the latch and hand away from the part of the frame that gets covered by buttons. For a bumper, show the movement that releases the camera and end once that point is clear. Measure the finished clips and preview them in the formats you intend to use.
+
+Keep the short version beside the longer project file so you can compare the opening shot. Choose the edit that explains the product within the time the actual slot gives you.

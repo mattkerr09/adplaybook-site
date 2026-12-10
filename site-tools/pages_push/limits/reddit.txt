@@ -1,0 +1,64 @@
+# reddit/feed-image-aspect-ratio
+Reddit Feed image ad aspect ratios
+Compare the saved portrait, square and wide shapes for Reddit Feed image ads, and see how to try a crop while you check the current requirements.
+What aspect ratio should a Reddit Feed image ad use?
+
+The saved portrait shape for a Reddit Feed image ad is [[4:5]]. This shape and the other sizes in the table are unverified, so check the Reddit image ad guide before cutting your only copy.
+
+Pick the shape before adding text to the picture. In a portrait frame you can show what sits above or below the product. A wide frame is more useful when the scene explains how something opens or fits. Square can make sense when the item has no strong direction. A screenshot of a Reddit post can help you judge the size at which the item will be seen, but the screenshot is a poor source for the aspect ratio of an upload.
+
+## Frame a potting tray from above
+
+Use a photo of a seed tray on a bench. Try a portrait crop with the seed label above the tray and the soil scoop below it. Look at a square draft from the same shot. If the scoop and label both get in the way, keep the scoop and move the label into the post. Read the new shape in the checker and compare it with a shape you can select in Reddit Ads Manager. Save the tall and square crops as separate files so you can inspect each finished frame without reopening the layout.
+
+# reddit/feed-image-file-size
+Reddit Feed image ad file size
+See the saved Reddit image weight figure marked unverified, then learn how to compare a lighter product photo with the version you plan to upload.
+How large can a Reddit Feed ad image file be?
+
+The saved file size figure for a Reddit Feed image ad is [[3 MB]]. Treat it as unverified and confirm the current cap with Reddit before relying on it.
+
+Start with the size of the file you actually saved. The original photo, the editable layout and the exported image can have very different weights while showing the same product. A background full of detail can add weight even if it contributes little to the ad. Try a quieter photo if repeated compression harms the product. If the file is already well below the editor's confirmed cap, keep the version with the clearest detail and ignore the temptation to save a few more bytes.
+
+## Keep the texture on a bike grip
+
+Suppose you are selling a handlebar grip with raised ribs. Open your product shot in the checker and note the weight. Make a lighter export at the same dimensions. At preview size, look for a fuzzy edge where the grip meets the gray floor and see whether you can still tell which way the ribs run. If those cues vanish, go back to the original and choose a plain background before compressing again. Compare the two weights and test the final choice in Reddit's upload form.
+
+# reddit/feed-image-file-types
+Reddit Feed image ad file types
+See the image formats in the saved Reddit Feed notes, how to confirm them before export, and when a product photo or a label may call for a different file.
+Which image file types should I use for a Reddit ad?
+
+The saved Reddit Feed image row lists [[JPG, PNG]]. It has no verified read date, so check the linked Reddit help page and the upload form before you settle on a file type.
+
+A product photo and a sharp product diagram can behave differently when exported at the same size. Look for marks around text or a halo at the outline of a cutout. These problems can come from the way the file was saved. Start from the source each time you test an export. Reopening a compressed picture and saving it repeatedly can make it harder to tell whether the current version lost detail or the damage came from a previous save.
+
+## Compare exports for a label maker
+
+Take an ad that shows a small label maker with the printed sample beside it. Export it in each listed format if the Reddit upload form confirms both. In the photo, inspect the texture of the handle. On the sample label, look at the shape of the letters and the edge of the white strip. Open both exports in the checker to see the weight with the same crop and dimensions. Then preview the stronger version with the post headline on Reddit so you can see what the label adds.
+
+# reddit/feed-image-headline-length
+Reddit Feed image ad headline length
+Find the saved Reddit Feed image headline cap and shorter writing target, both marked unverified, and see how to check what a shopper reads in the preview.
+How long can a Reddit Feed image ad headline be?
+
+The saved Reddit Feed image headline cap is [[300]] characters, with [[80]] as a shorter working target. Both figures are unverified, so check the current headline field before planning copy around either one.
+
+The opening of the headline should pick up where the picture leaves off. A shopper who sees a bright object but cannot tell what it does needs a product name or a use. A shopper who already recognizes it can use the text to learn what makes this version worth a look. Test the preview at a narrow width and see which words carry that point before the text wraps. Save extra detail for the page the shopper opens.
+
+## Write for a floor pump with a large gauge
+
+Try “Read tire pressure while you pump” above a close photo of the dial. The sentence gives the dial a job and works even if the brand name beneath it is small. If a draft begins with the shop story, move that sentence to the product page. Then check the headline with the photo and destination attached. The landing page should show the same gauge and make the pressure marks clear. Use Reddit's own editor to see whether the headline fits the version you are about to publish.
+
+# reddit/feed-image-resolution
+Reddit Feed image ad pixel dimensions
+Check the saved Reddit portrait pixel dimensions and other crops, then work through a product photo example while you confirm the current upload rules.
+What pixel size should a Reddit Feed image ad use?
+
+The saved portrait dimensions for a Reddit Feed image ad are [[1080 x 1350 px]]. The landscape and square references are also in the table, with all of these dimensions marked unverified.
+
+To test a crop, keep its frame and its pixel count in view together. If you start with a close photo and trim more off each edge, the exported file might look big in the editor while holding little detail. Return to a larger source if the logo or product features go soft. A wide reference gives you more room to include parts beside the product, while a tall one can preserve the handle or stand of an upright item.
+
+## Preserve the clasp on a garden bag
+
+Suppose the ad photo shows a garden tool bag hanging from a hook. Hold a portrait crop around the hook, clasp and bag. Trim dead space near the floor before touching the side where the clasp sits. Look at the saved pixels in the checker, then open the actual export and see whether you can still recognize the clasp without zooming. Make a wide version only if a different arrangement can show the same detail. Verify the selected dimensions against the current Reddit image ad editor.
