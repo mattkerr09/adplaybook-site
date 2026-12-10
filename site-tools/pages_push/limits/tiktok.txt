@@ -1,0 +1,269 @@
+# tiktok/spark-ad-file-types
+TikTok Spark Ad video file formats
+See the saved list of formats for TikTok Spark Ads, how the original post affects the ad, and what to check when editing a clip for a product demo.
+What video file types does a TikTok Spark Ad use?
+
+The saved Spark Ad rule lists [[.mp4, .mov]]. Check the original TikTok post as well, because Spark uses that post's caption.
+
+A Spark Ad starts with a post, so plan the edit and the wording together before promoting it. Look at the original picture, caption and end of the clip. If any of those need changes, review the source post workflow before preparing the campaign. A fresh file sitting in an export folder is only one part of the asset that will be seen.
+
+## Review a clip of a retractable dog leash
+
+Show the leash retracting before the caption asks viewers to look at the lock. Export the clip in a listed format and check the finished file on your device. In the posted version, see whether the caption and first shot still describe the same thing. Check whether the important text is visible without expanding it. Use the original post preview before setting up Spark, then refer to the non-Spark file guide if you plan a separate upload.
+
+If you show an update to the lock in a fresh draft, check which post the campaign is set to promote. The new clip in your export folder and the original post can show different versions of the product.
+
+# tiktok/tiktok-ad-network-image-landscape-aspect-ratio
+TikTok Ad Network landscape image aspect ratio
+Find the saved wide shape for TikTok Ad Network images and see how to compose a landscape crop for a product with important details at either end.
+What shape is a wide TikTok Ad Network image?
+
+The saved TikTok Ad Network landscape image shape is [[1.91:1]]. Use the Pangle source for the Ad Network version of this wide layout.
+
+A wide crop works when the item and the place it belongs fill the picture from left to right. Cut empty height before cutting the parts that show how the item works. If the photo was taken for a tall card, find a new view with the subject across the frame. Plan a fresh crop for the network export even when a carousel draft uses the same shape.
+
+## Frame a side view of a wall rail
+
+Show a hook at one end and a hanging bag near the other. Keep both inside the crop so the image gives the shopper a clear idea of the rail's use. If a full room shot shrinks the rail too far, choose a nearer viewpoint and keep enough wall to explain how it mounts. Check the saved shape, then read the Ad Network pixel row before looking at it in the ad preview.
+
+If you need a picture of the mount as well as the bag, arrange those details across the frame. Keep a crop with both ends clear so the preview can show how the rail sits on the wall.
+
+# tiktok/tiktok-ad-network-image-landscape-resolution
+TikTok Ad Network landscape image resolution
+Check the saved Pangle dimensions for a landscape TikTok Ad Network image and learn how to inspect a wide product photo after exporting to that size.
+What pixel size is a wide TikTok Ad Network image?
+
+The saved required TikTok Ad Network landscape image dimensions are [[1200 x 628 px]]. Check width and height on the finished wide export.
+
+When you move a product image into a wide canvas, check the height of the subject in the resulting photo. You can reach the entry in the spec and still make small marks unreadable. Start with a crop that gives the product most of the canvas, then choose how much of the surrounding scene to leave. Save a separate image for upload and keep the editable art for future crops.
+
+## Check the locking brace on a ladder
+
+Use a side photo where the folded ladder lies across the frame. Keep the locking brace near the middle where it is easy to spot. Export the wide canvas and read the dimensions in the checker. Look at the saved image on a small screen before uploading. If the brace vanishes into the rungs, move the light or take a tighter shot. Keep the export that gives viewers enough detail to recognize the brace.
+
+Pay close attention to the end where the ladder feet sit. If the backdrop is as dark as the feet, change the lighting or surface before you export again. The clearer color edge can make the ladder easier to identify.
+
+# tiktok/tiktok-ad-network-image-square-aspect-ratio
+TikTok Ad Network square image aspect ratio
+See the square ratio in the saved Pangle image rules and learn how to keep a compact product clear when preparing an Ad Network crop.
+What shape is a square TikTok Ad Network image?
+
+The saved square shape for a TikTok Ad Network image is [[1:1]]. Plan the crop so the item reads in a compact placement.
+
+A square makes the product occupy space in both directions. The subject can look small if it is set alongside a long label or a row of accessories. Try grouping the relevant parts together in one scene. Use the Pangle source for the network asset and keep any carousel draft in its own folder, since the placement has a separate file entry.
+
+## Frame a hose nozzle and its knob
+
+Photograph the nozzle from above so the handle and adjuster both lie inside the square. Let the hose leave the frame if it takes up space the adjuster needs. Save the crop, confirm the shape in the checker and see how it reads on the ad preview. If you cannot see the adjuster markings without zooming, replace them with a closer view of the knob and use the product page for the details.
+
+If the handle pushes the knob too high in the picture, turn the nozzle away from the crop edge. Keep the spray end and knob close enough that a viewer can tell which part controls the water.
+
+# tiktok/tiktok-ad-network-image-square-resolution
+TikTok Ad Network square image pixel size
+See the saved required pixels for Pangle's square image and learn how to use the available room for a clear product picture at preview size.
+How many pixels is a square TikTok Ad Network image?
+
+The saved required size for a square TikTok Ad Network image is [[640 x 640 px]]. Compare that with the actual file before you send it to the network placement.
+
+A large source can give you room to settle on a close crop. After choosing it, inspect the downscaled export. If a label or embossed detail gets hard to see, remove small text from the composition or enlarge the subject with another crop. Keep a separate source with more detail if you also need a product page picture.
+
+## Save a network image for a circular trivet
+
+Place the trivet in the center and add a cup in the shot only if it helps show the scale. Find the final dimensions in the checker and look for clear gaps between the bars. If the gaps turn into dark marks, shoot on a pale background. Use real viewing size in the placement preview. A thumbnail zoom can help spot a problem, but it cannot tell you what a shopper will see at normal size.
+
+For a version showing the product in use, put the cup to the side so its base reveals part of the bars. Recheck the square after cropping because the cup can draw your eye away from the detail you meant to sell.
+
+# tiktok/tiktok-ad-network-image-vertical-aspect-ratio
+TikTok Ad Network vertical image aspect ratio
+Check the vertical ratio in the saved Pangle image rules, with a product example of making room for the main subject in a full-height asset.
+What shape is a vertical TikTok Ad Network image?
+
+The saved TikTok Ad Network vertical image shape is [[9:16]]. Start with a tall crop when you are preparing this particular Pangle asset.
+
+A tall frame has room to show a product from end to end if it stands upright. It can make a wide object look small. Use the height for a useful detail or show how the product fits into an upright space. Keep text clear of edges where you need room when viewing the finished ad. Use the preview for the actual placement to check that space.
+
+## Show a tension rod inside a cabinet
+
+Photograph the rod standing in a narrow cabinet with a cleaning cloth hanging on it. Crop to keep the gripping foot and the shelf visible. If you add a short label, keep it near a part of the picture that remains easy to read. Open the saved picture in the checker and compare its aspect ratio. Then look at how much of the cabinet stays in the network preview.
+
+Let the upper shelf show how the rod is held in place. If the cloth hides the fit at the bottom, move it to the other side of the rod before committing to the tall crop.
+
+# tiktok/tiktok-ad-network-image-vertical-resolution
+TikTok Ad Network vertical image resolution
+Find the required tall Pangle image dimensions in the saved data and check a full-height product export before sending it to TikTok Ad Network.
+What pixel size is a vertical TikTok Ad Network image?
+
+The saved required vertical dimensions for a TikTok Ad Network image are [[720 x 1280 px]]. Measure both sides in the exported file and check that the product still has room around it.
+
+Vertical photos from a phone often give you a useful starting frame. Check where the product sits once you crop the photo into the ad. If it is too low, take another crop from the camera file. Do that before saving at the final pixel size, so there is room to reposition without enlarging a small area of the picture.
+
+## Measure a vertical ad for a slim coat stand
+
+Use the upright version to show the feet at the bottom and a coat hanging higher up. Export a test and open it in the size checker. Read both dimensions, then preview the image at a size close to what a viewer will get. If the stand looks thin against a patterned wall, use a simpler background and compare again. Check the export after every crop change.
+
+If you change the photo to make the coat fill more of the frame, keep the feet in the crop. Someone looking at the image should be able to tell that the stand is freestanding. Keep the supporting wall plain so the thin base is visible.
+
+# tiktok/tiktok-carousel-image-landscape-aspect-ratio
+TikTok carousel landscape card aspect ratio
+See the saved landscape ratio for a TikTok carousel image and use the width to show a product clearly across a swipe set of related cards.
+What shape should a wide TikTok carousel card be?
+
+The saved landscape shape for TikTok carousel card images is [[1.91:1]]. Plan a strip that shows something useful on either side of the frame.
+
+A swipe set gives you room to break a wide product story into smaller parts. Use the first image for the whole object. Later cards can show the stages or accessories without making the whole sequence a single panorama. Leave the item inside each card's own crop so someone who moves quickly can tell what that card means.
+
+## Arrange wide cards for a drawer insert
+
+Show the organizer across an open drawer on the lead card. Put a wide side view of the flexible edge on another. Leave some background on either side so the part that flexes can fit fully inside the crop. Check the ratio of each card after export and swipe through the set in the TikTok preview. If a card has too much space near the edge, reframe it and keep the series at the same landscape shape.
+
+Try making the first crop a view from the drawer handle and the next a straight side view. The opening tells shoppers where the piece goes, while the second gives them a reason to look closer.
+
+# tiktok/tiktok-carousel-image-landscape-file-size
+TikTok carousel card image file size target
+See TikTok's saved recommended file weight for landscape, square and vertical carousel cards, then check each image in a set for size and clarity.
+How big should TikTok carousel image files be?
+
+The saved TikTok carousel recommendation is [[100 KB]] per card image across the listed shapes. Use it as a recommended weight and check the editor for the current upload rules.
+
+Plan for lean photos at the start. Leaves, fabric texture and small print can all make compression harder. If the most detailed card is too heavy, simplify that picture on its own and compare its lighter export with the original version of the set. Keep the exact pixel dimensions for its shape in view while you make each lighter export.
+
+## Lighten a carousel card about a ceramic planter
+
+Use the plant and pot together on the first card, then show the drain hole on a later one. Check the saved weight of each card. For a heavy close-up, replace a busy background with a plain surface before saving another copy. The drain hole should still be visible in the upload preview. Use that detail and the weight together to pick the version that belongs in the set.
+
+If the background change helps, check for a bright fringe around the hole before approving the file. That tells you where the new crop may have lost detail. Keep a larger source for future cards that need to show the texture up close.
+
+# tiktok/tiktok-carousel-image-landscape-resolution
+TikTok carousel landscape image resolution
+Find the saved landscape carousel image dimensions for TikTok and see how to keep a product and its parts readable across several wide cards.
+What pixel size should a wide TikTok carousel card be?
+
+The required dimensions in the saved landscape carousel spec are [[1200 x 628 px]]. Recheck the final file for each wide card because the export settings can change what leaves the editing canvas.
+
+Keep the direction consistent when several cards show a product being assembled. A new card can zoom into a part, but the viewer should still recognize how it relates to the full scene. Put any small captions in the same general part of the frame so the eyes do not have to find them again on each swipe.
+
+## Show how a spice rack mounts
+
+Fill the first wide card with the rack and the wall it sits against. On a close card, show the mounting plate left to right. Save both and check that the export sizes match. If the mounting screw is invisible in the preview, crop closer from the camera file and export again at the same dimensions. End the sequence with a photo that makes sense next to the opening shot.
+
+Keep the screws on a surface that makes them stand out. If the last card shows the whole rack, step back far enough to make the wall and rack visible but stay close enough that the parts from the earlier cards still make sense.
+
+# tiktok/tiktok-carousel-image-square-aspect-ratio
+TikTok carousel square card aspect ratio
+Check the saved square crop for TikTok carousel images and see how to make a related group of product pictures read clearly as people swipe.
+What shape should a square TikTok carousel card be?
+
+The saved TikTok carousel square shape is [[1:1]]. Use that shape consistently across a set you build as square images.
+
+A square layout can work for items that are about as tall as they are wide. If one card has a long label below the photo, viewers may see a much smaller product on that card. Use the crop to keep the useful part center stage, then place extra detail in the copy for the ad or on the linked page.
+
+## Frame a set of interchangeable grinder jars
+
+Use a full jar on the first card and a close photo of its base next. Put each subject near the middle so the main idea stays in roughly the same area as the viewer swipes. Check the saved shape of both cards. Review them side by side, then in order, to see whether the base detail belongs to the jar in the opening shot. If it looks like a different product, choose a crop with part of the jar above it.
+
+When the jars differ mainly in height, put them on the same plain surface and use its edge as a reference. Without that reference, making every jar fill its frame can make them hard to tell apart.
+
+# tiktok/tiktok-carousel-image-square-resolution
+TikTok carousel square card pixel size
+Find the saved square carousel card dimensions in TikTok's image rules and inspect a real product example at the size the viewer will see.
+What pixel size is a square TikTok carousel image?
+
+The saved required size for a square TikTok carousel image is [[640 x 640 px]]. Export the individual card images at those dimensions.
+
+Plan a simple subject at square card size. The picture can lose fine detail after export even when the shape stays right. If viewers need to read a product label, choose a close shot or give that detail its own card. Use a similar scale between the first card and any card that repeats the full object.
+
+## Inspect a square image for a jar opener
+
+Show the opener crossing a lid so the shopper can see the jaws touch. Export the square and measure it. If the grip looks like a small smudge at preview size, move the photo closer before saving it again. Use a different card for the whole handle if the close crop cuts that off. Check both files so each exported card is ready for the same slot size.
+
+Leave space between the jar and the end of the handle on the whole-product card. That gap makes the length easier to see when the picture is small. Use the closer card to show where to place a grip and leave the smaller printed instructions for the listing.
+
+# tiktok/tiktok-carousel-image-vertical-aspect-ratio
+TikTok carousel vertical card aspect ratio
+See the saved tall shape for TikTok carousel image ads and learn how to make a product story work across several full-height cards in a swipe set.
+What shape should a tall TikTok carousel card be?
+
+The saved TikTok vertical carousel image shape is [[9:16]]. Set the tall crop before making the full card sequence.
+
+A tall card can show a subject running up the screen and still leave room for a short label. Use the height to tell the story inside each picture. If some cards come from wide photos, look for an upright part of the scene or shoot them again. Preview the set so the product stays easy to follow as the person swipes.
+
+## Plan cards about an adjustable plant pole
+
+Show the pole beside the plant on the lead card. On a later card, show the hand adjusting the joint near the middle. Keep the plant stem and joint in the tall crop so the action has context. Measure the card shapes after saving and look at the useful detail in each preview. If the hand lands near an edge, choose a photo with the product and motion centered higher up.
+
+Save a shot where the hand stays in frame for the entire adjustment. Place that shot near the start if the first card already shows the assembled pole. It gives the person swiping a concrete next step to look for in the set.
+
+# tiktok/tiktok-carousel-image-vertical-resolution
+TikTok carousel vertical card resolution
+Check the saved vertical TikTok carousel dimensions and see how to measure each image in a card set before testing it in the upload preview.
+What size in pixels is a tall TikTok carousel image?
+
+The saved required size for a vertical TikTok carousel card is [[720 x 1280 px]]. Measure every exported card that goes into the tall set.
+
+In an editor a tall card may appear to match the others because its preview has been scaled to fit. Read the file dimensions to find a crop that kept the right shape but exported smaller. Check labels at actual viewing size and keep them short if they need to sit alongside an object that fills most of the height.
+
+## Show a broom tucked into a slim holder
+
+Use the first card to show the height of the broom and the next to show the holder gripping the handle. Export both and read the pixel sizes. If the spring is hard to see in the close-up, use a larger crop of the source photo, or take a new shot with the spring in focus. Put both images into the platform preview to see the point of the next swipe.
+
+If you include a card showing the broom removed, save it at the same pixels with the empty holder near the same spot. Test the transition in the preview to make sure the viewer can see what changed without hunting around the picture.
+
+# tiktok/tiktok-in-feed-non-spark-video-aspect-ratio
+TikTok in-feed non-Spark video aspect ratios
+Find the saved TikTok non-Spark vertical shape and the square and horizontal options, with a way to reframe a product clip for the For You feed.
+What aspect ratio should a TikTok non-Spark ad use?
+
+The saved TikTok non-Spark in-feed vertical shape is [[9:16]]. The spec also lists square and horizontal options with their own minimum dimensions.
+
+Choose the frame while the product action is still easy to move around. A scene shot for the tall feed can stack a hand and object in the image. A horizontal edit can show something operating from side to side. Export the clip for the shape you plan to submit. A tall subject pasted into a wide canvas still leaves you with a wide file.
+
+## Reframe a demo of a dish brush
+
+In the tall version, show the handle above the brush while the water runs into the sink. In the horizontal version, show the full plate being washed and let the handle move across it. Compare the drafts and choose the one that makes the point clear. Measure the exported shape and inspect the actual TikTok in-feed preview with the caption so you can see whether the brush stays visible.
+
+Review the opening shot in both layouts while the clip is still easy to change. Start on the plate in the wide version and the brush in the vertical frame if that better shows where the movement begins.
+
+# tiktok/tiktok-in-feed-non-spark-video-file-size
+TikTok non-Spark ad max video file size
+Check the saved TikTok non-Spark video weight limit and see how to reduce a heavy product clip while keeping the movement that explains the item.
+What is the TikTok non-Spark in-feed video size cap?
+
+The saved TikTok in-feed non-Spark video cap is [[500 MB]]. Compare it with the exported clip you plan to upload before opening the ad preview.
+
+Start by trimming anything after the story has finished. If the output remains heavy, look at the encoding options in the editor and make a lighter test export. Preserve details in the frames where the part moves. The first frame can look clear even if the movement that explains the product becomes hard to make out.
+
+## Lighten a clip about a jar vacuum lid
+
+Show the indicator moving when the lid seals. Remove the long hold at the end before making a smaller file from the original project. Open the saved clip in the size checker to read its weight and length. If the smaller export makes the indicator hard to see, frame the marker closer in the edit. Recheck the result and use the TikTok preview to confirm that the ad still shows the seal clearly.
+
+If the edit uses a fade after the indicator changes, try a clean cut before reducing picture quality. Watch the clip again to make sure the shopper still has enough time to see the sealed position.
+
+# tiktok/tiktok-in-feed-non-spark-video-file-types
+TikTok non-Spark in-feed ad video file types
+See the saved TikTok file formats for non-Spark in-feed ads, how they differ from Spark, and what to check after exporting a product video.
+Which file types can a TikTok non-Spark in-feed ad use?
+
+The saved non-Spark in-feed formats are [[.mp4, .mov, .mpeg, .3gp, .avi]]. Export the clip in a type on that list and confirm it plays in the TikTok upload preview.
+
+Keep the export setting with the editable project. That makes it easy to repeat the same output when the product footage changes. The list a browser can play differs from the platform's upload list. If the checker cannot open a file type on the TikTok list, check its measurements in your editor or make a preview copy in a browser-readable type.
+
+## Export a demo of a pump soap dispenser
+
+Choose a shot that shows the pump and where the soap lands at the same time. Export it in a listed format and play the actual file. If the clip was prepared from a source with a different shape or timing, make sure playback kept the demonstration intact. Review the upload preview and confirm that a shopper can follow the action without reading the caption. Use the Spark spec if you are adapting an existing post.
+
+Leave the editor's export panel open for comparison while you inspect the saved movie. If a final resolution or timing setting changed, you can correct it before reusing the preset for another product.
+
+# tiktok/tiktok-in-feed-non-spark-video-resolution
+TikTok non-Spark in-feed video dimensions
+Find TikTok's saved minimum pixels for vertical, square and horizontal non-Spark video and check the dimensions of a finished For You feed clip.
+What resolution can a TikTok non-Spark in-feed ad use?
+
+The saved TikTok non-Spark vertical minimum is [[540 x 960 or larger]] in pixels. Use the separate minimum in the table if your clip is horizontal or square.
+
+Compare the finished frame with the minimum for that frame. A smaller clip cropped to the right shape can still fail the pixel check. If scaling it up makes the product lose detail, go back to the original take. Check that the subject is clear before adding any text that may take up more of the available area.
+
+## Inspect a clip of an opening lunch container
+
+Use a vertical take that shows the clips and the contents in the same picture. When the lid opens, keep its hinge and the food visible. Measure the rendered file and read the vertical size in the table. For a square variant, reframe the clip to follow the lid in the space that remains after the square crop. Preview each version in the editor and check the action after the crop.
+
+After playback, stop at the point where the front clip comes free. If the whole latch fills the screen but the lid is missing, add a wider view to give the movement context. Give each cut its own export check.

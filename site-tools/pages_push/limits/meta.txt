@@ -1,0 +1,294 @@
+# meta/facebook-feed-image-aspect-ratio
+Facebook and Instagram Feed portrait ad ratio
+See the shared portrait image shape for Facebook and Instagram Feed, their different tolerances, and how to check the crop before you export an ad.
+What aspect ratio is a Facebook or Instagram Feed portrait ad?
+
+The saved portrait shape for Facebook and Instagram Feed image ads is [[4:5]]. Their saved tolerance figures differ, so aim for the exact shape and check the destination.
+
+A portrait feed crop gives an upright item room without pushing it into the full screen. It also makes the edges of a wide product easier to cut away. Use a source photo that can leave space around the subject. Preview the image in both feeds if the campaign uses both, since the framing people see can also depend on placement.
+
+## Crop a bottle and a mixing cup
+
+Stand the bottle up and put the cup below and slightly to the side. Crop from above and below until both read in the feed portrait. If the cup slips to the edge, bring the cup and bottle closer together before cropping. Open the exported file and confirm the shape in the checker. Look at each feed preview with the copy and destination attached.
+
+## Where other guides disagree
+
+Outside guides disagree about portrait Feed image sizes. Match the shape to the asset size in Meta's placement guide, then check the minimum width separately. They answer different questions about the same picture.
+
+# meta/facebook-feed-image-file-size
+Meta Feed and Right Column image file size
+Check the saved Meta image size cap for Feed and Facebook Right Column assets, then weigh each crop before choosing the export that goes into the ad.
+How large can a Facebook or Instagram Feed image ad be?
+
+The shared saved weight limit is [[30 MB]] for the Feed and Facebook Right Column image rows below. The full-height Stories and Reels image checker rows use separate evidence.
+
+It is easy to export a photo as part of several files and check only the first one. A different crop can weigh more because it shows more detail. Measure every version you will upload. Save a smaller copy when the file is heavy and look for signs of compression around the edges that tell the shopper what the object is.
+
+## Check Feed and right column versions of a wool hat
+
+Use the portrait photo to show the hat on someone and use a clean square close-up for the right column. Compare the exported weight of each. Check the wool ribbing and the edge of the folded cuff on the lighter test. If those remain easy to see, try the file in the placement preview. If they disappear, take a less busy photo before turning down quality again.
+
+Use the version with the less cluttered background for a smaller crop. Check the finished width and height again when cutting file weight, since some export settings change the dimensions too.
+
+# meta/facebook-feed-image-file-types
+Facebook Feed image ad file types
+Check Meta's saved picture formats for a Facebook Feed image ad, and see how to export a crop with both photo detail and readable lettering.
+Which file types can a Facebook Feed image ad use?
+
+Meta lists [[JPG, PNG]] for a Facebook Feed image ad. Export the actual picture in a listed format and inspect it in the Feed preview.
+
+Think about what the picture carries before choosing an export. A full photo may tell the story with light and texture. A product diagram can do more with sharp lines and a plain background. If an export harms the feature you want to show, return to the original composition. A filename change cannot turn one file type into the other.
+
+## Export an image of a handle guard
+
+Start with a photo of the guard fitted to the tool. Make a version with a short label near the guard as well. Export the two drafts and check the label and the edges around the handle. If the label is difficult to read, use simpler words or move the explanation into the post text. Measure the selected file and check how it reads alongside the Facebook headline before sending it for review.
+
+If you sell the guard in several colors, compare the photo against the listing after export. A color shift at the cap or rim may make the guard look like a different option in the feed.
+
+# meta/facebook-feed-image-headline-length
+Facebook Feed image ad headline character limit
+See the saved Facebook Feed image headline target, how to treat it as a writing guide, and a short product example to test beside the photo in Feed.
+How many characters should a Facebook Feed ad headline use?
+
+The saved Facebook Feed image headline target is [[27]] characters. Use it to write a short line and check the finished headline in the feed preview.
+
+Put an identifying word up front. A general line could sit under a picture of almost anything. A line naming the kind of product makes the shopper more certain about where the ad goes. Once the headline is clear, use the primary text for an extra use or fit detail and leave the picture to show the object.
+
+## Write a headline for a fold-flat shoe rack
+
+Try “Fold-flat shoe rack” beside a photo of the shelf ready to use. If you need to mention a finish or the room it fits, add it to the text above the photo. Use the narrow preview to see where the headline ends. If a useful word sits at the edge, cut a word earlier in the line and leave the product name whole.
+
+Try another version that says why the rack folds, such as making room by the door. See which line makes more sense with the crop you chose. Keep the product in the first words so the stronger idea still survives a short preview.
+
+# meta/facebook-feed-image-minimum-width
+Facebook Feed image ad minimum width
+See the saved Facebook Feed image width floor and check how much usable photo remains after a portrait crop, before you export or enlarge the image.
+What is the minimum width for a Facebook Feed image ad?
+
+The saved minimum width for a Facebook Feed image ad is [[600 px]]. Check the width of the final crop because the recommended portrait size is a different figure.
+
+The minimum answers whether the exported picture is wide enough. An image at the floor can still look weak if its main feature comes from a tiny area of the photo. Start with enough room to crop without relying on enlargement. Use the original photo when an image saved from another page has already lost detail.
+
+## Save a photo of a cupboard catch
+
+Frame the catch in place on the inside of the door. Keep enough width for the screw and the piece it holds. If the crop comes out below the width floor, return to the camera photo and move the crop edges out. Look at the saved preview before choosing the wider version. If the catch is now too small, reshoot with more of the focus on that part.
+
+## Where other guides disagree
+
+Other guides give different figures for Facebook Feed portrait image size. The width in this table is a minimum. Check the portrait dimensions separately when you choose the artwork size.
+
+# meta/facebook-feed-image-primary-text-length
+Facebook Feed image ad primary text length
+Find the saved primary text range for a Facebook Feed image ad and see how to put a useful product detail near the start of the message above the photo.
+How long should Facebook Feed ad primary text be?
+
+The saved Facebook Feed image guidance is [[50 to 150 characters]]. Use the range as a writing target and put the main product point near the start.
+
+Primary text sits with the image and headline. It can describe the problem the photo solves or identify a use that is hard to see. Start with a complete thought, then leave later detail for people who choose to read it. Open the preview at a narrow size and read the opening without the rest of the copy.
+
+## Give context to a photo of a flat tool wallet
+
+Try “Keep the bits you use most in a wallet that slips into a shirt pocket.” Use a photo that shows the wallet opening so the text adds the pocket detail without repeating the picture. If it feels long in the preview, keep the pocket and remove a word about the tool collection. Check that the listing shows the same wallet and enough detail to tell which bits fit.
+
+If the open wallet already shows a neat row of bits, let the copy explain where the wallet goes after work. Read the result out loud with the headline in place. Change any phrase you hear twice and keep the concrete use near the front.
+
+# meta/facebook-feed-image-resolution
+Facebook and Instagram Feed portrait ad size
+Check the saved portrait pixels for Facebook and Instagram Feed image ads, and see why the layout size and each placement's minimum width are separate.
+What pixel size is a Meta Feed portrait image ad?
+
+The saved portrait dimensions for Facebook and Instagram Feed images are [[1440 x 1800 px]]. Design at that size, then check the final file and the placement-specific minimums.
+
+A camera photo may have enough pixels before a crop and too few afterward. Pick the part of the frame the shopper needs and see whether you still have detail at the desired size. If you have an older photo, use it as a framing reference and take a new one when the product edge gets fuzzy. Check both feed previews before adding a text label to the picture.
+
+## Export an ad for a high-sided mixing bowl
+
+Use a tall photo with the bowl in front and a whisk held above it. Keep the bottom outline in frame for the shopper who wants to know how it sits. Measure the actual export as portrait. If you only have a close square photo, leave it as its own crop and make a new tall version with room around the whisk.
+
+## Where other guides disagree
+
+Outside guides differ on Meta Feed portrait dimensions. Look for the figure being described. The recommended portrait canvas and the minimum width each have their own place in the spec.
+
+# meta/facebook-reels-image-aspect-ratio
+Facebook Stories and Reels image aspect ratio
+See the tall image shape in the Meta checker rows for Stories and Reels, and which placement supplies the saved source used for those references.
+What shape does the Meta Stories and Reels image checker use?
+
+The Meta image checker rows shown here use [[9:16]] for Stories and Reels. The saved source is Facebook Stories, so confirm other placements in Meta before relying on the reference.
+
+A full-height placement gives you a tall frame and can still place controls over the picture. Keep the subject clear where the ad preview leaves room to see it. A media plan for a still image has to use the image options for the chosen placement. If the campaign is moving to video, open Meta’s video setup and check the requirements for that format.
+
+## Fit the length of a reusable water bottle into a still
+
+Place the bottle upright so both the cap and bottom are inside the tall crop. Use a photo that shows the carrying loop away from the upper edge. Open the exported image in the checker to see the frame and compare it with Meta's preview for the exact placement. Move a label that lands behind controls and save a new copy before measuring it again.
+
+Try an export with the loop turned toward the middle if it gets too close to the edge. Compare the image version and placement before doing the same edit for a clip.
+
+# meta/facebook-reels-image-file-size
+Meta Stories and Reels image file size reference
+Check the saved Facebook Stories weight cap and how the checker uses it as a reference for other Stories and Reels still images before you upload.
+What file size does the Meta tall image checker use?
+
+The saved Facebook Stories image cap is [[30 MB]]. The checker uses that figure for the other tall image rows below, which you should confirm in Meta.
+
+A still with a large amount of fine photo detail can weigh more than a simple design even in the same frame. Check the exported picture at the end of the design process. If you are preparing a clip for a similar placement, find its own upload requirements and weigh the rendered video separately.
+
+## Check the weight of a standing lamp image
+
+Use a tall still of the lamp so the switch and shade are clear. Keep an editable copy, then save the image and open it in the checker. If the exported weight gives you trouble in the actual placement, simplify the background or make a lighter export. Compare the lighter file with the original around the shade and switch so that any change in quality is easy to spot before upload.
+
+Weigh the last file after any caption is baked in. If your coworker has a lighter draft with no label and an export with text, compare what the shopper can see before deciding which file to send.
+
+# meta/facebook-reels-image-resolution
+Meta Stories and Reels image pixel size reference
+See the tall pixel dimensions saved in the Meta image checker, the Facebook Stories source behind them, and how to check a finished full-height still.
+What size are the Meta Stories and Reels checker images?
+
+The checker uses [[1440 x 2560 px]] for the tall Meta image rows below. The saved link is for Facebook Stories, so treat the other rows as references and review the intended placement.
+
+Choose a tall design and make room around the product at the start. If you are repurposing a wide photo, you may need a new shot to get enough pixels where they matter. A label can still be covered by the interface after a file hits the export size, so use the real preview to decide where text belongs.
+
+## Export a tall photo of a narrow recycling bin
+
+Show how the bin fits beside a counter. Place any short label near the body of the bin so the shopper can see what it describes. Save the final canvas and read the pixel dimensions in the checker. If the frame matches the reference, use the Meta placement preview for the last look. Move the label or take another picture if the foot pedal disappears behind the overlay.
+
+Check whether the artwork looks sharp when the crop is seen from arm's length. If the bin has a very small logo or model name, use the product page to show it at a readable size.
+
+# meta/facebook-right-column-image-aspect-ratio
+Facebook Right Column image ad aspect ratio
+Find the saved Facebook Right Column square image shape and choose a tight product crop that still makes sense beside the short ad text.
+What shape is a Facebook Right Column ad image?
+
+Facebook Right Column uses a saved [[1:1]] image shape. Frame a small, recognizable product cue in the square.
+
+A picture for the right column can lose small lettering in the display. Watch for the edges of the object and the parts that give it a recognizable shape. In a square, you can crop a long item at an angle, or choose one feature instead of forcing the entire product into the image.
+
+## Frame a narrow drawer handle
+
+Try laying the handle diagonally across the square so it takes up more of the frame. If the screw holes are the reason for the photo, show those in a close crop. Open the export in the checker and measure its shape and size. Then review the picture in the desktop ad preview beside the words you will use. Choose the version a shopper can recognize without opening the ad.
+
+A wide side view can look like a thin line at desktop ad size. Try another crop that shows the round ends or the curve of the pull. If the silhouette still blends into the table, change the background to give the edge more contrast.
+
+# meta/facebook-right-column-image-minimum-width
+Facebook Right Column image minimum dimensions
+See the saved width and height floor for a Facebook Right Column image, and check the actual square crop before you enlarge or export it.
+What is the minimum size for a Facebook Right Column ad image?
+
+The saved minimum for Facebook Right Column is [[1080 x 1080 px]]. Both sides of your square export need to clear that minimum.
+
+The crop sets the pixels you have left to work with. Measure the square after taking a small feature out of a long horizontal photo. If it is too small, try pulling back within the original frame, then compare what happened to the detail. A closer camera view can preserve the product and keep the width you need.
+
+## Check the detail of a socket wrench
+
+Start with the whole tool and crop around the ratchet head. Measure the crop after you save it. If either side falls below the minimum and the handle fills the rest of the image when you pull back, shoot the head from closer in. Check your next square in the browser before choosing the file. Read how the final image sits next to the right column headline.
+
+Use the image that makes the head recognizable while leaving enough pixels around it. Save a new square from the better source. A full camera file gives you more room to crop around the wrench head and handle.
+
+# meta/facebook-right-column-image-resolution
+Meta square image size for Feed and Right Column
+Check the shared square export reference for Instagram Feed and Facebook Right Column, and see how to judge two layouts that use the same canvas.
+What size is a Meta square Feed or Right Column image?
+
+The saved square export reference for Instagram Feed and Facebook Right Column images is [[1440 x 1440 px]]. Check the full placement notes for the minimum and shape guidance that apply to each slot.
+
+The same number of pixels can hold quite different pictures. A square in a feed can show the item in use. A square at the side of a screen might show a simpler outline with fewer details. Measure both files and choose which version belongs in each preview. Keep the photos in separate exports even when their dimensions match.
+
+## Use two square crops for a compact screwdriver
+
+For Instagram Feed, show the screwdriver turning a screw on a small appliance. For the right column, isolate the handle and show one bit beside it. Save both squares at the listed size and look at them in the checker. In the desktop preview, see whether the bit gets lost. If it does, bring it closer to the handle so both items stay easy to recognize in the small preview.
+
+Place the desktop image next to its headline so you can read them together. Use the more active scene in Feed where the hand and tool can make the use clear in the larger frame.
+
+# meta/facebook-stories-image-minimum-width
+Facebook Stories image ad minimum width
+Find the width floor saved for Facebook Stories image ads and see how to measure a tall crop before uploading a full-screen product picture.
+What is the minimum image width for a Facebook Stories ad?
+
+The saved Facebook Stories image minimum is [[500 px]] wide. Match the tall shape as well, since a picture can clear the width floor with the wrong proportions.
+
+Check the crop while you can still use the full-size source. A narrow strip out of a wide group photo may lose most of the picture's pixels. Choose another angle if you cannot keep both the subject and the width. Preview with the Stories controls so the product stays clear in the part of the frame people see.
+
+## Keep a folding chair visible in Stories
+
+Take a tall photo of the chair standing folded against a wall. Frame its feet and the carry handle, then save a test crop. Compare the actual width in the checker with the floor. If the image is too narrow, return to the original source and choose a wider crop while keeping the tall shape. Review that crop in Stories and see whether the front foot still looks clear beside the interface.
+
+If the folded chair fills the width but still looks hard to identify, take another upright view from slightly above the handle. It can preserve the width while showing the curve of the seat.
+
+# meta/instagram-feed-image-portrait-file-types
+Instagram Feed image ad file types
+Check the saved Instagram Feed image file formats and choose a portrait export that keeps the details of a product photo clear in the feed preview.
+Which file types can an Instagram Feed image ad use?
+
+The saved Instagram Feed image formats are [[JPG, PNG]]. Save the portrait picture in a listed type and confirm its shape before opening the preview.
+
+Whether you use a photo or a graphic, judge the exported composition at the scale of a feed card. Fine text over a patterned image can become hard to read. A good export helps, but changing the design may give you more space. Move a long explanation into the primary text and save the image for the feature the shopper can see.
+
+## Test exports of a reusable sponge
+
+Photograph the sponge with its smooth side folded back to show the texture. Save a test image and look at how the folds meet the background. If the edges break up after export, check another version with a plainer setting. Measure the selected file in the size checker, and read the Instagram preview beside the headline to see whether the picture could carry a shorter label.
+
+Open the saved picture in a simple viewer after exporting it. If the rough side of the sponge looks flat, compare the other format at the same crop before replacing your original file.
+
+# meta/instagram-feed-image-portrait-headline-length
+Instagram Feed ad headline character limit
+Find the saved Instagram Feed image headline target and see where to put the useful words so a product line still works in a narrow ad preview.
+How many characters should an Instagram Feed ad headline use?
+
+The saved Instagram Feed image headline target is [[40]] characters. Put the main product idea near the start and judge the actual placement preview.
+
+Pair a quick headline with something the photo already makes clear. A line that repeats what a shopper can see wastes a chance to give the picture meaning. Try a short use or product category. If the line refers to a part cropped out of the image, rewrite the line or choose another photo.
+
+## Give a closet light a practical headline
+
+Try “Light the back of the closet” next to a portrait photo showing the lamp under a shelf. Put the way it attaches in the text field if there is more room there. Look at the preview at a narrow width and read only the words that are visible. Keep the closet and light near the front so the line makes sense even if the mounting detail moves elsewhere.
+
+Try a version that names the cabinet or shelf when that is what the photo shows. Read it with the same body copy as the first draft. The shorter option can make the product clearer when it picks a detail people can see.
+
+# meta/instagram-feed-image-portrait-minimum-width
+Instagram Feed image ad minimum width
+See the saved Instagram Feed image minimum width and use it to check a portrait crop before export, with a separate link to the recommended size.
+What is the minimum width for an Instagram Feed image ad?
+
+The saved Instagram Feed image minimum width is [[500 px]]. Measure the finished crop and use the recommended portrait dimensions when planning a new file.
+
+A photo can start large but yield a small crop after you trim around an object. If the detail disappears when you enlarge it, use a better source before promising the portrait version. A picture that only needs to show a plain item may still read well at preview size. Let the crop and the kind of detail guide you.
+
+## Check a crop of a folding umbrella
+
+Focus on the handle and the strap around the umbrella. Measure the saved crop before adding any text. If it falls short of the minimum width, choose a wider view from the camera photo or take another shot. Then inspect how the strap reads in the feed preview. If you change to square framing, verify the square spec and plan a separate export.
+
+Keep the photo of the handle in an uncropped file. That gives you a sharper source for the other Feed size if you need it later.
+
+## Where other guides disagree
+
+Third-party guides disagree about the portrait sizes for Instagram Feed. The number here is the minimum width. Meta's portrait size serves as a separate design reference.
+
+# meta/instagram-feed-image-portrait-primary-text-length
+Instagram Feed ad primary text character limit
+See the saved Instagram Feed primary text target and write a product message in which the opening line still works on its own beside the picture.
+How long should Instagram Feed image ad primary text be?
+
+The saved primary text target for an Instagram Feed image ad is [[125]] characters. Write the short opening first and check it in the feed preview.
+
+Think about what the image does by itself. If the picture shows the item clearly, add a use or fit detail. If the scene could be mistaken for something else, introduce the item in the first few words. Try a short sentence about how the shopper can use the product and keep their next action simple.
+
+## Write primary text for an insulated food jar
+
+Start with “Pack soup in the food jar and eat away from the kitchen.” Use a photo of the lid off and the jar open so the product is easy to identify. Read the text with the picture and cut a detail that the photo already shows. Preview it again with the actual headline before copying the text to other placements with their own budgets.
+
+In a separate draft, start with the place a shopper would carry the food, such as a desk or a picnic table. If that context goes first, keep the food jar close behind it. Put a care or fit detail after the opening only when the preview and product page make it useful.
+
+# meta/instagram-feed-image-square-aspect-ratio
+Instagram Feed square image ad aspect ratio
+See the saved square Instagram Feed image shape and learn how to adapt an upright product photo for a square without cutting out its main detail.
+What aspect ratio is a square Instagram Feed ad image?
+
+The checker lists [[1:1]] as its saved square recommendation for Instagram Feed images. Use the portrait guide if your ad needs more room top to bottom.
+
+A square can give a compact item a clear center. If you are adapting a portrait image, check both ends of the item at the moment you bring the crop edges in. Move a label that fights for room with the product. Use the original photo to decide whether a second layout is clearer than a reduced version of the first.
+
+## Frame a pair of shoe inserts
+
+Use a square crop that shows the heel of one insert and the arch of the other. Put them beside each other at a slight angle if the portrait layout trims the toe. Measure the saved shape and compare both versions in the feed. If the square loses what makes the inserts useful, switch to the tall picture and follow the portrait rule for that export.
+
+The square can show an insert in a shoe if the pair takes up too much width. Make the in-shoe picture from a new camera view so the seam and shape give the shopper a useful sense of fit.

@@ -1,0 +1,103 @@
+# x/promoted-post-image-aspect-ratio
+X ad aspect ratios for promoted images and videos
+Find the square starting point for X image and video ads, compare the other saved shapes, and decide when the product calls for a different crop.
+What aspect ratio should an X promoted post use?
+
+The shared square shape for promoted image and video posts on X is [[1:1]]. The wider and taller options depend on which type of post you upload.
+
+A single layout can work across stills and clips when the main point fits in that square. The square gives you room for an object with height while leaving room for a hand beside it. A long product may need more width so that its ends stay visible. Give the still and clip their own previews. A clean first frame can be followed by a shot that moves well beyond its starting crop.
+
+## Frame a folding travel keyboard
+
+Try the square with the keyboard half open and the case beneath it. If the open keyboard looks too small to see the hinge, make a wide image from a different angle. Keep the whole opening movement in view when you reframe the video. Read the shape of each export in the checker, then choose the matching image or video row in X's creative guide. Check the website card separately if the post includes one, since a card changes what you need to prepare.
+
+# x/promoted-post-image-file-size
+X promoted image ad file size limit
+See the saved file weight cap for an X promoted image post and check a product photo for clear detail before choosing which export to upload.
+How large can an X promoted image ad file be?
+
+The saved cap for an X promoted image post is [[5 MB]]. Weigh the finished picture after you have cropped it and added any artwork that belongs in the upload.
+
+A smaller file can still be sharp. Look for trouble where a fine pattern meets a flat color or where you have placed small text on a dark field. Those edges are useful when comparing different exports of the same photo. If you have a separate image for a website card, treat it as its own file. Read both exports if you change the card design after building the post.
+
+## Keep stitches visible in a canvas pouch
+
+Start with the closed pouch on a plain table so the zipper and stitches are easy to see. Save a compact photo export at your chosen dimensions. Use the weight shown in the checker, then view the file at about the size it occupies in a timeline. Compare the teeth of the zipper with those in the source. If the line breaks up, change the export once from the original. If the product already looks clear and the weight is in range, it is ready for the upload preview.
+
+# x/promoted-post-image-file-types
+X promoted image ad file types
+See the file formats in the saved promoted image post spec for X and how to choose an export for a product photo, graphic or separate video ad.
+Which image types can I use for an X promoted ad?
+
+X lists [[JPG, PNG, GIF]] for a promoted image post in the saved spec. Use the video spec if the creative you are preparing is an uploaded video.
+
+Choose a format after you know what the image must show. A photo with gentle shadows and a diagram with hard edges respond differently when you export. Preview the saved copy at a normal timeline size and check whether the useful detail survived. If you are working from a file with motion, check the platform preview for the way the file plays or appears in the chosen format before making the ad around it.
+
+## Export a picture of a coffee scale
+
+Use the photo of the whole scale as your first draft. Make a separate export for a close crop of the display or a simple graphic of the controls. Choose from X's list and inspect each file on its own, including the digits on the screen. Read the weight in the checker if it opens there. Add the sharper picture to the post preview and see whether the caption explains the same feature the picture shows.
+
+# x/promoted-post-image-headline-length
+X ad headline length for website cards
+Find the saved X website card headline cap for promoted image and video posts, plus a shorter title target to review beside the product image.
+How long can an X ad card headline be?
+
+The saved card headline cap for X promoted image and video posts is [[70]] characters. X's image card notes also give a shorter writing target in the table.
+
+Write the headline as if the shopper had skipped the post body. Put the thing the card links to near the start, because a title split over lines can make a qualifier easy to miss. A product name can work on its own when the picture makes the use obvious. For a new product, name its job first and save a long model name for the page the reader opens.
+
+## Name a card for a compact desk fan
+
+Try “Quiet fan for a small desk” beside a photo of the fan near a laptop. If quiet is not a claim your product page supports, use a visible fact such as “Desk fan with a tilt stand.” Look at that tile next to the text of the post. You can use the body to explain where the cord exits. In a narrow card view, check whether the product and its useful feature land before the headline wraps.
+
+# x/promoted-post-image-primary-text-length
+X promoted post text length with a link
+See the saved X post text cap, the space a link takes and the remaining copy budget for promoted image, video and text posts that include a destination.
+How many characters fit in an X ad with a link?
+
+X leaves [[257]] characters of post text when you add a link. The full budget is [[280]] characters, and the saved cost for each link is [[23 characters]].
+
+Build your draft with its destination in place. A short-looking link still uses the saved allowance, so trimming its visible words is a poor way to make space. Start with the benefit and check how much room remains before adding background. On the text-only post the body has to tell the whole story. Beside a strong product image it can carry a detail the photo cannot show, such as what the item fits.
+
+## Write a post for a magnetic bit holder
+
+Open with “Keep screwdriver bits where you can reach them.” Set the photo to show the holder attached to a workbench and put the product page link in the draft. If you shorten the post, keep the useful fact that the holder is magnetic and cut the sentence about the shop. Check the post in X with the real link in place. Read it again with the image hidden before reusing it as a text post.
+
+# x/promoted-post-image-resolution
+X promoted ad image and video resolution
+See the shared square X ad dimensions, the different wide exports for images and video, and the separate size to review for a website card picture.
+What size should a square X ad image or video be?
+
+The saved square size for both an X promoted image and promoted video post is [[1200 x 1200 px]]. The table keeps the wide and card dimensions separate because they refer to other assets.
+
+A square layout gives you a canvas you can plan around for a still or a moving demo. Keep a clean source above the final size so you can crop again if you need the product closer. Website card artwork can use its own dimensions even when the post shows the same item. Export that artwork as a separate file and name it for the card so it never gets swapped with the main image.
+
+## Build a square ad for a reusable lint brush
+
+Use a still showing the brush head against dark fabric. For the moving version, frame the brush leaving the fabric clean as it passes from side to side. Measure both exports, since an editing preset can change the movie canvas without changing what the canvas looks like in the project. For a linked card, crop an image of the brush head before adding any extra words. Preview the card and post in their own places and look for the same product cues.
+
+# x/promoted-post-video-file-size
+X promoted video ad file size limit
+Check the saved X maximum video weight and lighter working target, with a separate thumbnail cap and a way to compare two exports of the same clip.
+How big can an X promoted video ad file be?
+
+The saved X rule is [[1 GB maximum. X recommends keeping the video under 30 MB]]. Check the thumbnail separately because the video rule applies to the clip itself.
+
+A clip can fit the upload cap and still leave room for a much lighter export. File weight can change with length, encoding and how much detail moves in the frame. Start by removing a dead hold or a shot you no longer need. If you adjust export quality afterward, watch the parts with quick motion and any small text. Compare the useful information on screen as well as the weight.
+
+## Compare two cuts of a zipper repair demo
+
+Start with a clip showing a repair tab snapping onto a jacket zipper. After export, weigh it in the checker. Make a leaner version with the long end card removed and compare the tab against the moving zipper teeth. If the lighter export hides the join, keep a clearer version within the upload cap or take a closer shot. Check the separate thumbnail weight after exporting the opening picture. The thumbnail needs to tell the viewer what the clip is about before it plays.
+
+# x/promoted-post-video-file-types
+X promoted video ad file types
+Find the formats in the saved X promoted video rule, then check your clip and sound in the finished export before using it in a timeline ad.
+Which video file types can I use in an X promoted post?
+
+The saved X promoted video post list is [[MP4, MOV]]. Pick the export option in your video editor and open the saved clip before adding it to the post.
+
+The file extension tells you which container you chose. Open the export to confirm that the first frame and timing look the way they did in the editor. A silent preview is a useful test even when you intend the ad to have sound. If the demonstration stops making sense with the sound off, add a clearer shot or a short caption before choosing a new export.
+
+## Export a clip for a hand-crank flashlight
+
+Show the handle turning and the lamp coming on in the same shot. Make a fresh export in a saved X format and read its length and weight. If the first frame is black, trim it in the edit so the flashlight is clear from the start. Check the finished file in the X editor, including the way the thumbnail meets the first frame. Save the post's image artwork on its own if you want a still version as well.

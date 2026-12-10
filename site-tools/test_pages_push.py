@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the placement, objective and category guides and their index entries."""
+"""Check the generated ad specs, limit, objective and category guides."""
 
 from collections import Counter
 from datetime import date
@@ -17,6 +17,7 @@ QUALITY = run_path(str(TOOLS / "test_site_quality.py"))
 PUBLIC = run_path(str(TOOLS / "test_no_internal_notes_in_public_repo.py"))
 ROOT, SITE, BASE, MARKER = (BUILD[key] for key in ("ROOT", "SITE", "BASE", "MARKER"))
 WORD = re.compile(r"[a-zA-Z]+(?:['’][a-zA-Z]+)?")
+SOURCE_LABEL = re.compile(r"\b(?:Platform source|Platform guide|Source|Unverified)\b")
 
 
 class GuidePage(WHOLE["Page"]):
@@ -24,6 +25,7 @@ class GuidePage(WHOLE["Page"]):
         self.rows = []
         self.row = None
         self.related = []
+        self.prose = []
         super().__init__(path)
 
     def handle_starttag(self, tag, attrs):
@@ -36,6 +38,8 @@ class GuidePage(WHOLE["Page"]):
             self.row[tag].append(item)
         if tag == "a" and any(p.attrs.get("aria-label") == "Related guides" for p in self.open):
             self.related.append(item.attrs["href"])
+        if tag == "p" and item.attrs.get("class") != "checked" and any(p.tag == "article" for p in self.open):
+            self.prose.append(item)
 
     def handle_endtag(self, tag):
         if tag == "tr":
@@ -53,7 +57,9 @@ class PagesPushTests(unittest.TestCase):
         cls.pages = {page.route: page for page in map(GuidePage, files)}
 
     def test_routes_and_regeneration(self):
-        self.assertGreaterEqual(len(self.pages), 100)
+        families = Counter(guide.family for guide in self.guide_data.values())
+        for family, minimum in {"": 103, "placement": 100, "comparison": 9, "index": 10}.items():
+            self.assertGreaterEqual(families[family], minimum, family)
         self.assertEqual(set(self.pages), set(self.guide_data))
         self.assertEqual(set(self.copies), set(self.guide_data))
         expected = BUILD["output_files"]()
@@ -79,6 +85,12 @@ class PagesPushTests(unittest.TestCase):
                 titles.append(title.value.casefold())
                 descriptions.append(description.casefold())
                 self.assertEqual(page.links("canonical"), [BASE + route])
+                family = self.guide_data[route].family
+                if family:
+                    prose = SOURCE_LABEL.sub("", " ".join(item.value for item in page.prose))
+                    self.assertGreater(len(WORD.findall(prose)), 300, "Count prose without tables or lists.")
+                    self.assertLess(len(title.value), 65)
+                    self.assertTrue(120 <= len(description) <= 160, len(description))
                 copy = self.copies[route]
                 plain = [copy.title, copy.description, copy.question, copy.example_heading,
                          re.sub(r"\[\[[^\]]+\]\]", "", copy.answer),
@@ -88,7 +100,7 @@ class PagesPushTests(unittest.TestCase):
                     headings = {item.value: item.line for item in page.with_tag("h2")}
                     paragraphs = {item.value: item.line for item in page.with_tag("p")}
                     conflict = headings["Where other guides disagree"]
-                    context = headings["More about this placement"]
+                    context = headings["How to use this rule" if family else "More about this placement"]
                     for paragraph in copy.conflict:
                         self.assertTrue(conflict < paragraphs[paragraph] < context)
                     for paragraph in copy.context:
@@ -109,14 +121,22 @@ class PagesPushTests(unittest.TestCase):
     def test_internal_links_and_no_other_company_sites(self):
         guide_paths = {page.path for page in self.pages.values()}
         others = [WHOLE["Page"](path) for path in SITE.rglob("*.html") if path not in guide_paths]
-        errors, _ = WHOLE["links_and_edges"]([*self.pages.values(), *others])
+        errors, edges = WHOLE["links_and_edges"]([*self.pages.values(), *others])
         self.assertEqual(errors, [])
+        self.assertFalse(set(self.pages).intersection(WHOLE["unreachable"](edges, False)))
         for route, page in self.pages.items():
             with self.subTest(route=route):
-                platform = self.guide_data[route].platform
+                guide = self.guide_data[route]
+                platform = guide.platform
+                spec = f"/specs/{platform}/" if platform not in ("compare", "") else "/specs/"
                 links = [link.attrs.get("href", "") for link in page.with_tag("a")]
-                for target in ("/", "/check/", "/tools/ad-size-checker/", f"/specs/{platform}/"):
+                for target in ("/", "/check/", "/tools/ad-size-checker/", spec):
                     self.assertIn(target, links)
+                self.assertIn("Check your ad copy, free", [link.value for link in page.with_tag("a")])
+                if guide.family == "placement":
+                    self.assertTrue(set(guide.placements) <= edges[route])
+                elif guide.family == "comparison":
+                    self.assertTrue({f"/specs/{self.guide_data[p].platform}/" for p in guide.placements} <= edges[route])
                 self.assertFalse({"/buy/", "/dl/"}.intersection(links))
                 self.assertEqual(len(set(page.related)), 4)
                 self.assertFalse(set(page.related) - self.pages.keys())
@@ -165,27 +185,72 @@ class PagesPushTests(unittest.TestCase):
                         self.assertIn("Unverified", evidence.value)
                     elif re.search(r"\d", rule.value):
                         self.assertTrue(urls and dates, "A numeric rule needs its source and date.")
+                    if self.guide_data[route].family and re.search(r"\d", rule.value):
+                        self.assertTrue(urls, "An unverified figure still needs its platform URL.")
+
+    def test_limit_grouping_and_scope(self):
+        route = "/limits/google/demand-gen-image-landscape-file-size/"
+        guide = self.guide_data[route]
+        self.assertEqual(len(guide.placements), 7)
+        rule, = guide.rules
+        self.assertEqual(rule.value, "5 MB")
+        self.assertEqual(rule.sources[0].day, "2026-11-21")
+
+        guide = self.guide_data["/limits/pinterest/collections-description-length/"]
+        self.assertEqual(len(guide.placements), 3)
+        rows = [rule for rule in guide.rules if rule.value == "800"]
+        self.assertEqual({s.day for rule in rows for s in rule.sources}, {"2026-08-10", "2026-08-23"})
+        self.assertEqual(len({s.url for rule in rows for s in rule.sources}), 1)
+
+        route = "/limits/meta/facebook-reels-image-aspect-ratio/"
+        guide = self.guide_data[route]
+        self.assertEqual(len(guide.placements), 4)
+        self.assertTrue(any("Checker reference from Facebook Stories" in rule.label for rule in guide.rules))
+
+        route = "/limits/tiktok/tiktok-in-feed-non-spark-video-file-size/"
+        rule, = self.guide_data[route].rules
+        self.assertEqual(rule.value, "500 MB")
+        self.assertIn("tiktok-auction-in-feed-ads", rule.sources[0].url)
+        self.assertFalse(any("tiktok-ad-network" in route and route.endswith("-file-size/")
+                             for route in self.guide_data))
+
+        guide = self.guide_data["/limits/compare/description-length/"]
+        self.assertEqual({name for name, _ in guide.rule_groups}, {"Google Ads", "LinkedIn", "Pinterest", "YouTube"})
+        self.assertNotIn("/limits/tiktok/tiktok-in-feed-non-spark-video-primary-text-length/", self.pages)
 
     def test_index_entries_for_every_guide(self):
         for folder in (ROOT, SITE):
             with self.subTest(folder=folder):
                 urls = Counter(WHOLE["sitemap_urls"](folder / "sitemap.xml"))
                 llms = (folder / "llms.txt").read_text(encoding="utf-8")
-                _, heading, following = llms.partition("## " + BUILD["INDEX_HEADING"])
-                self.assertTrue(heading)
-                index = following.split("\n## ", 1)[0]
-                for route in self.pages:
+                headings = {"": BUILD["INDEX_HEADING"], **BUILD["LIMIT_HEADINGS"]}
+                for route, guide in self.guide_data.items():
                     self.assertEqual(urls[BASE + route], 1, route)
+                    name = "Sections" if route == "/limits/" and "\n## Sections\n" in llms else headings[guide.family]
+                    _, heading, following = llms.partition("## " + name + "\n")
+                    self.assertTrue(heading)
+                    index = following.split("\n## ", 1)[0]
                     self.assertEqual(index.count(f"]({BASE}{route})"), 1, route)
+                if folder == SITE:
+                    self.assertGreaterEqual(len(urls), 300)
 
         for route, guide in self.guide_data.items():
-            index = (SITE / "specs" / guide.platform / "index.html").read_text(encoding="utf-8")
-            self.assertEqual(index.count(f'href="{route}"'), 1, route)
+            if guide.family == "comparison" or (guide.family == "index" and guide.platform in ("", "compare")):
+                index = SITE / "specs/index.html"
+            else:
+                index = SITE / "specs" / guide.platform / "index.html"
+            self.assertEqual(index.read_text(encoding="utf-8").count(f'href="{route}"'), 1, route)
+            if guide.family == "placement":
+                hub = SITE / "limits" / guide.platform / "index.html"
+                self.assertIn(f'href="{route}"', hub.read_text(encoding="utf-8"))
+            elif guide.family == "comparison":
+                hub = SITE / "limits/compare/index.html"
+                self.assertIn(f'href="{route}"', hub.read_text(encoding="utf-8"))
 
     def test_added_public_files_have_no_internal_notes(self):
         added = list(BUILD["output_files"]())
         added += list((ROOT / "research").rglob("*"))
-        added += list((TOOLS / "pages_push").glob("*"))
+        added += list((TOOLS / "pages_push").rglob("*"))
         names = [path.relative_to(ROOT).as_posix() for path in added if path.is_file()]
         self.assertEqual(PUBLIC["find_violations"](ROOT, names), [])
 

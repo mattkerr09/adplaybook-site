@@ -1,0 +1,139 @@
+# pinterest/collections-aspect-ratio
+Pinterest Collections ad image shape
+See the saved square and portrait options for Pinterest Collections, and try a crop that lets the hero and the smaller product images work together.
+What aspect ratio should a Pinterest Collections ad use?
+
+The saved Pinterest Collections shape is [[1:1 or 2:3]]. Pick a shape for the group with the hero and the smaller product images in view.
+
+Think of the hero as the whole setup and the other images as details someone can recognize on their own. If you have a tall hero and short wide photos from a lookup sheet, reshoot or reframe the parts before the layout stage. A matching crop has more value when the subject sits in a similar place on each card. Use the product edges as landmarks while you work.
+
+## Show cookware as a group and as parts
+
+Start with the pot and matching pan in the hero. Use the individual pictures to show the handle, lid and surface. Try a square crop when the items sit side by side. A portrait crop may work when the setup fits naturally on a shelf. Preview your choices together. If the smaller image cuts across a lid handle, choose a closer shot of the lid centered in the same shape and export that instead.
+
+To compare the crops fairly, keep the chosen hero and all the smaller pictures side by side at preview size. Pick the set where the cookware still looks like a family.
+
+# pinterest/collections-description-length
+Pinterest ad description character limit
+Find the shared description length for standard, video and Collections ads on Pinterest, what people can see, and where to put the main sales point.
+How long can a Pinterest ad description be?
+
+Pinterest lists [[800]] characters for the description on standard Pin, video Pin and Collections ads. The saved visibility notes say the description stays out of the promoted view.
+
+Save the description for text that belongs in its own field. If the product works because of a detail the shopper must read, put that detail in the title or show it in the asset. A useful product description is plain about the item and the scene. Avoid packing the field with strings of near-identical search phrases or grading your ad by whether you used all the space.
+
+## Describe a drying rack Pin
+
+For a rack that folds after use, add context about how it fits beside the sink in the description. Use the visible title for the main point and photograph the rack standing near a plate for scale. A video Pin can show the fold, while a Collections hero can show the setup with close views in the smaller tiles. Read each preview with the description hidden and decide whether a shopper can still tell what the product does.
+
+## Where other guides disagree
+
+Anyword's table gives a shorter description limit than the saved Pinterest standard Pin spec. The Pinterest help page groups several formats. Find the standard Pin heading if that is the asset you are editing.
+
+# pinterest/collections-file-size
+Pinterest Collections ad image file size
+See the saved file limit for a static Collections hero or secondary image, and check the weight of each picture in a Pinterest product group.
+How big can an image in a Pinterest Collections ad be?
+
+Pinterest lists [[10 MB for a static hero or secondary image]]. Compare the cap with each saved image in a Collections ad.
+
+A hero often comes from a large scene with a lot of texture, while the small tiles come from simple studio shots. Expect those exports to weigh different amounts even if they share a shape. Treat the unit in the table as a per-image limit. Use the weight check on the hero as well as each tile so an oversized photo can be fixed without rebuilding the ad group.
+
+## Save a hero and tiles for a tea kit
+
+Show the pot, cup and filter together on the hero. Crop the small photos to show the objects without their packaging. Check the hero after exporting it. If it comes out heavy, soften the busy table background in a new source crop before lowering the quality across the whole image. Check a lighter copy at preview size beside the tiles. If the cup texture survives and the product edges remain clear, test that file in the ad editor.
+
+# pinterest/collections-headline-length
+Pinterest ad title length for Pins and Collections
+Compare Pinterest's title cap with the shorter part viewers may see on standard Pins, video Pins and Collections, and write a title that works when cut.
+How long can a Pinterest ad title be?
+
+Pinterest gives standard, video and Collections ads a title cap of [[100]] characters. Put the main point within the shorter [[40]]-character visibility target.
+
+The front of the title can name the product and say what to look for in the picture. Add color or model details later if they help identify the product you link to. Review the preview on a phone-sized screen. The saved standard Pin note also gives a separate visibility figure for double-byte languages. If you plan a translation, write for that language and preview it in the same placement.
+
+## Lead with the product in a pantry Pin
+
+For stackable pantry bins, start with “Stackable pantry bins” and put the finish or use after that. A tall picture can show how the bins fit below a shelf. For a video, show a bin slide into place. For Collections, show the full stack in the hero. In each version, read the title only as far as the preview shows it. The important idea still makes sense if the details at the end drop away.
+
+# pinterest/standard-pin-aspect-ratio
+Pinterest standard and video Pin ad aspect ratio
+Find the shared portrait shape for standard and video Pins, learn when a still may get cropped, and choose a frame for a product with some height.
+What aspect ratio should a standard or video Pin ad use?
+
+Pinterest lists [[2:3]] for standard and video Pin ads. The video notes include other suggested shapes, while a taller standard image may be cut off in the feed.
+
+Choose the frame in the ad file before deciding where its title or label will go. A tall subject can fill a Pin and still need space at the top and bottom to show what it is. If you are adapting the same source from a product page, try a fresh crop with the product upright. Review the image and moving versions in their own previews.
+
+## Frame a pour-over coffee stand
+
+For the still, use the tall crop to show the dripper resting above the cup. Keep the base in view before trimming room around the sides. For the video, see where the kettle enters from above and let the stream stay within the frame. If the kettle hand gets cut off, step the shot back while keeping the dripper clear. Check both saved file shapes, then preview each in the Pin type you plan to use.
+
+# pinterest/standard-pin-file-size
+Pinterest standard Pin ad file size limits
+Check the separate desktop and app file limits for a Pinterest standard Pin image and see how to prepare a product picture for both upload paths.
+How large can a Pinterest standard Pin image be?
+
+Pinterest lists [[20 MB on desktop or 32 MB in the app]] for a standard Pin image. Match the cap to the place where you plan to upload.
+
+When someone prepares an ad on a computer and someone else posts from a phone, agree on which export belongs in the shared folder. A file close to one cap may be inconvenient to hand off to the other uploader. Save a ready-to-use copy at a sensible weight and keep the full-size original on its own for a future crop.
+
+## Prepare a Pin of a wool throw
+
+Use an image that shows the knit along the folded edge of the throw. Weigh the exported Pin image before moving it to the account. If the weight exceeds the desktop cap, make another version from the original and compare the texture at the normal preview size. Keep the stitches and the fold clear. Label the lightweight copy as the upload file so a teammate does not pick the editable source or mix it up with an export for a video Pin.
+
+# pinterest/standard-pin-file-types
+Pinterest standard Pin ad image file types
+See the saved Pinterest standard Pin picture formats and the color guidance for PNG, then choose and inspect an export for a product image.
+What file types can I use for a standard Pinterest Pin ad?
+
+Pinterest lists [[PNG (recommended, sRGB), JPEG]] for a standard Pin image ad. Choose the type in your export settings before checking the picture in Pinterest.
+
+The finished file should keep the colors that help a shopper recognize the item. Open the export outside the design tool so you can see the actual file. If your scene includes a simple chart or label, inspect the letters for marks that appeared on export. For a photo, watch for lost detail where the product meets a shadow.
+
+## Check the color of a fabric swatch Pin
+
+Put mustard and clay-colored swatches near the edge of a sample bag. Export the PNG in the recommended color space and look at it with the source beside it. If you try JPEG too, use the same crop so you can see what changed in the export. Check the weight of the version you choose, then open the Pin preview and look at the swatches again. Use a product page photo that shows the same fabric colors.
+
+If a Pin shows a print or swatch that people choose by shade, put the name of the sample in the title. The color check and the wording can help shoppers find the right sample.
+
+# pinterest/standard-pin-resolution
+Pinterest standard Pin ad image resolution
+Find the saved dimensions for a standard Pinterest Pin and see how to keep the important part of a product close-up inside the finished portrait.
+What size should a Pinterest standard Pin ad image be?
+
+The saved standard Pin image dimensions are [[1000 x 1500 px]]. Start with that portrait canvas and measure the file after saving the crop.
+
+The outer edges of the picture should give the shopper enough context to work out what the item is. A product page photo may already have a tight crop, so start from an earlier shot if you need more room around the subject. Leave the image legible as a small preview. If a product has several details to show, use the main photo for the strongest one and let the product page carry the rest.
+
+## Place a brass hook in a tall photo
+
+Frame the hook with the wood strip it mounts to and a bag strap resting on it. Keep the top screw and the rounded end visible so the shopper can see how it attaches and how it holds the strap. Export at the Pin size and measure the picture. If the lettered logo is fuzzy but the product is clear, judge whether the logo needs to be there at all. Check the full-height preview before sharing the ad.
+
+# pinterest/video-pin-file-size
+Pinterest video Pin ad file size limit
+See the saved video Pin weight cap, learn which part of the final clip to measure, and compare exports before uploading a Pinterest product demo.
+How large can a Pinterest video Pin ad file be?
+
+The saved Pinterest video Pin cap is [[Up to 2 GB]]. Weigh the rendered video after any end text, captions or new shots have been added.
+
+The editing project can contain multiple takes and large source files. Compare the file cap with the exported video only. A short demo may still come out heavy if it starts with a high-quality master setting. Use the product details to judge a smaller copy. A reasonable export preserves what the shopper needs to see and fits the chosen upload route.
+
+## Weigh a clip about a collapsible bucket
+
+Cut from the bucket open to the sides folding down, then hold only long enough to show the finished size. Export and open the clip in the checker. If you adjust the settings to reduce weight, compare the new version around the moving rubber seams. A static frame can look clear while the fold itself turns into a blur. Keep the clearer export that meets the cap and look at it in the Pin preview before you put the title beside it.
+
+# pinterest/video-pin-file-types
+Pinterest video Pin ad file types
+Check the saved list of video file formats for a Pinterest video Pin and learn how to review a short product clip after a fresh export.
+Which video file types can I use in a Pinterest Pin ad?
+
+The saved Pinterest video Pin formats are [[MP4, MOV, M4V]]. Export a playable clip in a listed format and open it before going to the ad editor.
+
+After you save a movie, inspect the whole clip for missing frames or captions that have slipped. If you need to change the format, export again from the project. When the file loads in the browser, use the size checker to read the shape and length. Check the final file on Pinterest too because the inputs for a video Pin and a still Pin are different.
+
+## Play back a pour from a glass oil bottle
+
+Film a close view of the spout pouring into a dish. Leave enough room for the stream to be seen against a plain counter. Export your movie in a listed type, then stop on the frames where the oil starts to flow and see whether the glass edges stay easy to read. If the clip uploads, view it next to the Pin title and make sure the title describes the same product feature.
+
+Keep the frame where the stream is clearest for the opening picture if you need one. Check that the first playable frame and the title introduce the same spout.

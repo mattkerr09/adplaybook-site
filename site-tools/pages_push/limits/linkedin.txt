@@ -1,0 +1,256 @@
+# linkedin/carousel-feed-aspect-ratio
+LinkedIn carousel and right rail ad aspect ratio
+See the shared square shape for LinkedIn carousel cards and right rail text ad images, plus how to frame a product for each very different space.
+What shape do LinkedIn carousel and text ad images use?
+
+LinkedIn carousel card images and right rail text ad images share a [[1:1]] shape. Their pixel sizes differ, so plan separate exports after choosing the content of each square.
+
+The carousel uses a set of cards to show a sequence or related objects. The right rail has a compact image alongside a short headline and description. Design the small square to carry a simple cue. For the carousel, give each image a clear job so the sequence is easy to follow when people swipe.
+
+## Use squares for a modular file tray
+
+Show the tray from above on the opening card. Put the joining clips in a tight shot on a later card. In the right rail, use the silhouette of the assembled tray from the opening shot. Check the exported shapes, then see whether the silhouette reads the same way at its much smaller display size. If it becomes a gray block, reshoot from an angle that leaves a shadow between the trays.
+
+A swipe card can benefit from the clip shown next to its tray. In the right rail, those same parts can look like unrelated shapes. Keep the smaller version focused on a single outline.
+
+# linkedin/carousel-feed-file-size
+LinkedIn carousel ad image file size limit
+Check the saved LinkedIn carousel card image weight cap and see how to keep the whole card set clear while fixing any individual export that is too heavy.
+How large can a LinkedIn carousel ad image file be?
+
+The saved LinkedIn carousel image limit is [[10 MB]]. Weigh each card as its own file before arranging the set in the ad editor.
+
+A carousel can contain pictures with very different amounts of detail. When one heavy card causes trouble, find that card and adjust its export on its own. Review the rest at their original quality. Keep the label and shape consistent as you try a different export. Play through the set again afterward, since changes in sharpness can make a card stand out for the wrong reason.
+
+## Fix a heavy card in a tool case ad
+
+The opening card shows the whole case and a later card shows bits in the fitted slots. Check the weight of both files. If the slot photo is heavy, choose a crop that leaves the busy workbench outside the card and export it again. Compare the new picture with the rest at the size people will see. Count on the bit shapes to explain the layout, and move a long inventory list to the product page.
+
+If the new crop changes where a card seems to begin, use the carousel preview to check the transition from the opening shot before you send the whole set for review.
+
+# linkedin/carousel-feed-file-types
+LinkedIn carousel ad image file types
+Find the saved carousel card file formats for LinkedIn, including the still GIF condition, and see how to export a product sequence that works as images.
+Which file types work for LinkedIn carousel ads?
+
+LinkedIn lists [[JPG, PNG, GIF (non-animated only)]] for carousel card images. Choose still images to tell the story across the swipe sequence.
+
+A still frame can carry a step if it shows the action at its clearest point. Look for a frame just as a clip locks or a latch opens. Put that frame next to the previous one to make sure the change is visible. If you are working with a short loop, save a single frame that captures the whole step as a still card.
+
+## Turn a motion clip into cards for a phone stand
+
+Take a frame with the stand folded and another with the phone resting in it. Use a clear close-up for any card that needs to show the hinge. Export the cards in a listed type and open each to check it is the version you expected. Measure the image sizes, then add the set to LinkedIn and swipe through the preview to see whether the order explains how the stand works.
+
+Pay attention to whether your still gives the viewer a full view of the connected parts. If the hinge was hidden in the opening frame of the clip, use a later still for that card.
+
+# linkedin/carousel-feed-primary-text-length
+LinkedIn carousel ad introductory text length
+Find the saved visibility target and hard cap for LinkedIn carousel intro text, plus an example line that gives shoppers a reason to swipe the cards.
+How long can LinkedIn carousel introductory text be?
+
+LinkedIn lists [[150]] characters as the introductory text visibility target for carousel ads and [[255]] as the cap. Write an opening worth reading even before the cards move.
+
+This text belongs to the carousel as a whole. Use it to tell the shopper what they will learn by looking at the cards. Save the names or uses of individual parts for the display inside the set or the relevant page. Read the first line next to the opening card and ask whether it introduces the sequence without repeating the exact label in the picture.
+
+## Introduce a set of cable organizers
+
+For a set of clips used on desks, start with “Get the charger cable off the floor.” Show the clip doing that job on the opening card. Follow with an image that shows what the back looks like. In the preview, see whether the intro and the picture are enough to make the next card useful. If the text starts with a long list of sizes, move it to the product page so the shopper can find it when comparing options.
+
+## Where other guides disagree
+
+Other guides give different LinkedIn intro text figures. The carousel cap in the saved source applies to that placement. A single image ad has a separate cap even though both have a short visibility target.
+
+# linkedin/carousel-feed-resolution
+LinkedIn carousel card image resolution
+See the saved LinkedIn carousel card dimensions, the larger image ceiling and the smaller onscreen picture, with an example of checking fine details.
+What pixel size should a LinkedIn carousel card be?
+
+The saved LinkedIn carousel card size is [[1080 x 1080 px]]. The display and maximum image sizes in the table have different jobs when you lay out a card.
+
+Judge the size of the subject in the smaller preview before picking how much detail to put in the file. A large image can still show a small item if the crop leaves too much unused space. The upload canvas and the viewer's card are linked through scaling. Use a simpler photo or a tighter crop if the resized card loses the product detail.
+
+## Build a carousel for a label roll holder
+
+Use a close shot of the roll seated on the holder for the opening card. On a later card, show the edge of a replacement roll going onto the spindle. Keep the two pictures centered on the feature each card describes. Save each square and open the set in the checker to catch a smaller crop that accidentally exported at a different size. Preview the cards at display size and check whether you can still see the point where the roll meets the spindle.
+
+# linkedin/single-image-feed-aspect-ratio
+LinkedIn single image ad aspect ratios
+See LinkedIn's saved landscape, square and vertical shapes for a single image feed ad and choose a crop around what the shopper needs to see.
+What aspect ratio can a LinkedIn single image ad use?
+
+LinkedIn lists a wide [[1.91:1]] shape for a single image feed ad. Square and vertical options have their own pixel ranges in the table.
+
+Pick the frame based on the subject and the photo you can make. Wide can hold the product next to something it attaches to. Square works when the object stands alone. A tall crop is useful for showing the height of a rack or shelf. Read the preview on the device where the ad is meant to run before you use the same crop in several places.
+
+## Frame a monitor riser with or without a screen
+
+For the landscape image, show the riser, monitor stand and space underneath as one scene. For a square version, move the camera closer and put a notebook beneath the riser so the depth remains clear. A vertical draft can show the height but may crop off both ends of the riser. Save the useful shapes separately, then measure the files and check that each one has a sensible pixel size for its crop.
+
+# linkedin/single-image-feed-description-length
+LinkedIn single image ad description length
+Find the description visibility target and maximum for a LinkedIn single image feed ad, then give the field a useful detail that fits on its own.
+How long can a LinkedIn single image ad description be?
+
+The saved LinkedIn single image description target is [[100]] characters for visibility and [[300]] for the maximum. Keep the first part useful by itself and check how the description looks next to the card.
+
+The description can help a reader who understands the product but wants one more detail. Think about a common question the title line does not answer. If the description is too long to be read in the preview, bring the useful answer forward. Check the description in the feed layout next to the image and the other text fields.
+
+## Describe a washable entry mat
+
+Use the headline for the mat and its main job. In the description, try “Lift the mat and rinse it after a muddy day” if the product instructions support that use. Use a photo that shows the raised edge from the side. Read the preview with only the beginning of the description and see whether it still gives the right impression. Move care instructions that need more detail to the listing, where the shopper can find them again.
+
+If the mat comes in several sizes, put the one shown in the photo on the linked page. That lets the description stay short and ties it to what a shopper can check.
+
+# linkedin/single-image-feed-file-size
+LinkedIn single image ad maximum file size
+See the saved LinkedIn single image feed file limit, how it differs from carousel card weight, and where to look for detail lost during compression.
+How large can a LinkedIn single image ad file be?
+
+The saved LinkedIn single image feed limit is [[5 MB]]. Check that limit against the final exported photo or graphic for this ad.
+
+Check the easiest detail to lose before you lower the file weight. On an image of a sewing tool, it may be a small printed guide. On a logo or diagram, it might be a thin dark line. Save from an editable source so you can change the crop or label without compressing an already reduced file.
+
+## Lighten a photo of a cutting ruler
+
+Take a photo with the ruler sitting across a corner of fabric. Export a test that meets the size cap and read it in the checker. Zoom out to an ordinary feed view and look at the edge of the ruler and the marks that set the cutting line. If they blur, use a closer shot with the same shape. Weigh that version and check it in the actual LinkedIn preview before reusing it in any other campaign.
+
+Keep the label off the cutting marks on the lighter version. The buyer may care about those lines more than the rest of the scene, so keep their contrast through the final compression test.
+
+# linkedin/single-image-feed-file-types
+LinkedIn single image ad file formats
+Find the saved LinkedIn single image feed file types and try a photo and a sharp graphic export before deciding what to send to Campaign Manager.
+Which file types fit a LinkedIn single image feed ad?
+
+The saved LinkedIn single image feed list is [[JPG, PNG, GIF]]. Use the single image specification for that upload and check the chosen file in the LinkedIn preview.
+
+Pick a format that keeps the important edges sharp. A product photo needs to show the object in a believable setting. A diagram needs clean lines at the size it will be seen. Open the saved image and read its file type and visible details. The list for carousel images gives a separate condition for GIF, so use that guide when you move to a swipe set.
+
+## Compare photo and diagram versions of a shelf bracket
+
+Start with a photo that shows the bracket mounted under a shelf. Make a second version with a clear side view that explains where the screw goes. Export from the originals and zoom out, then see which version answers the shopper's question faster. Read the final file weight. Upload the stronger version to Campaign Manager and check that the dimensions and crop match what you meant to send.
+
+Keep the background color the same while comparing the two types, then judge the saved edges. That gives you a better comparison than exporting a different design in each format and trying to guess why one reads more clearly.
+
+# linkedin/single-image-feed-headline-length
+LinkedIn single image ad headline character limit
+See the short LinkedIn headline visibility target and full headline cap for a single image feed ad, with a product example you can preview on narrow screens.
+How long can a LinkedIn single image ad headline be?
+
+LinkedIn lists [[70]] characters as the headline visibility target for single image feed ads and [[200]] as the maximum. Put your strongest words early in the line.
+
+A headline beside a product image gets more useful when it tells the viewer what the image means. A generic sentence about workspace tools can apply to almost anything. A line about which cable stays in place beside a keyboard gives the photograph a specific point. Read the start of the headline without the rest, then check it next to the full image in the ad preview.
+
+## Name a weighted cable anchor
+
+Try “Keep the charging cable on your desk” over a photo of the anchor beside the edge. Put a finish choice near the end only if the title still reads cleanly with it. If you run the same picture in a smaller format, write a shorter title that puts the product and use inside the visible part.
+
+## Where other guides disagree
+
+Other guides report different LinkedIn headline figures. The saved single image spec gives a visibility target and a maximum. The amount someone is likely to see serves a different purpose from what the editor accepts.
+
+# linkedin/single-image-feed-primary-text-length
+LinkedIn single image ad introductory text limits
+Compare the LinkedIn single image intro visibility target and full cap, and see how to put the useful product detail before any longer explanation.
+How long can LinkedIn single image introductory text be?
+
+LinkedIn lists [[150]] characters as the introductory text visibility target and [[3000]] as the cap for a single image feed ad. Put the core idea at the start before writing a longer explanation.
+
+Someone often sees the image and the opening part of the message together. Write those as a pair. A picture can show a cable under a desk, and the text can add what that does for the user. If you need more space for use cases, set them after the opening. Check what happens when you expand the ad preview so the two versions both make sense.
+
+## Write the opening for an under-desk cable tray
+
+Lead with “Put the power strip under the desk and keep the floor clear.” Show the installed tray in the photo. If the tray fits a narrow range of desks, explain that in the next part and give the exact details on the page you link to. Read the opening a second time with the rest hidden.
+
+## Where other guides disagree
+
+Introductory text figures differ across other guides. The saved LinkedIn rule gives both a short visibility target and an upload maximum for this particular format. Use the carousel guide for its separate cap.
+
+# linkedin/single-image-feed-resolution
+LinkedIn single image ad size in pixels
+Check LinkedIn's saved landscape image dimensions, the alternatives for square and vertical crops, and how to measure a finished feed ad before upload.
+What pixel size should a LinkedIn single image ad be?
+
+The saved landscape size for a LinkedIn single image feed ad is [[1200 x 628 px]]. Pick the dimensions for a square or vertical asset separately from the table.
+
+If a shoot is meant for more than one shape, leave enough room around the object to crop it both ways. A landscape frame may show the scene around the product. In square or vertical, it may make more sense to show how one part works. Save separate crop names so the wide layout does not end up in the file slot for the tall export.
+
+## Crop a shelf divider in wide and tall views
+
+Start with a wide image of dividers on a shelf. For the tall version, show how a hand slides one divider into place. Compare the final width and height with the row for the shape you actually chose. Look for blur at the edge that grips the shelf. If that part is too small, take a closer photo and repeat the crop while keeping the required canvas in view.
+
+Keep the camera source and both final crops. If you need to move the divider later, you can rebuild either shape from the source without relying on an already trimmed export.
+
+# linkedin/text-ad-description-length
+LinkedIn right rail text ad description length
+See the saved desktop right rail description cap for LinkedIn text ads and write a product line that makes sense beside the small image and headline.
+How long can a LinkedIn right rail ad description be?
+
+The saved LinkedIn right rail text ad description cap is [[75]] characters. Keep a focused sentence beside the headline and the small square picture.
+
+The little image is useful for recognition. The short headline names the item or catches attention. Give the description the job of telling a shopper why the item matters. A sentence about what the product fits or how it is used can say more than a string of adjectives. Preview all three pieces together so you do not spend the small text field on an idea the other pieces already cover.
+
+## Explain a desktop tape dispenser
+
+Use “Desk tape dispenser” as the headline. Try “Pull and tear tape without lifting the base” as the description if the product does that. Use a photo of the whole dispenser and fill the square so its outline is easy to spot. Read the description in the editor with the actual headline in place, then see whether the landing page shows the base and explains how it stays put.
+
+Try replacing the first few words of the description with the action the shopper gets. At this length, a precise verb can save enough room to keep the useful part of the claim intact.
+
+# linkedin/text-ad-file-size
+LinkedIn right rail text ad image file size
+Check the saved file weight limit for the small LinkedIn right rail image and learn how to keep its product cue visible in the final export.
+How large can the image in a LinkedIn text ad be?
+
+The saved cap for a LinkedIn right rail text ad image is [[2 MB]]. Weigh the small square that belongs to the text ad, since the feed creative uses another rule.
+
+A small canvas usually makes a simple image easier to read. Spend the space on the item or logo that makes the headline clear. A detailed background can draw attention away from the thing you meant to show. Review a flattened copy at its small size before making any decision about the file weight.
+
+## Keep a binder clip clear in the right rail
+
+Make the clip fill most of the frame with the handles open. Crop a separate square for this ad from the high-resolution listing photo. Open the small export in the checker and compare the actual weight with the cap. If the metal edges disappear, choose a lighter background so the item itself is easier to recognize. Put the image in the desktop preview alongside the final headline and see whether both are still clear.
+
+A version that uses a plain background and a version that uses the whole desktop can have different weights. Weigh both so you can choose based on what a person sees in the right rail.
+
+# linkedin/text-ad-file-types
+LinkedIn right rail text ad image file types
+See the saved picture formats for a LinkedIn desktop text ad, and learn when to choose a clear logo or a close product photo for the small square.
+Which picture file types can a LinkedIn text ad use?
+
+LinkedIn's saved right rail text ad image list is [[JPG, PNG]]. Export the small picture in one of those types before adding the headline and description in Campaign Manager.
+
+Treat the square as a sign beside the ad. If it shows a product photo, spend the crop on the silhouette that distinguishes it. If it shows a simple mark, look at the edge between that mark and its background. Check the actual export because a small image can lose fine lettering quickly when you save it.
+
+## Make a square for a folding document holder
+
+Try a close shot of the hinge against a different background color. Export it as a picture in a listed type and open it at its normal size. Make a plain logo version as an alternative if the hinge looks like a dark dot. Use the photo when it makes the product easier to recognize. Open the file in the size checker for dimensions and weight, then choose the image that reads next to the real text in the right rail.
+
+If the picture uses only the shop mark, make the product explicit in the headline. If the product itself fills the square, try the headline with a use or fit detail instead.
+
+# linkedin/text-ad-headline-length
+LinkedIn right rail text ad headline length
+Find the saved hard headline cap for a LinkedIn desktop text ad and see how to shorten a product line while keeping the part people can act on.
+How long can a LinkedIn right rail ad headline be?
+
+The saved LinkedIn right rail headline cap is [[25]] characters. Write a compact line for this desktop text ad because the feed headline rules apply to another format.
+
+Start with the name of the product or the result it can deliver. A right rail text ad also has a description, so you can make the headline direct and put the next detail below it. Drop opening words that repeat the shop name already shown in the image. Read the headline out loud with the description so the two do not trip over the same phrase.
+
+## Write a line for a slim desk drawer
+
+Try “Add a slim desk drawer” with a small image of the drawer open. Add a useful detail such as the kind of table it mounts to in the description if your product supports it. If the title is too long after adding a shop name, keep the product words and show the brand on the listing. Check the final text in LinkedIn itself, since the right rail preview also shows how the small picture relates to it.
+
+Look at the headline first without the picture, then with it. If the words suggest a different size or sort of drawer, use a plainer phrase and keep technical fit details for the next line.
+
+# linkedin/text-ad-resolution
+LinkedIn right rail text ad image dimensions
+Find the saved pixel dimensions of the small LinkedIn text ad square and choose a product crop that still reads in the desktop right rail.
+What size is the image in a LinkedIn right rail text ad?
+
+The saved right rail image dimensions are [[100 x 100 px]]. Give the small square a plain shape or a recognizable detail so it reads beside the text.
+
+A close crop can be clearer than a scaled-down photo of the whole product. Pick the part that people can identify without zooming. Look at the picture at its size in the editor and see whether a brand line or label makes the space feel crowded. If a plain product outline works, keep the fine print for the landing page.
+
+## Crop the blade on a safety cutter
+
+Show the clipped guard and use a plain surface behind it so the edge is visible. Check the final square in the size checker, then view it beside the headline. If you can only tell what it is from the caption, try a different angle that shows the handle and guard together. Save it for the right rail in its own folder so it stays separate from the larger image you use in a feed ad.
+
+Try a close crop of the real tool without the illustrated safety label. If the guard is hard to see at the saved size, use a brighter photo before typing more explanation into the small square.

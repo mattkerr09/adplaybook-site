@@ -1,0 +1,51 @@
+# youtube/youtube-in-feed-video-description-length
+YouTube in-feed ad description length
+See the total and per-line limits for a YouTube in-feed video description, where the text can disappear, and how to write copy that works in short lines.
+How long can a YouTube in-feed ad description be?
+
+A YouTube in-feed video ad description has [[70]] characters in total and [[35]] per line. Write each line for its own space so the overall count does not hide an overlong line.
+
+A description is easy to plan as a single sentence, but the line break can land just before a useful word. Give each line a complete thought. The first can describe what the viewer will see and the next can name a specific feature. Some YouTube views omit the description. Check that the thumbnail and the start of the video still explain what is for sale when the lines disappear. Use the actual in-feed preview because an in-stream video has a different job.
+
+## Describe a demo of a saucepan lid
+
+The clip shows a lid that can drain water from a small pan. Try “Drain the pan with the lid on” and “See the strainer in use” as separate lines. Check both in the ad editor. If the version with the strongest wording fills only part of the available space, keep the extra room. Cut to the strainer in the clip early so the product benefit is visible wherever the description is absent. Compare the edit with the thumbnail and pick a frame that shows the lid in place.
+
+# youtube/youtube-in-feed-video-headline-length
+YouTube in-feed ad headline length
+Check the YouTube in-feed headline visibility target against its full cap, then write a short video headline that still makes sense beside the thumbnail.
+How long can a YouTube in-feed ad headline be?
+
+YouTube lists [[25]] characters as a visibility target for in-feed video headlines and [[100]] as the cap. Some devices shorten the headline, and some watch page views omit it.
+
+The headline has a different job from the opening line of a voice-over. It sits beside the video before some viewers decide to watch. A promising headline tells them what they will see when they open it. Start with a direct noun and action. If a narrow preview drops the last words, check whether the headline still makes sense. Do the same check with the headline hidden, since the page and device can change what appears beside the thumbnail.
+
+## Name a clip of a foldaway rack
+
+Picture a clip showing a dish rack folded down beside a sink. Try “Fold a dish rack flat” with a thumbnail of the rack halfway through the fold. An opening frame with the company name alone asks the viewer to guess what comes next. Start with the hinge and let the action make the promise clear. In the ad editor check the short headline, then play the draft from the start. Keep the longer line only if it adds information the viewer would still want after reading the short part.
+
+# youtube/youtube-shorts-video-aspect-ratio
+YouTube Shorts ad aspect ratio
+Find the saved vertical shape for YouTube Shorts ads and see how to reframe a product clip so its useful action stays clear on a phone screen.
+What aspect ratio should a YouTube Shorts ad use?
+
+The saved YouTube Shorts ad shape is [[9:16]]. Build the clip around a tall frame before choosing where the product, hands and captions will sit.
+
+A clip can have the right outer shape while the action sits at the very bottom. That matters on a short video with controls and text in the viewer. Check a rough export with the checker overlay early. Let the person doing the demo move naturally inside the part of the picture that stays clear. If a wide source needs to be cut down, decide which hand or tool the viewer needs. Frame each shot around the part of the action viewers need to see on the small screen.
+
+## Keep the knob on a tabletop lamp in view
+
+Show the lamp being dimmed. In a tall crop the shade can sit above the hand and the control. A wide crop might have shown the power cord at the side, but the cord can leave the frame if it adds nothing to the demo. Watch the tall export with the checker overlay and see where the wrist moves. If it crosses into the controls, raise the framing or choose a different take. Preview the result on YouTube to see the clip beside the buttons and text viewers actually get.
+
+# youtube/youtube-shorts-video-resolution
+YouTube Shorts ad video resolution
+See the saved YouTube Shorts video dimensions and how to check a vertical product edit for real detail after cropping and exporting the finished clip.
+What resolution should a YouTube Shorts ad use?
+
+The saved checker reference for YouTube Shorts is [[1080 x 1920 px]]. Measure the final clip at those dimensions and check the crop and interface space on a phone-sized preview.
+
+Resolution is about the canvas you publish and the detail in the image inside it. You can export a sharply sized frame with a fuzzy picture if the source was cropped too far. Look at the footage you use to show a small part of the product, since that is often where the lost detail matters. Keep important text in the edit so it stays sharp, then check its position against the viewer controls. Leave the original camera file available for another framing pass.
+
+## Show the latch on a travel mug
+
+For a close shot of a travel mug latch, use the full-height take that keeps the button and the rim in the frame. Watch the edit from the start, stop on the moment the latch opens, and see if the movement is easy to read. Measure the exported clip in the checker after applying any platform preset. A landscape canvas with bars can still look tall while you are editing. The final readout helps catch that before you upload.
