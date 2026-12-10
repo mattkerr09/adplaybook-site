@@ -1,0 +1,764 @@
+# google/awareness-and-consideration
+Google Ads Awareness and consideration objective
+See when to use Google Ads Awareness and consideration, what to look for in the format picker, and how to plan a clear first impression.
+When should I choose Awareness and consideration in Google Ads?
+
+Start with this goal if people need to discover what you sell or learn why they might use it. Plan around recognition and interest before asking them to place an order.
+
+Pick the idea you want a stranger to remember after seeing the ad. It might be how a tool fits into a task they already do, or how to find a familiar item under a new name. If you need more room to make that point, compare a picture that shows the result with a video that shows it happening. Keep both versions focused on the same item.
+
+Read the goal and campaign type together in Google Ads. The saved names here do not carry a dated source, and a YouTube campaign can show a different label. Use the picker that appears for the campaign you are setting up. Review the asset options before producing the creative.
+
+## Introduce a compact countertop ice maker
+
+Show the machine on a normal kitchen counter beside a glass. Use the picture to give scale and the short line to name what it does. Try a video with ice dropping and a hand filling the glass if the campaign format allows it. The clip gives the same idea some movement without asking people to study a list of settings.
+
+Pick a sign of interest that matches this test. Reach and the way people respond to the demo can tell you whether the message is getting seen and understood. Use a later campaign with a different goal when shoppers already know the item and you want to measure orders.
+
+# google/leads
+Google Ads Leads objective
+Use Google Ads Leads when the next step is an inquiry, and plan a search ad and a destination that make the same promise.
+When should I choose the Leads objective in Google Ads?
+
+Choose Leads when the outcome you want is an inquiry, a call or a form submission that someone will follow up. The next step for the shopper should be clear from the ad.
+
+Write down what a useful inquiry looks like. Then pick a place to capture it that asks for the information you actually need. If you need the shopper's project size to give an answer, ask for it. If you only need their contact details, a long form can get in the way. Preview it before sending any campaign traffic there.
+
+For a search campaign, read the intent behind the search words. A message about getting an estimate should lead to a place to request one, with the product the person asked about still in view. Open the campaign setup to confirm which format and tracking settings it offers under the Leads goal.
+
+## Collect quotes for made-to-measure shelves
+
+Draft a headline about shelves cut to fit, then say what the quote form will ask. Send it to a page with a picture, the choices available and a form for the measurements. Submit a sample inquiry yourself and check that it reaches the person who will respond.
+
+Review the reply you intend to send. If the form asks for a detail that is never used, remove it. When you review the campaign, check whether the inquiries contain enough information to answer. A page visit can show interest, while a completed and usable request is what this setup was meant to produce.
+
+# google/sales
+Google Ads Sales objective for product ads
+See how to plan a Google Ads Sales campaign around a completed purchase, and check the creative, product page and checkout together.
+When should I choose the Google Ads Sales objective?
+
+Use Sales when you want to measure orders or another completed sale action. Set up the destination and the action you will count before you decide which asset to build.
+
+Start from an item that people can choose and buy. Check the listing for the same item and selection the ad shows. A photo of a full kit can cause confusion if the link lands on an accessory. If a shopper has to make a choice before buying, give them enough information to make that choice on the landing page.
+
+A campaign goal does not tell you which type of asset it will take. Use the campaign and format picker to check. If you are writing a responsive search ad, the headlines and descriptions should survive being mixed. If the account offers an image format, review the crop with the purchase message visible.
+
+## Send shoppers to a replacement filter
+
+Use the filter's model family in the ad and keep fit details close to the purchase button on the page. Test a visit from a phone, choose the correct model and step through the sale. Make sure you know which step counts as a finished order.
+
+When reviewing results, look for gaps between people who reached the listing and people who bought. A mismatch might point to a missing size option, a poor mobile layout or a promise in the ad that the page never answers. Change the part you can see causing trouble.
+
+# google/website-traffic
+Google Ads Website traffic objective
+See when to choose Website traffic in Google Ads, how to prepare the landing page and what a useful visit should help a shopper learn.
+When should I use Website traffic in Google Ads?
+
+Pick Website traffic if your first goal is bringing people to a useful page on your site. Decide what they should be able to read or compare as soon as they arrive.
+
+Choose a page that can answer a specific curiosity. A home page may make someone start the search again. A product page, comparison or size guide may be closer to what the ad promised. Read the ad and load the page on a phone. Check that the item in the headline is visible without hunting through a menu.
+
+Traffic says what you want at the beginning of the visit. Plan how to tell if the right people came. Think about the page they move to next or a question they can answer there. If the important event happens later in checkout, look at the Sales goal before choosing how to measure the campaign.
+
+## Bring shoppers to a fit guide for running belts
+
+Write search headlines about belt fit and explain that the guide compares styles. Link to that guide with the products below it. A visitor should be able to see what changes between the compact belt and one with more room.
+
+Try the link from a finished preview. Pick a belt on the guide and follow it to the matching listing. If the first screen hides the measurements behind the store banner, fix the page before expecting the ad to help. Measure useful visits in terms of whether people can start that comparison.
+
+# linkedin/brand-awareness
+LinkedIn Brand awareness objective
+See how to use LinkedIn Brand awareness for a product people have yet to recognize, with a clear first ad and a simple preview check.
+When should I use LinkedIn Brand awareness?
+
+Use it when people should learn who makes the product and what problem it addresses. Start with a useful first impression that can stand on its own in the feed.
+
+Give the audience a familiar scene from their work. Looking at that scene, they should be able to tell which step the product changes. A sharp single image can show the item and result. A carousel can break up a more involved task if the campaign offers that format. Pick the shortest format that still makes sense.
+
+Plan the product name and the image together. If a viewer remembers the benefit but cannot connect it to you, the next ad will have to do the introduction again. Keep the name easy to find and use the same picture style on the destination if you include one.
+
+## Introduce a shared label printer for workrooms
+
+Show a printed storage label next to the printer on the bench. Include the name in a short line and use the intro to name the team that might need it. Choose a photo clear enough to understand at the smallest Feed preview.
+
+Read the ad without opening the rest of its description. Ask someone unfamiliar with the printer to say what it is for. If they remember the labels but do not know who made the printer, make the name easier to find. Keep the launch message consistent in the next piece of creative.
+
+# linkedin/engagement
+LinkedIn Engagement objective
+Use LinkedIn Engagement when you want people to respond to a useful work example, and plan the post and its follow-through.
+When should I use LinkedIn Engagement?
+
+Choose Engagement when audience response to the ad itself is part of the goal. Give people a reason to react or discuss something they know from their work.
+
+Ask a question someone can answer from experience. A narrow question about a task invites more useful replies than a request to say what they think of a whole product. Show what you mean in the image or the first lines. Then check what a person who never opens the rest of the copy can already see.
+
+Think about how you will handle replies about the product. If someone asks about fit, have a page or an answer ready. Read responses for the questions people raise as well as signs that they saw the post. The audience might focus on a different part of the demo than the one you expected.
+
+## Ask work teams how they label shared tools
+
+Show a wall of tools with labels above the hooks. Ask how teams tell which tool goes where at the end of a shift. Keep the product name in the picture so people can connect it to the question. If you choose a carousel, show how the label goes on in a later card.
+
+Read a draft as a reader whose team uses another system. The request should still make sense and be easy to answer without buying anything. Keep a useful reply handy about the material and where it sticks. Then use the actual questions to decide what the next ad should explain.
+
+# linkedin/job-applicants
+LinkedIn Job applicants objective
+See how to plan a LinkedIn Job applicants campaign around completed applications, with a practical example for a product team opening.
+When should I use the LinkedIn Job applicants objective?
+
+Use it when the campaign is meant to get people to apply for a real opening. Keep the role, work setting and path to apply clear in the ad and on the posting.
+
+Start with what a person needs to know to choose whether to apply. A photo of a workplace gives context, but the role name and job details need a place where a person can read them. Check how the listing looks before sending anyone there. Review the ad and the posting together for terms or duties that appear in only one place.
+
+Job applicants is a distinct row in the saved objective list. The same LinkedIn reading also mentions Talent Leads, which has its own access requirement tied to an active Recruiter contract. If you are following instructions for a different hiring goal, look at your account's options before using them.
+
+## Advertise a product assembly team opening
+
+Use a photo that shows the workbench or the item the team builds. Identify the role in the opening words and lead the visitor to the job description. Say enough about the work that applicants can decide whether it matches what they want to do.
+
+Take the application path yourself before launching. Check that it opens on the role you named and that a person sees what happens after submitting. Review the applications that reach the hiring team. Check whether their details match the work you actually need help with.
+
+# linkedin/lead-generation
+LinkedIn Lead generation objective
+See how to choose LinkedIn Lead generation for a product inquiry, then match the offer, form fields and the follow-up people expect.
+When should I choose LinkedIn Lead generation?
+
+Choose it when you want people to give you details so you can follow up about the product. Explain the offer and what happens after someone shares their information.
+
+Work back from the contact you can make. A request for a demo and a request for an equipment sheet set up different replies. State the help or information that will arrive. Review how many questions a person needs to answer to get it. Keep the form to details a person on your team can actually use.
+
+Use an ad picture or carousel to show why the offer matters before the form. Choose a format from the options shown in your own campaign settings. A single visible result is often enough to give a busy reader a reason to ask. Check that any follow-up materials refer to the exact model in the ad.
+
+## Collect demo requests for an inventory scanner
+
+Show the scanner at the packing bench and offer a short product walkthrough. Ask for the work email and a detail that helps you choose what to demonstrate. Preview the finished form. Make a practice submission and see whether your team receives the right information.
+
+Write a first reply that follows the promise in the ad. If the ad offers a walkthrough, ask about the task the reader wanted help with. Comparing the quality of those requests over time is more useful here than only counting people who paused on the photo.
+
+# linkedin/video-views
+LinkedIn Video views objective
+Plan a LinkedIn Video views ad around an action people can understand from the footage, with a sample product demo and preview routine.
+When should I use LinkedIn Video views?
+
+Use this goal when the demo itself is what you want people to watch. Put the most useful action early in the edit and check whether it is understandable on mute.
+
+Think about the evidence only video can show. Motion can make a tool's grip, size or setup easier to understand. A long title over a still picture does little with that time. Show a step a viewer can recognize, and use a short line of text if the action would otherwise be unclear.
+
+The saved placements for LinkedIn below cover other ways to present the product. Pick a video format in the account before interpreting any of their picture rules as video requirements. Look for the asset controls and preview that apply to the video you are actually preparing.
+
+## Show a height-adjustable work stool changing position
+
+Start with a worker reaching the lever. Show the seat moving and then the finished position beside the bench. Set the camera where the viewer can see what changed. Put a small label near the lever if the hand covers it during the movement.
+
+Watch the ad playback with no sound. If the viewer needs a long line of copy to know whose stool they saw, show the brand closer to the action. Review the results as a test of whether people watched the demonstration. Set a separate plan if you want to judge quote requests.
+
+# linkedin/website-conversions
+LinkedIn Website conversions objective
+Use LinkedIn Website conversions to measure a specific action on your site, and review the ad, destination and tracking together.
+When should I choose LinkedIn Website conversions?
+
+Use Website conversions when a specific action on your site is the outcome that matters. A completed request or order tells you more about this campaign than the visit alone.
+
+Write down which action counts before publishing. The place to track an action is the point where it has happened. A click on the form may mean someone decided to look at it. A confirmation can help you see that a form was filled out. Use the reporting and tracking controls offered in your account and test a complete path.
+
+Choose artwork and words that match the web action. A photo of a warehouse tool might go beside a headline about requesting a quote. Be clear about the action so the people who open the link know where they are headed.
+
+## Track requests for a shop scheduling tool
+
+Show a simple view of a schedule and link to a page where a buyer can request more information for their shop. Put the product name and an example use near the top of that page. When you test it, follow the path until you get a confirmation.
+
+Check your campaign reporting to see whether the action appears in the correct place. If you see visits but few completions, read the page again as a first visitor. Compare how much the ad says with how much the page asks a person to do before submitting.
+
+# linkedin/website-visits
+LinkedIn Website visits objective
+See how to use LinkedIn Website visits for a technical product page, and check whether the ad sends readers to the page they expect.
+When should I choose LinkedIn Website visits?
+
+Pick Website visits when you want someone to read more on your site. The next page should answer the question the ad brings up.
+
+Give an interested reader a clear reason to leave LinkedIn. A fit guide, product tour or photos of an installation can do that. Work from a detail you can put near the beginning of the ad. Point to the page that shows it. Check for a jump to a generic home page or a choice the viewer has to repeat after clicking.
+
+A single image can show one clear result. A carousel can introduce several use cases when it is available for the campaign. Decide which point the landing page will carry through, and use copy that sets the right expectation for the click rather than trying to tell the whole story in Feed.
+
+## Send workshop leads to a pegboard layout guide
+
+Show the board with a few tools in place and invite readers to compare layouts. Link to the guide at the relevant section. On a phone, check whether the anchor helps the visitor see the arrangement pictured in the ad.
+
+Try the link from the campaign preview so you open the same address a visitor gets. Make a simple note of what a useful visit looks like, such as getting to the installation sketch. If the need changes to a completed contact form, plan for that action and look at the conversions goal.
+
+# meta/app-promotion
+Meta App promotion objective
+Use Meta App promotion for an app install or an action in the app, and make sure the ad and store page show the same feature.
+When should I choose Meta App promotion?
+
+Choose App promotion when people should install an app or take an action inside it. Pick that action before you decide what the creative will demonstrate.
+
+Show what a person can do after opening the app. A set of screens with small writing may be hard to understand in Feed. Try a view of the key step or a short clip showing the before and after. Make the store page match that scene so a visitor can identify the app.
+
+Review which event is available in your account for this goal. It can be useful to know whether people installed the app or used the feature that brought them there. Test the path you intend to measure on the same kind of phone shown in the ad.
+
+## Show a plant watering reminder app
+
+Show a person selecting a plant and seeing its next reminder. Keep the label on the screen large enough to read. Let the ad call out the same feature on the store page. If you use a clip, make the tap and the result easy to follow without sound.
+
+Open your draft ad on a phone and follow the link. Try installing and opening the app through the path you set up. If the first screen asks for something the ad never mentions, see how a new user learns what to do next.
+
+# meta/awareness
+Meta Awareness objective
+Plan a Meta Awareness campaign around a product people can recognize after a quick view, with a picture and short edit to compare.
+When should I choose the Meta Awareness objective?
+
+Pick Awareness when you want more people to recognize the product or brand. Give a stranger a quick way to understand what it is for.
+
+Keep the same message through the first set of ads. A picture may show the product beside the problem it solves. A short clip can show the change more clearly. Use the assets that the campaign offers and see which shot keeps the name visible. Avoid moving the name to a corner people may miss.
+
+Pick a simple test for the first run. Review what somebody can see on a small screen and what they can remember after it disappears. If the product name and the use are hard to connect, adjust the ad before using more space to describe features.
+
+## Introduce a reusable gift wrap kit
+
+Show the wrapped box with a corner of the fabric ready to unfold. Put the name of the kit where it will not get lost in the pattern. A Story edit can show the knot going on. A Feed crop can show the knot already tied and the edge of the cloth visible.
+
+Read the ad as someone who has never seen a fabric wrap. If the image makes it look like a gift box for sale, change the framing. Check that the first part of the copy identifies the wrap and the store in a clear way.
+
+# meta/engagement
+Meta Engagement objective
+See when it makes sense to choose Meta Engagement and how to plan a product ad that gives people something specific to respond to.
+When should I use the Meta Engagement objective?
+
+Use Engagement when a response to the ad or a conversation is the next useful step. Build the ad around something the viewer can react to in context.
+
+Start with a question, comparison or demonstration related to the product. Invite a response that can inform your next ad. A prompt asking about where someone stores an item is easier to answer than a generic request for opinions. See which response options the campaign screen offers.
+
+Plan who will read replies and how to answer questions. Give the viewer a short response with a relevant detail. If most questions are about installation, a new creative can show the step. Keep an eye on whether people are interested in the product or only in the wider topic.
+
+## Ask how people store a fold-up workbench
+
+Show the bench set up in a narrow workshop and ask where a person would put it away. Try a Feed picture with enough wall in view to show the depth. Use a short clip if the motion is important. Keep the question readable with the ad's reply controls in place.
+
+Look at the replies before choosing the next creative. If people ask about the width when folded, show that part in a new ad or point them to the measurements on the page. The lesson you want here comes from what people say or do.
+
+# meta/leads
+Meta Leads objective for product inquiries
+Use Meta Leads for a product inquiry or quote, then test how the ad prepares people for the form and its follow-up.
+When should I choose the Meta Leads objective?
+
+Choose Leads if interest should turn into contact details or a request you can handle. Give people a clear reason to share the information.
+
+Think about the reply you can provide. An estimate usually needs a few details about the buyer's project. A product sheet can be easier to request. Only ask for details you can use, and make it clear how soon a person can expect the next step if you can give that promise.
+
+Choose the picture or video that shows the work the buyer is asking about. Review the formats and destination choices in the campaign panel. Carry the same offer through the first line of copy, the form and the reply. Try submitting a test request before publishing.
+
+## Collect requests for a window shade sample
+
+Show the shade fabric against a window, with its texture in view. Tell readers they can request a sample and say what they need to give you. Ask for an address only if you need it to mail the sample and the chosen form allows it.
+
+Preview the ad and complete the request as a shopper. See whether the response explains how the sample arrives. Judge the campaign by useful requests that you can fulfill. If people wanted a price estimate and expected that from the picture or headline, clarify the offer.
+
+# meta/sales
+Meta Sales objective for product ads
+Use Meta Sales when a shopper should place an order, then check the campaign's purchase path, offer and product creative together.
+When should I choose Meta Sales instead of Leads or Traffic?
+
+Use Sales when you want a completed order. Choose Leads if you need a request you can follow up, and use Traffic when the useful first step is a site visit.
+
+Make the product and the next action easy to see. Pick a listing that shows the same item, price or option promised in the ad. A photo of several pieces can send someone to the wrong page if the link covers only one of them. Compare the text and the page side by side.
+
+Read the available destination and campaign options in Meta Ads Manager. Plan how a completed order will appear in the reporting before reading the campaign results. Test a visit through checkout. If the ad is about an item that needs a quote before anyone can pay, the request may be the action you can track first.
+
+## Sell a bike basket with a known mounting style
+
+Photograph the basket attached to a bike, then show the mount close enough for a buyer to recognize. Start by naming the basket. Put fit details on the product page next to the purchase choice. Use a listing that lets the buyer see which mount comes in the box.
+
+Open the link from the preview and select the item on a phone. Check the cart and see what a buyer will read after completing an order. A rise in visits is promising if it leads to purchases. If shoppers stop at fit, make that information easier to find.
+
+# meta/traffic
+Meta Traffic objective for site visits
+See what the Meta Traffic objective is for, how to pick a landing page and how to test a product ad before buying visits.
+When should I choose the Meta Traffic objective?
+
+Pick Traffic when you want people to visit a destination to learn or compare. Start with a page that answers the question the ad raises.
+
+A traffic ad can show a reason to click without asking for a purchase on the spot. Use a sizing guide, a comparison page or a clear item detail as the destination. Read the page on a phone and find out whether that first detail is easy to see.
+
+Decide what a useful visit looks like. A site visitor can explore a size chart even if they are not ready to check out. Be clear when it is time to move to a goal aimed at an order or a lead. Traffic can explain who got to the destination. Pair it with a page that lets them make progress.
+
+## Send shoppers to a coffee grinder comparison
+
+Use a Feed image showing the grinder and the coarse grounds it makes. Invite people to see how the models differ for the brewing method they use. Link to the section that explains the grind settings. Keep the same names in the ad and in the chart.
+
+Try the route from a small screen and compare the models. If the landing page opens on a wide chart with the names out of view, fix the mobile layout before spending money on the ad. Pick a test that shows whether visitors reached the detail they were offered.
+
+# pinterest/brand-awareness
+Pinterest Brand awareness objective
+See how to use Pinterest Brand awareness for a product people can recognize in the grid, including the saved bidding guidance.
+When should I choose Pinterest Brand awareness?
+
+Choose Brand awareness to introduce a product or store to people browsing for ideas. Give them an image and a name they can connect after a quick look.
+
+The saved Pinterest note describes paying by impressions and lets Performance+ manage bids. Decide how you will judge the ad in that setting. Start with whether it shows what you sell and why it belongs in the scene. A product that is hard to see can get views without making its name easier to remember.
+
+Work on the Pin image and the start of its title together. Leave extra description for relevant language that helps people find the idea. The photograph needs to do its job even where the description is hidden in the ad. Check the grid preview for a clear product silhouette.
+
+## Introduce a small herb drying rack
+
+Show the rack hung with a few sprigs ready to dry. Put its name near the beginning of the title. Keep the rack recognizable even if the visible title is short. Let the rest of the scene suggest a kitchen without covering the item with props.
+
+Compare an overhead shot with a side view in the Pin preview. Ask someone to say what the picture is selling. If they say the herbs, change the crop or include enough of the rack to make its purpose clear. Carry the same look through the product page.
+
+# pinterest/consideration
+Pinterest Consideration objective
+Compare Pinterest clicks in the grid with outbound clicks under Consideration, and plan a Pin that leads to a useful product guide.
+When should I choose Pinterest Consideration?
+
+Use Consideration when people should move from seeing the Pin to exploring an idea or product. Decide whether you want a click in Pinterest or a visit to another site.
+
+The saved Pinterest bidding notes distinguish clicks within the grid from outbound clicks. Check which bid option appears for the destination you choose. Decide how far you want the reader to go before you judge the result. A click to view a larger image may be useful when the image has details worth inspecting.
+
+Write the Pin title so the next step is easy to guess. If the goal is a visit elsewhere, send the reader to the detail shown in the Pin. Description text can add context to the asset. The title and picture still have to tell the story in the grid.
+
+## Send people to a closet shelf layout
+
+Show a shelf with bins in place and invite viewers to see which bin sizes fit. Link to a guide where a reader can compare the spaces. Put the most relevant size or layout example near the top of the destination.
+
+Review the Pin's own preview before opening the link. A person should know which shelf and kind of guide to expect. Then test the destination on a phone. Make notes about which click you mean when you talk about success so an in-grid click is easy to distinguish from a site visit.
+
+# pinterest/leads
+Pinterest Leads objective for product interest
+See how to plan a Pinterest Leads ad around a signup or inquiry, and check that the Pin, page and form tell the same story.
+When should I choose Pinterest Leads?
+
+Use Leads when you want someone to share details or take a specific action on your site. Say what the person will receive after that step.
+
+The saved goal description covers website actions and lists target cost per action. Plan which action you care about before opening the campaign. A signup and an item placed in a cart have different meanings. If a person expects a follow-up, write down the kind of reply you can send and which form fields will help.
+
+People can land on a product page from a visual idea. Make the page look like the Pin and state the next step plainly. A good example photo can make the offer specific. Keep the headline short enough to carry the offer while someone is still looking at the grid.
+
+## Collect interest in a cabinet color sample
+
+Show the sample on the same material a shopper will order. Use the Pin to invite a sample request. Put choice and contact fields near the example on the landing page so readers can see what they are requesting while filling them out.
+
+Send a test entry and follow the reply path. Check that the person who fills it out can tell whether the request went through. If a lot of people look but few submit useful details, decide whether the form asks for more than a sample request needs.
+
+# pinterest/sales
+Pinterest Sales objective for shopping ads
+Plan a Pinterest Sales campaign around the products shown in the Pin and review the shopping links, campaign settings and order path.
+When should I choose Pinterest Sales?
+
+Choose Sales for a shopping campaign meant to drive orders. Make sure the items shown in the creative lead to the same items a buyer can choose on the site.
+
+Work through the order path for the product before making more ads. A Pin showing a full room may draw interest that is hard to turn into an order if the product link is vague. Use one picture to give context and other assets to identify the items when the chosen format allows it. Read the listings before linking them.
+
+The saved bid note refers to target cost per action. Work out which action means that a buyer ordered and test the path it follows. Do not confuse opening a Pin, visiting a page and placing an order when reading your results.
+
+## Sell parts from a matching dinnerware set
+
+Picture the place setting together. If you choose a format with separate assets, make a clear picture for each piece offered on its own. Point each product image to that piece. Use the hero to show how each part belongs to the set.
+
+Open the ad preview and follow the images to the site. Check product names, available colors and what comes in the box. If someone who wants a single bowl ends up at a complete set, fix the link or narrow the promise in the Pin.
+
+# pinterest/video-completion
+Pinterest Video completion objective
+Choose Pinterest Video completion when the ending matters, and learn how to edit a product demo for the full view in the feed.
+When should I choose Pinterest Video completion?
+
+Use it when finishing the clip is the result you want to measure. Make the opening lead to an ending worth seeing. The saved Pinterest note says custom bidding is unavailable for this goal.
+
+Decide what belongs at the end before you edit. An action needs a clear result. Keep the opening useful enough to earn attention and show enough progress to make the end predictable in a good way. A card with only a logo can make the clip feel over before the playback ends.
+
+Pick the video option the campaign offers and check the video Pin guide for the file. Preview the same cut with the sound muted. If an important word or sound tells the viewer what changed, add a short label or choose a clearer angle.
+
+## Show a seed tray that opens for transplanting
+
+Start with the planted tray. Show how the base opens, then end on a plant coming out with the soil in place. Keep the hand motion clear all the way through. The final frame can hold the plant and tray together so the viewer sees the connection.
+
+If people drop out before the plant comes free, try moving the opening action closer to the start. Remove a pause or a long fade first. Measure the newly exported file so you know how long the complete view will take.
+
+# reddit/brand-awareness
+Reddit Brand awareness objective
+Plan a Reddit Brand awareness ad that introduces a product in the context of a familiar task, and check what a reader sees first.
+When should I choose Reddit Brand awareness?
+
+Use Brand awareness when a reader should learn the product's name and what it does. Start with the task the reader recognizes from the feed.
+
+Think about how much context a person has before they see the post. If the image needs the rest of the headline, try to make its subject clearer. Pick a scene that will be familiar to the readers you want to reach. Give them a plain way to connect the product to that scene.
+
+The objective list has no dated reading for Reddit here. Confirm its name and format options in your account. The saved image rules also carry an unverified label. Use a draft preview when deciding how much of the title needs to be visible in the feed.
+
+## Introduce a wall mount for small tools
+
+Show the mount with tools in place and a hand reaching for one. Name the item in the post title instead of leading with a greeting. Keep a portion of the work surface in the picture so a reader can tell that the tools are close to a bench.
+
+Read the ad from the preview and check what stays visible in a small crop. Ask someone what they would call the item. If they remember the tools but missed the mount, use a closer view and put the maker's name near the product.
+
+# reddit/conversions
+Reddit Conversions objective for product ads
+Use Reddit Conversions for a completed action and test the campaign path from a clear product post to the confirmation page.
+When should I choose Reddit Conversions?
+
+Pick Conversions if you want to measure a completed order or another site action. Define that action and test how it is recorded before judging an ad.
+
+A reader can be interested enough to click even if the page is a poor match. Keep the product pictured in the ad near the top of the destination. Give a useful detail that answers a likely question before a checkout or request. Use the editor to confirm which conversion event and format are available.
+
+Think about whether a person can find the information the next step requires. If the ad invites them to buy a replacement part, they need to know what it fits. A complete title and useful picture can reduce the number of visits that start with a mistaken idea.
+
+## Sell a replacement buckle for a travel bag
+
+Show the buckle near the strap or held beside the broken part. Name the type of strap in the post title. Give shoppers a simple way to check fit on the page. Use a clear image crop so the latch shape stays visible.
+
+Follow the draft's link and test a completed purchase path. Look for a confirmation and check the reporting setup. If visitors get as far as the listing but do not choose a size, make the fit information easier to read before changing the ad's promise.
+
+# reddit/lead-generation
+Reddit Lead generation objective
+See how to prepare a Reddit Lead generation ad, from a clear product question in the post to a form and a useful follow-up.
+When should I choose Reddit Lead generation?
+
+Use it if the product needs a question, quote or follow-up before a buyer can decide. Give readers a specific reason to share contact details.
+
+Plan what the reply will contain before you write the ad. For a custom item, a useful reply may answer a fit question or give an estimate. Do not ask for more than you need to produce that reply. If someone only needs a spec sheet, make it clear what they will receive.
+
+The account is the place to find the available lead format and form choices. Use a preview to see if the title still makes sense when shortened. Check the ad with the form open. The reader should see that both are about the same item and that the questions make sense.
+
+## Request measurements for a fitted workbench mat
+
+Show a mat on a bench from above. Invite people with a hard-to-fit surface to ask for a cut size. Tell them what measurements they need and show where to measure on the product page. Ask for a way to reach them with the answer.
+
+Submit the form as though you had never seen the product. Confirm what the visitor sees afterward. Review whether the replies you get let you answer the question. If an extra detail turns out to matter, show where to find it before asking for it.
+
+# reddit/traffic
+Reddit Traffic objective for site visits
+Choose Reddit Traffic for a useful visit to a product guide, and preview the ad and the page readers get after clicking.
+When should I use Reddit Traffic?
+
+Use Traffic when the next step is visiting a page to see details. Pick a destination that delivers the information promised by the post.
+
+A good post title can tell readers which page they will get and what it answers. If they click on a clear picture of a part, show the same part at the destination. Avoid asking them to browse the whole store when only one item is relevant. Preview the page at the size of a phone.
+
+Confirm the options in your Reddit campaign because the saved goal list has no dated source. Plan what the visit gives the reader. Make a comparison, installation guide or fit answer easy to find. An ad can earn a click without sending someone to a helpful part of the site.
+
+## Send readers to a bike rack fit guide
+
+Show the rack on a car from the angle that makes the mount easy to see. Name the type of mount in the title. Link to a page that covers vehicle fit and includes the same view. A reader can then tell if it looks like the rack they saw in the ad.
+
+Follow the preview link and find the fit instructions. If the page needs a menu search first, send the ad link closer to the detail. When checking visits, look for whether readers can get far enough to judge the fit.
+
+# reddit/video-views
+Reddit Video views objective
+Plan a Reddit Video views campaign around a short product demo and use the account preview to confirm the format and playback.
+When should I use Reddit Video views?
+
+Choose Video views when seeing the demonstration matters. Frame the clip so the viewer can grasp the subject from the opening, even with the sound off.
+
+Pick a movement worth showing. The test might be how a piece locks, how a tool grips a board or how a part opens. Set the camera where the hand will not cover the change. Use a clearer angle if you need words over the whole clip to explain the action.
+
+The saved Reddit placement guide here covers a Feed image. Look at video choices in your own campaign to get the applicable limits. Read the objective name and the offered upload format in the setup. Compare the expected result with what the reporting view counts for that goal.
+
+## Show a clamp closing on a workbench
+
+Start with the clamp touching the board. Show a hand closing it, then hold the result for a moment. Keep the camera close enough to see the lever. Use a plain title in the post that describes the tool instead of asking readers to guess from a thumbnail.
+
+Watch the export on mute and skip forward to see whether each part is understandable. Check the account preview for crop and playback. Use what viewers watch to decide whether a different angle or shorter opening would make the demo clearer.
+
+# tiktok/app-promotion
+TikTok App promotion objective
+Use TikTok App promotion for installs or an action in the app, and plan a short clip that shows the feature behind the download.
+When should I use TikTok App promotion?
+
+Use it to get people to install an app or take a useful action inside it. Decide which action you care about, then show why someone would do it.
+
+Use the goal and format controls in TikTok Ads Manager to check the options you have. Plan around a feature someone can see in a short scene. A zoomed-out recording of a screen can make every word tiny. Cut closer to the part somebody needs to tap. Use a separate view for the result.
+
+Make the app store listing agree with what the clip shows. A person arriving from a video about a particular feature should be able to find it in the screenshots or first lines. Test the route from the ad preview into the store and then into the app.
+
+## Show a recipe app saving a shopping list
+
+Open on a recipe with its ingredients visible. Show the tap that sends them to the list, then show the list ready to use. Leave enough space for captions and controls around the phone in the frame.
+
+Follow the preview to the store listing. Ask someone who has not used the app to try the same step. If they cannot find it, fix the creative or the destination before expecting an install count to tell you whether they used the feature. Keep your action choice clear in the reporting.
+
+# tiktok/community-interaction
+TikTok Community interaction objective
+Choose TikTok Community interaction for follows, profile visits or live promotion, and connect the product clip to the account people see next.
+When should I use TikTok Community interaction?
+
+Use it when the next action is on TikTok, such as following an account or visiting its page. Give people a credible reason to come back.
+
+The saved objective note includes profile visits, followers and live promotion. Pick the action that fits the content people will see. If the ad asks for a follow, the account should show related posts a viewer would want later. Open the profile from the draft before sending people there.
+
+A short product clip can introduce a recurring subject. Make the clip itself helpful. Leave something useful on the profile if they want another tip. If the campaign offers Spark, read the actual post caption and check its context instead of assuming you can replace the words in the ad editor.
+
+## Invite people to follow a maker of fabric tool rolls
+
+Show one way to lay out the tools before rolling them up. Invite viewers who want more packing ideas to visit the account. Put a useful setup video near the top so the next clip answers the same kind of question.
+
+Tap through from the ad preview. Read the profile as a first visitor and see whether the account clearly belongs to the maker in the clip. If the profile has little related content, post something the audience can use before asking them to follow it.
+
+# tiktok/lead-generation
+TikTok Lead generation objective
+Use TikTok Lead generation for an inquiry or contact, and join the opening demo to a clear form and a useful reply.
+When should I use TikTok Lead generation?
+
+Use it to collect people who want to hear from you about the product. Show what they get from leaving details and how the follow-up works.
+
+Look at the destinations available in the campaign before writing the call to action. Plan for the form to open on a phone. Answer the first question in the video, then use the form for a detail you need to make contact. Avoid making someone repeat details they just entered elsewhere.
+
+A demonstration can set up the inquiry better than showing a generic brand image. Show the task, the tool and the sort of question you can answer. Test the form through to confirmation as a person who has watched only the early part of the ad.
+
+## Collect interest in a portable print station
+
+Show the station set up on a folding table and ready to print a product label. Offer a checklist for setting it up at an event or a call to discuss the right configuration. Ask for an email and the detail your team needs to reply.
+
+Open the form from the preview, send a test entry and check the message the person receives. Review how many requests are useful enough to follow up. If people wanted a price list while you offered equipment advice, rewrite the invitation so the form matches their expectation.
+
+# tiktok/reach
+TikTok Reach objective for product awareness
+Use TikTok Reach when a new audience should recognize a product, and plan a video that lands its message early in the feed.
+When should I choose TikTok Reach?
+
+Choose Reach when you want more people to see the message. Make the first view enough to tell them which product it is and why it might matter.
+
+Start with a clear scene rather than a slow introduction. Think about the result people can recognize even if they scroll away quickly. A person can see a container close or a light turn on without reading a long caption. Add the name near the visible action.
+
+Keep the first round of creative easy to compare. If you change the opening scene and the product promise together, the result will be hard to explain. Review what people can see in the preview when it has caption text and controls around the clip. Save alternate shots before you trim.
+
+## Introduce a lunch bag with a wide zipper opening
+
+Open with a container being placed in the bag and the zipper easy to see. Keep the inside of the bag lit so the shape shows up. Use the first line of the caption to name the item. Leave other details for another shot or the page.
+
+Test whether someone who sees only the opening knows what is for sale. If they think the ad is for the container, frame the bag closer. Use the preview to see how the label sits across the actual video and adjust the export.
+
+# tiktok/sales
+TikTok Sales objective for product orders
+Use TikTok Sales to drive a product purchase and check whether the creative and destination make the same offer inside or outside the app.
+When should I choose TikTok Sales?
+
+Use it when you want people to buy a product from a TikTok Shop, a website or an app. Check which buying path your campaign supports.
+
+Plan the thing a person buys before shooting the video. Show the version, color or bundle that appears in the destination. If the clip shows an accessory, make it clear whether that part comes with the item. Keep the product visible so a shopper can connect what they saw with the listing.
+
+Test the order path for the destination you choose. Review where the clip places the offer and where the preview puts the button or link. Compare TikTok Shop and a site only where both are offered in your setup. Measure the purchase where the selected route actually happens.
+
+## Sell a rolling carry case for chargers
+
+Show the case open with the products that fit inside it. Include a view of it rolled up. Keep the chargers as examples so the packaging on the destination can plainly say which parts come with the case.
+
+Follow the preview to the listing and try choosing the size shown. Confirm which screen tells you the order is done. Read the campaign results with that point in mind. If the video earns interest but people see the wrong size on arrival, fix the route before polishing the clip.
+
+# tiktok/traffic
+TikTok Traffic objective for site and app visits
+Choose TikTok Traffic to send interested viewers to a useful page or app destination, and check the path from the actual ad preview.
+When should I use TikTok Traffic?
+
+Choose Traffic when the next useful step is opening a page on your site or in an app. Use the video to make that step worth taking.
+
+Start the clip by showing the thing that prompts a question. Give the viewer a way to answer it after clicking. If an ad shows a shelf bracket moving, the next page can explain which shelves fit. Send them straight to that view. A general store link leaves them to find the part again.
+
+TikTok in-feed and Spark handle caption text differently. Use the guide for the format you choose and check the real destination control in the campaign preview. Keep the link in the right place for the format rather than depending on someone to copy a caption.
+
+## Send viewers to a jacket fit guide
+
+Show how the jacket sits at the shoulder and wrist. Invite the viewer to check the fit guide if they want to compare sizes. Link to the page where the diagram is easy to see. Use the same product and color on the first screen if you can.
+
+Open the link from the ad on a phone and find the measurements. Remove any step that makes someone choose the jacket again. Decide what a useful visit looks like before using traffic results to decide whether to change the clip.
+
+# tiktok/video-views
+TikTok Video views objective for product demos
+Use TikTok Video views when people need to watch a product in action, and plan a clip whose opening makes the payoff clear.
+When should I choose TikTok Video views?
+
+Use Video views when seeing the demonstration is a useful outcome. Choose a product action that holds attention long enough to show the result.
+
+Write the clip around a change someone can see. Open with the situation they recognize and then give them a reason to stay. Keep the product in frame while the change happens. If the action sits outside the crop, move the camera before using a long caption to explain it.
+
+Check the result with the sound off and look at the space the caption uses. Keep the wording near a still part of the background so it is readable. Use the preview for the format you selected. A Spark post brings its caption from the original clip and may call for a different edit.
+
+## Show a folding grocery tote opening from its pouch
+
+Start on the small pouch in a hand. Pull the folded bag out and show it open beside a few items it can hold. Cut closer when you need to show how the pouch stays with the bag.
+
+After exporting, watch the opening at full speed. If people could mistake the pouch for a wallet, open it earlier in the cut. Use watch results to learn whether people reached the reveal. Test a clip with a cleaner first shot before rewriting the whole ad.
+
+# x/app-installs
+X App installs objective for product ads
+Use X App installs to send people to an app store listing, and prepare a post that shows the feature behind the download.
+When should I choose X App installs?
+
+Use it when the new user should get the app from a store listing. Give the viewer a reason to install by showing what they can do after opening it.
+
+Read the first lines of the post and the first screenshot of the listing together. The same name and feature should show in both places. A screenshot of an entire phone is often too small to read in an image card. Choose the important screen area or use a clip where the action is big enough to see.
+
+Look at the app destination and format settings as you set up the campaign. The card that opens the store may have controls different from a standard website card. Start from the available options before finishing the copy. Check the short post once the link is in place.
+
+## Advertise an app that tracks plant light
+
+Show the part where a person saves a note about a window. Add a short line about the problem the app helps solve. The store listing should show the same feature close enough to the start that the visitor can find it.
+
+Follow the destination on a phone the listing supports. Install or open the app through the preview as far as you can and look for the feature. If an install is the result you need, read that result with the route you tested in mind.
+
+# x/engagement
+X Engagement objective for product posts
+Use the X Engagement goal to prompt a response to your product post, and prepare a useful reply and a way to read the results.
+When should I choose X Engagement?
+
+Pick Engagement when a response to the post is useful. Ask a question people can answer from their own experience. The saved X guide suggests automatic bidding for delivery.
+
+A short post works when the point is clear without following a link. Put the item or question first and leave room for a response. If the image shows the context, let the words give people a way in. Avoid putting a request to buy ahead of the question if you want people to talk.
+
+Decide which kinds of responses tell you something. Read a reply for the actual question a person asks, not just as another item in a count. When an answer needs a link, send it to the right detail. Keep that answer close to what the original ad offered.
+
+## Ask how people keep extension cords tidy
+
+Show the holder beside a cord in a small workspace. Ask where people put the cord when they are done using it. If the post attaches an image, keep the first line useful for someone who does not stop at it.
+
+Look at the preview and try to answer the question yourself. If it sounds like a request for praise, make it about the task. Use recurring questions as clues to which fit or mounting details might belong in a later ad.
+
+# x/pre-roll-views
+X Pre-roll views objective
+See what X Pre-roll views is for and how to edit a product video that can make sense before another publisher's content.
+When should I choose X Pre-roll views?
+
+Choose it to run a video ahead of publisher or creator videos in the placements X offers. Make the ad understandable to someone who came to watch something else.
+
+Show the object and what it does right up front. A viewer who has not seen the post before should be able to identify it from the video. Place the name in the frame or say it while the product appears. Review the opening on mute because the name should still be easy to find.
+
+Check the files and controls offered under the goal. The saved X promoted video post guide is a useful comparison for an ordinary timeline post. Confirm the actual pre-roll requirements in your own setup before assuming a file built for the timeline will work the same way here.
+
+## Show a folding music stand on a small stage
+
+Start with the part that goes from folded to open. Show a sheet sitting on the stand so the product's purpose is clear. End on a simple view of the item packed up. Keep the product name readable while the picture is still.
+
+Play the first part of the clip beside an unrelated video to see if the change is easy to follow. If the first shot could be an empty stage, replace it with the stand already in hand. Check the duration of the revised file before returning to the account preview.
+
+# x/reach
+X Reach objective for product awareness
+Use X Reach to introduce a product to more people, with a post built around a recognizable photo and a short name.
+When should I use the X Reach objective?
+
+Choose Reach when you want more distinct people to see the message. Give a new reader enough information to recognize the product in a quick pass.
+
+Pick a feature people can see. A line that talks about a small detail should go with a picture where that detail is visible. Keep the name close to the feature so people can connect them. A text post can also work if the sentence is vivid enough to make the idea clear on its own.
+
+The saved goal note describes reaching unique people within the budget. Watch for the difference between an impression count and learning whether people recognize the item. Start by making sure the creative gives potential readers an introduction they can remember.
+
+## Introduce a weatherproof case for field notes
+
+Show the closed case next to a notebook on a wet table. If the case is the product, keep it larger and easier to identify than the book. Write a short opening line that names it. Only use a claim the product page explains.
+
+Review the picture at timeline size and make sure the outline of the case is clear. Ask someone to read the first line, then look away and name the product. Use the result as a check on the ad's clarity before comparing campaign delivery.
+
+# x/video-views
+X Video views objective for product demos
+Use X Video views for a product demo people should watch, and check the saved bidding note, opening shot and thumbnail.
+When should I choose X Video views?
+
+Choose it when watching the clip is the useful action. Show the task early and check how the campaign counts impressions and video views for its chosen bid.
+
+Make the opening ask a small question the next shot answers. A clear view of a loose part quickly leads to seeing it fastened. Put identifying words close to the place people should look. The first frame should be useful on its own if playback has not started yet.
+
+Keep the post short enough to support the clip. Use the link budget from the placement guide if you include a destination. A clear thumbnail can show the result without hiding the product. Confirm the ad format in the campaign preview before making more edits based on a different X format.
+
+## Demo a folding hanger for a store display
+
+Use a close shot of the hanger in hand. Show it opening and supporting an item. Use the final frame to show it hanging straight. Pick a thumbnail where the hinge and the displayed item can both be seen.
+
+Play the video without sound and check whether the first action is already clear. If the opening lingers on the logo, move the logo to the action. Inspect the exported file and use view data to check whether viewers see the action you cut the video to show.
+
+# x/website-traffic
+X Website traffic objective
+Use X Website traffic to lead readers to a helpful product page, and plan how to check the link, card and useful site action.
+When should I choose X Website traffic?
+
+Choose Website traffic when people should visit a page to learn more or take a next step. The saved X campaign list ties it to the visit and does not list a distinct website conversion goal.
+
+Put the link in a draft before trimming the copy. Set the visible card or text so readers know which page will open. Show a result the viewer can learn how to get. Make that part of the page easy to find. A busy page can make the reader forget which question the ad raised.
+
+Check the objective and billing options shown in your account. A useful visit depends on what the page offers. If the site measures actions after the click, use that result to understand the traffic and confirm how the campaign reports it.
+
+## Send readers to a fitting guide for desk casters
+
+Use a short post about checking which stem fits their chair. Put a simple photo of the stem in the card and send the link to a chart with matching photos. Write the product family in the title so the chart feels like the page they expected.
+
+Try the link from the preview and find a fit on a phone. If the chart hides the pictures off the side, improve the page before changing the headline. Decide which detail makes the visit useful and use it to review the destination.
+
+# youtube/leads
+YouTube Leads objective for product inquiries
+Plan a YouTube Leads video around an inquiry, then confirm the destination and form available in your Google Ads campaign.
+When should I choose the YouTube Leads objective?
+
+Use Leads when a viewer should ask a question or send information you can respond to. Set up a clear request before building the video.
+
+The saved objective note describes video formats that drive forms or inquiries. Check the formats your account offers under the goal. A particular text field may not appear around every video. Put enough of the invitation into the clip for someone to understand it even if the display leaves text out.
+
+A lead has to be useful to both sides. Give a viewer a reason to ask and collect the detail you need to reply. Test the full path on a phone. If the form is longer than the offer merits, make it easier to complete before sending more viewers there.
+
+## Offer a quote for a workshop extraction hood
+
+Open with the hood above a work area. Show the space it covers. Invite someone to request a quote for their own setup and tell them which measurement to have ready. Show a short product name on screen so they can match the page to the video.
+
+Send a practice inquiry from the destination. Check that the reply can answer the request with the information provided. If the offer needs a site photo, show where to take it and explain that step on the page.
+
+# youtube/product-and-brand-consideration
+YouTube Product and brand consideration objective
+See when YouTube Product and brand consideration fits a product demo, and plan how a thumbnail and opening can deliver its promise.
+When should I choose YouTube Product and brand consideration?
+
+Use it when viewers should consider how a product might help them. The saved Google Ads note points to in-feed video and bidding by views for that plan.
+
+Give people a reason to open the video. Think of a question the title and thumbnail can raise together. Start by paying off that promise. If the video spends a long time on the brand before showing the answer, someone may leave with the same question they had when they clicked.
+
+The in-feed headline can be shortened or absent on some surfaces. Keep the core idea close to the start of the title and visible in the thumbnail. In the clip, use an early scene to show how the product works. See which choice the goal screen and campaign preview offer.
+
+## Help shoppers compare a mortar mixing paddle
+
+Show the paddle next to the material it is designed to mix. Start the title with that use. Open the video with a shot of the mixture changing, then explain what makes the paddle suitable for that task. End with a view of the finished result.
+
+Try opening it from the preview. If the thumbnail appears without the rest of the description, check that it still shows a reason to watch. Review the results as a test of interest in the demonstration.
+
+# youtube/sales
+YouTube Sales objective for video ads
+Use YouTube Sales when a video should lead to an order, and plan the offer, supported ad format and path from the clip to checkout.
+When should I use YouTube Sales?
+
+Choose Sales when you want a completed purchase or other sale action. Test the path from the video to the point where you count it.
+
+The saved goal note describes bidding for conversions. Pick the event and the destination in the campaign before finishing the edit. A clip can do a fine job demonstrating the item while leaving the next step hard to find. Give the same offer in the video and on the listing.
+
+A purchase campaign needs a product a person can buy. Confirm that the model shown in the video is available on the page. If the campaign offers several video formats, preview your edit in the one you plan to use. Make the product and the invitation visible in the video itself.
+
+## Sell an insulated cover for a water jug
+
+Show the cover fit around the jug and the handle still easy to reach. Put the correct fit information on the product listing. Use a short spoken name or label so viewers know they found the same part when they get to the page.
+
+Test the preview link and choose the shown item. Follow it through the sale and check which action shows up. If a buyer cannot tell whether the jug is included, clarify the picture and copy or update the page before paying for more visits.
+
+# youtube/website-traffic
+YouTube Website traffic objective
+Use YouTube Website traffic to send viewers to a relevant product page and make sure they can get the detail promised in the video.
+When should I choose YouTube Website traffic?
+
+Use Website traffic when the next useful action is a site visit. Show what makes the page worth opening and send the viewer to that part of the site.
+
+A short video can start an explanation that the site completes. Put the product name and the use in the opening. Make the click point to the fitting chart, how-to page or comparison the clip mentions. Confirm how the campaign format presents that click in its preview.
+
+Set an expectation for the visit. A request to read about storage should show storage information near the front of the page. Read it from a phone with the ad fresh in mind. A visitor should see a match between the clip and the site without remembering every word.
+
+## Bring viewers to a guide for wall-mounted drying arms
+
+Show the arms folded against the wall and then extended. Invite viewers to check the wall space they need. Link to the page with the drawing and enough information to choose a model. Put the drawing near the main view of the product.
+
+Follow the preview's link and try to answer the question the clip raises. If the diagram is hard to find, fix that detail before cutting more scenes. Use traffic to see how many people arrive where you intended.
+
+# youtube/youtube-reach-views-and-engagements
+YouTube reach, views and engagements objective
+Find the newer Google Ads label for YouTube awareness, and choose a video format around the kind of viewer response you want.
+What is the YouTube reach, views, and engagements goal?
+
+This is Google's updated label for Awareness and consideration in YouTube campaign setup. Use it to plan how people first see the brand, watch a demo or respond to a video.
+
+Pick a result before choosing the clip. A short reminder can show the product name in a single action. A deeper demonstration can give a viewer time to understand a feature. Read the format options in your campaign and choose the creative the goal asks for. Follow the newer label if an older guide shows a different menu name.
+
+The saved notes also mention the option to create a campaign without goal guidance. That option may help you find a format before deciding how to measure delivery. In every case, use the format and bid shown on your own screen to tell which view or action the setup counts.
+
+## Introduce a removable rack for a hatchback
+
+Show the rack already fitted, then the part that detaches. Cut a quick name and product shot for a reminder. Make a separate edit that spends time on the removal if people need to see how it works.
+
+Preview both clips and make sure the name and product match. Measure their duration after export. When viewing results, read each against the job you gave that version. A short reminder carries recognition. The demo needs people to stay for the useful step.

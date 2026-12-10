@@ -1,0 +1,79 @@
+{
+  "key": "google",
+  "name": "Google Ads",
+  "manager_name": "Google Ads",
+  "source_url": "https://support.google.com/google-ads/answer/7684791",
+  "placements": [
+    {
+      "key": "search_rsa",
+      "name": "Search: responsive search ad",
+      "verified_on": "2026-08-09",
+      "source_url": "https://support.google.com/google-ads/answer/7684791",
+      "headline_chars": 30,
+      "primary_text_chars": 90,
+      "min_headlines": 3,
+      "max_headlines": 15,
+      "min_descriptions": 2,
+      "max_descriptions": 4,
+      "path_chars": 15,
+      "double_width_note": "In Korean, Japanese and Chinese every character counts as two.",
+      "file_types": [],
+      "max_file_size_mb": null,
+      "rule_labels": {
+        "headline_chars": "Characters per headline",
+        "primary_text_chars": "Characters per description",
+        "description_chars": "Description character cap"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "key": "SALES",
+      "name": "Sales",
+      "for": [
+        "conversion"
+      ]
+    },
+    {
+      "key": "LEADS",
+      "name": "Leads",
+      "for": [
+        "consideration",
+        "conversion"
+      ]
+    },
+    {
+      "key": "WEBSITE_TRAFFIC",
+      "name": "Website traffic",
+      "for": [
+        "consideration"
+      ]
+    },
+    {
+      "key": "BRAND_AWARENESS",
+      "name": "Awareness and consideration",
+      "for": [
+        "awareness"
+      ]
+    }
+  ],
+  "special_ad_categories": {
+    "note": "Google groups housing, employment and credit under restricted categories. The exact targeting restrictions are unverified.",
+    "categories": [
+      {
+        "key": "HOUSING",
+        "trigger": "property sale, rental, or mortgage"
+      },
+      {
+        "key": "EMPLOYMENT",
+        "trigger": "jobs and recruitment"
+      },
+      {
+        "key": "CREDIT",
+        "trigger": "credit, loans and financing"
+      }
+    ],
+    "verified_on": null,
+    "source_url": "https://support.google.com/adspolicy/answer/11299833"
+  }
+}

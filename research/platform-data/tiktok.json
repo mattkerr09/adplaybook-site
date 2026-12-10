@@ -1,0 +1,127 @@
+{
+  "key": "tiktok",
+  "name": "TikTok",
+  "manager_name": "TikTok Ads Manager",
+  "source_url": "https://ads.tiktok.com/help/article/tiktok-auction-in-feed-ads",
+  "placements": [
+    {
+      "key": "in_feed_video",
+      "name": "For You feed: in-feed video (non-Spark)",
+      "verified_on": "2026-08-10",
+      "source_url": "https://ads.tiktok.com/help/article/tiktok-auction-in-feed-ads",
+      "headline_chars": null,
+      "primary_text_chars": null,
+      "primary_text_max_chars": null,
+      "file_types": [
+        ".mp4",
+        ".mov",
+        ".mpeg",
+        ".3gp",
+        ".avi"
+      ],
+      "max_file_size_mb": 500,
+      "recommended_resolution": "540 x 960 or larger",
+      "aspect_ratio": "9:16",
+      "other_aspect_ratios": [
+        "16:9 horizontal, 960 x 540 or larger",
+        "1:1 square, 640 x 640 or larger"
+      ],
+      "min_bitrate_kbps": 516,
+      "account_name_chars": 20,
+      "account_name_note": "10 characters in Chinese, Japanese or Korean.",
+      "profile_photo_note": "98 x 98px, 1:1, under 50 KB, with a 66 x 66px safe zone.",
+      "rule_labels": {
+        "recommended_resolution": "Minimum size for the vertical shape"
+      },
+      "rule_notes": {
+        "Ad caption": "No character count stated. The caption does not support clickable links, @ mentions or hashtags.",
+        "Video duration cap": "Up to 10 minutes."
+      }
+    },
+    {
+      "key": "spark_ad",
+      "name": "For You feed: Spark Ad (boosted organic post)",
+      "verified_on": "2026-08-10",
+      "source_url": "https://ads.tiktok.com/help/article/tiktok-auction-in-feed-ads",
+      "headline_chars": null,
+      "primary_text_chars": null,
+      "file_types": [
+        ".mp4",
+        ".mov"
+      ],
+      "rule_notes": {
+        "Visible caption": "Taken from the original post. Up to 4 lines can show.",
+        "Duration": "No duration restriction in the saved Spark rule."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "key": "REACH",
+      "name": "Reach",
+      "for": [
+        "awareness"
+      ],
+      "description": "Show your ad to the maximum number of people."
+    },
+    {
+      "key": "TRAFFIC",
+      "name": "Traffic",
+      "for": [
+        "consideration"
+      ],
+      "description": "Send more people to a destination on your website or app."
+    },
+    {
+      "key": "VIDEO_VIEWS",
+      "name": "Video views",
+      "for": [
+        "awareness",
+        "consideration"
+      ],
+      "description": "Get more views and engagement for your video ads from an audience most likely to pay attention."
+    },
+    {
+      "key": "COMMUNITY_INTERACTION",
+      "name": "Community interaction",
+      "for": [
+        "consideration",
+        "retention"
+      ],
+      "description": "Get more followers, profile visits, page visits or promote your livestream."
+    },
+    {
+      "key": "LEAD_GENERATION",
+      "name": "Lead generation",
+      "for": [
+        "consideration",
+        "conversion"
+      ],
+      "description": "Collect leads for your business."
+    },
+    {
+      "key": "SALES",
+      "name": "Sales",
+      "for": [
+        "conversion"
+      ],
+      "description": "Sell products from your TikTok Shop, website, and app."
+    },
+    {
+      "key": "APP_PROMOTION",
+      "name": "App promotion",
+      "for": [
+        "conversion"
+      ],
+      "description": "Get more people to install and take desired actions in your app cost effectively."
+    }
+  ],
+  "objectives_verified_on": "2026-08-10",
+  "objectives_source_url": "https://ads.tiktok.com/help/article/choose-right-objective",
+  "special_ad_categories": {
+    "note": "The category list and targeting restrictions are unverified.",
+    "categories": [],
+    "verified_on": null,
+    "source_url": null
+  }
+}

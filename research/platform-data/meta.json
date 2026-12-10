@@ -1,0 +1,127 @@
+{
+  "key": "meta",
+  "name": "Meta (Facebook and Instagram)",
+  "manager_name": "Meta Ads Manager",
+  "source_url": "https://www.facebook.com/business/ads-guide",
+  "placements": [
+    {
+      "key": "facebook_feed_image",
+      "name": "Facebook Feed: image",
+      "verified_on": "2026-08-09",
+      "source_url": "https://www.facebook.com/business/ads-guide/image/facebook-feed",
+      "primary_text_chars": 150,
+      "headline_chars": 27,
+      "description_chars": null,
+      "recommended_resolution": "1440 x 1800",
+      "aspect_ratio": "4:5",
+      "aspect_ratio_tolerance": "3%",
+      "min_width_px": 600,
+      "file_types": [
+        "JPG",
+        "PNG"
+      ],
+      "max_file_size_mb": 30,
+      "rule_labels": {
+        "headline_chars": "Headline text target",
+        "primary_text_chars": "Primary text upper target"
+      },
+      "rule_notes": {
+        "Primary text guidance": "50 to 150 characters.",
+        "Description": "The placement guide does not give a description limit."
+      }
+    },
+    {
+      "key": "instagram_feed_image",
+      "name": "Instagram Feed: image",
+      "verified_on": "2026-08-09",
+      "source_url": "https://www.facebook.com/business/ads-guide/image/instagram-feed",
+      "primary_text_chars": 125,
+      "headline_chars": 40,
+      "description_chars": null,
+      "recommended_resolution": "1440 x 1800",
+      "aspect_ratio": "4:5",
+      "aspect_ratio_tolerance": "1%",
+      "min_width_px": 500,
+      "min_aspect_ratio": "400 x 500",
+      "max_aspect_ratio": "191 x 100",
+      "max_hashtags": 30,
+      "file_types": [
+        "JPG",
+        "PNG"
+      ],
+      "max_file_size_mb": 30,
+      "rule_labels": {
+        "headline_chars": "Headline text target",
+        "primary_text_chars": "Primary text target"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "key": "OUTCOME_SALES",
+      "name": "Sales",
+      "for": [
+        "conversion"
+      ]
+    },
+    {
+      "key": "OUTCOME_LEADS",
+      "name": "Leads",
+      "for": [
+        "consideration",
+        "conversion"
+      ]
+    },
+    {
+      "key": "OUTCOME_TRAFFIC",
+      "name": "Traffic",
+      "for": [
+        "consideration"
+      ]
+    },
+    {
+      "key": "OUTCOME_ENGAGEMENT",
+      "name": "Engagement",
+      "for": [
+        "consideration"
+      ]
+    },
+    {
+      "key": "OUTCOME_AWARENESS",
+      "name": "Awareness",
+      "for": [
+        "awareness"
+      ]
+    },
+    {
+      "key": "OUTCOME_APP_PROMOTION",
+      "name": "App promotion",
+      "for": [
+        "conversion"
+      ]
+    }
+  ],
+  "special_ad_categories": {
+    "note": "The notes flag age, gender, ZIP code and some detailed targeting options. The exact restrictions for each category are unverified.",
+    "categories": [
+      {
+        "key": "HOUSING",
+        "trigger": "property sale, rental, mortgage, or homeowner insurance"
+      },
+      {
+        "key": "EMPLOYMENT",
+        "trigger": "jobs, internships, certification programmes"
+      },
+      {
+        "key": "CREDIT",
+        "trigger": "credit cards, loans, vehicle finance, long-term financing"
+      },
+      {
+        "key": "SOCIAL_ISSUES_ELECTIONS_POLITICS",
+        "trigger": "elections, politics, or legislative social issues"
+      }
+    ],
+    "verified_on": null,
+    "source_url": "https://www.facebook.com/business/help/298000447747885"
+  }
+}

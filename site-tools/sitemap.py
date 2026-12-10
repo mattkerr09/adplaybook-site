@@ -163,6 +163,19 @@ def sitemap_entry(url, day):
     return f"<url><loc>{escape(url)}</loc><lastmod>{day}</lastmod></url>"
 
 
+def merge_urls(path, updates):
+    """Add or update guide routes while keeping the existing sitemap dates and format."""
+    original = path.read_text(encoding="utf-8")
+    entries = saved_dates(path) | updates
+    rows = [sitemap_entry(url, entries[url]) for url in sorted(entries)]
+    declaration, opening, _ = original.partition('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">')
+    if not opening:
+        raise ValueError(f"Missing urlset in {path}")
+    if "\n" in original.rstrip():
+        return declaration + opening + "\n" + "\n".join(f"  {row}" for row in rows) + "\n</urlset>\n"
+    return declaration + opening + "".join(rows) + "</urlset>" + ("\n" if original.endswith("\n") else "")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("site")

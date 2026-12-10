@@ -2,6 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://adplaybook.app/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://adplaybook.app/about/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://adplaybook.app/ad-categories/google/credit/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/ad-categories/google/employment/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/ad-categories/google/housing/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/ad-categories/meta/credit/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/ad-categories/meta/employment/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/ad-categories/meta/housing/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/ad-categories/meta/social-issues-elections-politics/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://adplaybook.app/check/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://adplaybook.app/contact/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://adplaybook.app/download/</loc><lastmod>2026-11-30</lastmod></url>
@@ -47,19 +54,115 @@
   <url><loc>https://adplaybook.app/learn/why-square-isnt-always-safe/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://adplaybook.app/learn/x-link-costs-23-characters/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://adplaybook.app/learn/youtube-bumper-remarketing/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/google/awareness-and-consideration/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/google/leads/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/google/sales/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/google/website-traffic/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/linkedin/brand-awareness/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/linkedin/engagement/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/linkedin/job-applicants/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/linkedin/lead-generation/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/linkedin/video-views/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/linkedin/website-conversions/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/linkedin/website-visits/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/meta/app-promotion/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/meta/awareness/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/meta/engagement/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/meta/leads/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/meta/sales/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/meta/traffic/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/pinterest/brand-awareness/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/pinterest/consideration/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/pinterest/leads/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/pinterest/sales/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/pinterest/video-completion/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/reddit/brand-awareness/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/reddit/conversions/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/reddit/lead-generation/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/reddit/traffic/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/reddit/video-views/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/tiktok/app-promotion/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/tiktok/community-interaction/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/tiktok/lead-generation/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/tiktok/reach/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/tiktok/sales/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/tiktok/traffic/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/tiktok/video-views/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/x/app-installs/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/x/engagement/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/x/pre-roll-views/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/x/reach/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/x/video-views/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/x/website-traffic/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/youtube/leads/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/youtube/product-and-brand-consideration/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/youtube/sales/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/youtube/website-traffic/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/objectives/youtube/youtube-reach-views-and-engagements/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://adplaybook.app/offline/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://adplaybook.app/pricing/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://adplaybook.app/privacy/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://adplaybook.app/specs/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://adplaybook.app/specs/google/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://adplaybook.app/specs/linkedin/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://adplaybook.app/specs/meta/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/google/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/google/demand-gen-image-landscape/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/google/demand-gen-image-square/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/google/performance-max-image-landscape/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/google/performance-max-image-portrait/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/google/performance-max-image-square/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/google/performance-max-landscape-video/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/google/performance-max-logo-image-square/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/google/performance-max-logo-image-wide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/google/performance-max-square-video/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/google/performance-max-vertical-video/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/google/responsive-display-image-landscape/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/google/responsive-display-image-square/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/google/responsive-display-logo-image-square/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/google/responsive-display-logo-image-wide/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/google/search-rsa/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/linkedin/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/linkedin/carousel-feed/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/linkedin/single-image-feed/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/linkedin/text-ad/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/meta/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/meta/facebook-feed-image/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/meta/facebook-feed-video/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/meta/facebook-reels-image/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/meta/facebook-right-column-image/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/meta/facebook-stories-image/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/meta/instagram-feed-image-portrait/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/meta/instagram-feed-image-square/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/meta/instagram-feed-video/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/meta/instagram-reels-image/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/meta/instagram-stories-image/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/meta/meta-reels-video/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/meta/meta-stories-video/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://adplaybook.app/specs/microsoft-advertising/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://adplaybook.app/specs/pinterest/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://adplaybook.app/specs/reddit/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://adplaybook.app/specs/tiktok/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://adplaybook.app/specs/x/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://adplaybook.app/specs/youtube/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/pinterest/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/pinterest/collections/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/pinterest/standard-pin/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/pinterest/video-pin/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/reddit/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/reddit/feed-image/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/tiktok/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/tiktok/spark-ad/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/tiktok/tiktok-ad-network-image-landscape/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/tiktok/tiktok-ad-network-image-square/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/tiktok/tiktok-ad-network-image-vertical/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/tiktok/tiktok-carousel-image-landscape/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/tiktok/tiktok-carousel-image-square/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/tiktok/tiktok-carousel-image-vertical/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/tiktok/tiktok-in-feed-non-spark-video/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/x/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/x/promoted-post-image/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/x/promoted-post-video/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/x/text-post/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/youtube/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/youtube/non-skippable-in-stream/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/youtube/youtube-bumper-video/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/youtube/youtube-in-feed-video/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/youtube/youtube-shorts-video/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/youtube/youtube-skippable-in-stream-video/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://adplaybook.app/specs/youtube/youtube-square-video/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://adplaybook.app/strategies/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://adplaybook.app/strategies/category-education/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://adplaybook.app/strategies/community-native/</loc><lastmod>2026-11-30</lastmod></url>

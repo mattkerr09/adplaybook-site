@@ -1,0 +1,153 @@
+{
+  "key": "linkedin",
+  "name": "LinkedIn",
+  "manager_name": "LinkedIn Campaign Manager",
+  "source_url": "https://www.linkedin.com/help/lms/answer/a426534/single-image-ads-advertising-specifications",
+  "placements": [
+    {
+      "key": "single_image_feed",
+      "name": "Feed: single image",
+      "verified_on": "2026-08-10",
+      "source_url": "https://www.linkedin.com/help/lms/answer/a426534/single-image-ads-advertising-specifications",
+      "headline_chars": 70,
+      "headline_max_chars": 200,
+      "primary_text_chars": 150,
+      "primary_text_max_chars": 3000,
+      "description_chars": 100,
+      "description_max_chars": 300,
+      "ad_name_chars": 255,
+      "destination_url_chars": 2000,
+      "file_types": [
+        "JPG",
+        "PNG",
+        "GIF"
+      ],
+      "max_file_size_mb": 5,
+      "recommended_resolution": "1200 x 628",
+      "aspect_ratio": "1.91:1",
+      "other_aspect_ratios": [
+        "1:1 square, recommended 1200 x 1200 (min 360 x 360, max 4320 x 4320)",
+        "4:5 vertical, recommended 720 x 900 (min 360 x 640, max 2430 x 4320)"
+      ],
+      "max_image_size": "7680 x 4320",
+      "rule_labels": {
+        "headline_chars": "Headline visibility target",
+        "primary_text_chars": "Introductory text visibility target",
+        "description_chars": "Description visibility target"
+      }
+    },
+    {
+      "key": "carousel_feed",
+      "name": "Feed: carousel",
+      "verified_on": "2026-08-10",
+      "source_url": "https://www.linkedin.com/help/lms/answer/a424609",
+      "primary_text_chars": 150,
+      "primary_text_max_chars": 255,
+      "ad_name_chars": 255,
+      "headline_chars": null,
+      "cards_min": 2,
+      "cards_max": 10,
+      "file_types": [
+        "JPG",
+        "PNG",
+        "GIF (non-animated only)"
+      ],
+      "max_file_size_mb": 10,
+      "recommended_resolution": "1080 x 1080",
+      "aspect_ratio": "1:1",
+      "max_image_size": "4320 x 4320",
+      "rule_labels": {
+        "primary_text_chars": "Introductory text visibility target",
+        "headline_chars": "Card headline characters"
+      },
+      "rule_notes": {
+        "Visible card headline": "Up to two lines before the text is shortened.",
+        "Card image on screen": "LinkedIn scales it to 312 x 312 px."
+      }
+    },
+    {
+      "key": "text_ad",
+      "name": "Right rail: text ad",
+      "verified_on": "2026-08-10",
+      "source_url": "https://www.linkedin.com/help/lms/answer/a424609",
+      "headline_chars": 25,
+      "primary_text_chars": 75,
+      "ad_name_chars": 255,
+      "file_types": [
+        "JPG",
+        "PNG"
+      ],
+      "max_file_size_mb": 2,
+      "recommended_resolution": "100 x 100",
+      "aspect_ratio": "1:1",
+      "rule_labels": {
+        "headline_chars": "Headline character cap",
+        "primary_text_chars": "Description character cap"
+      },
+      "rule_notes": {
+        "Where it shows": "Desktop right rail."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "key": "BRAND_AWARENESS",
+      "name": "Brand awareness",
+      "for": [
+        "awareness"
+      ]
+    },
+    {
+      "key": "WEBSITE_VISITS",
+      "name": "Website visits",
+      "for": [
+        "consideration"
+      ]
+    },
+    {
+      "key": "ENGAGEMENT",
+      "name": "Engagement",
+      "for": [
+        "consideration"
+      ]
+    },
+    {
+      "key": "VIDEO_VIEWS",
+      "name": "Video views",
+      "for": [
+        "awareness",
+        "consideration"
+      ]
+    },
+    {
+      "key": "LEAD_GENERATION",
+      "name": "Lead generation",
+      "for": [
+        "consideration",
+        "conversion"
+      ]
+    },
+    {
+      "key": "WEBSITE_CONVERSIONS",
+      "name": "Website conversions",
+      "for": [
+        "conversion"
+      ]
+    },
+    {
+      "key": "JOB_APPLICANTS",
+      "name": "Job applicants",
+      "for": [
+        "conversion"
+      ]
+    }
+  ],
+  "objectives_verified_on": "2026-08-10",
+  "objectives_source_url": "https://www.linkedin.com/help/lms/answer/a424570",
+  "special_ad_categories": {
+    "note": "The category list and targeting restrictions are unverified.",
+    "categories": [],
+    "verified_on": null,
+    "source_url": null
+  }
+}

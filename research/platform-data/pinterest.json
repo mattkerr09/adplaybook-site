@@ -1,0 +1,119 @@
+{
+  "key": "pinterest",
+  "name": "Pinterest",
+  "manager_name": "Pinterest Ads Manager",
+  "source_url": "https://help.pinterest.com/en/business/article/pinterest-product-specs",
+  "placements": [
+    {
+      "key": "standard_pin",
+      "name": "Feed: standard Pin ad (image)",
+      "verified_on": "2026-08-10",
+      "source_url": "https://help.pinterest.com/en/business/article/pinterest-product-specs",
+      "headline_chars": 40,
+      "headline_max_chars": 100,
+      "primary_text_chars": 800,
+      "file_types": [
+        "PNG (recommended, sRGB)",
+        "JPEG"
+      ],
+      "max_file_size_mb": 20,
+      "recommended_resolution": "1000 x 1500",
+      "aspect_ratio": "2:3",
+      "rule_notes": {
+        "File size": "20 MB on desktop or 32 MB in the app.",
+        "Title in double-byte languages": "Only the first 30 characters may show.",
+        "Description visibility": "Does not appear in the feed or in a close view of an ad.",
+        "Crop in feed": "Taller images than the recommended shape may be cut off."
+      }
+    },
+    {
+      "key": "video_pin",
+      "name": "Feed: video Pin ad",
+      "verified_on": "2026-08-10",
+      "source_url": "https://help.pinterest.com/en/business/article/pinterest-product-specs",
+      "headline_chars": 40,
+      "headline_max_chars": 100,
+      "primary_text_chars": 800,
+      "file_types": [
+        "MP4",
+        "MOV",
+        "M4V"
+      ],
+      "max_file_size_mb": 2048,
+      "aspect_ratio": "2:3",
+      "rule_notes": {
+        "File size": "Up to 2 GB.",
+        "Video length": "4 seconds to 15 minutes. Suggested ad length is 6 to 15 seconds.",
+        "Other shapes": "Less tall than 1:2 and less wide than 1.91:1. Suggested shapes include 1:1, 2:3, 4:5 and 9:16.",
+        "Description visibility": "Does not appear to the viewer."
+      }
+    },
+    {
+      "key": "collections",
+      "name": "Feed: collections ad",
+      "verified_on": "2026-08-23",
+      "source_url": "https://help.pinterest.com/en/business/article/pinterest-product-specs",
+      "headline_chars": 40,
+      "headline_max_chars": 100,
+      "primary_text_chars": 800,
+      "max_file_size_mb": 10,
+      "aspect_ratio": "1:1 or 2:3",
+      "rule_notes": {
+        "File size": "10 MB for a static hero or secondary image.",
+        "Asset count": "1 hero, with at least 3 secondary items recommended and a maximum of 24.",
+        "Description visibility": "Does not appear on promoted Collections ads."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "key": "BRAND_AWARENESS",
+      "name": "Brand awareness",
+      "for": [
+        "awareness"
+      ],
+      "description": "Bid on CPM. Performance+ lets Pinterest manage bids."
+    },
+    {
+      "key": "VIDEO_COMPLETION",
+      "name": "Video completion",
+      "for": [
+        "awareness"
+      ],
+      "description": "Pinterest does not offer custom bidding for video completion."
+    },
+    {
+      "key": "CONSIDERATION",
+      "name": "Consideration",
+      "for": [
+        "consideration"
+      ],
+      "description": "Bid by cost per click for clicks within Pinterest. Outbound click bidding uses Performance+."
+    },
+    {
+      "key": "LEADS",
+      "name": "Leads",
+      "for": [
+        "consideration",
+        "conversion"
+      ],
+      "description": "Drive people to take actions like checkout, sign up, or add to cart on your website. Bid on target CPA."
+    },
+    {
+      "key": "SALES",
+      "name": "Sales",
+      "for": [
+        "conversion"
+      ],
+      "description": "Shopping campaigns. Bid on target CPA."
+    }
+  ],
+  "objectives_verified_on": "2026-08-10",
+  "objectives_source_url": "https://help.pinterest.com/en/business/article/campaign-objectives",
+  "special_ad_categories": {
+    "note": "The category list and targeting restrictions are unverified.",
+    "categories": [],
+    "verified_on": null,
+    "source_url": null
+  }
+}

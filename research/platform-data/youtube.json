@@ -1,0 +1,129 @@
+{
+  "key": "youtube",
+  "name": "YouTube",
+  "manager_name": "Google Ads",
+  "source_url": "https://support.google.com/google-ads/answer/6227733",
+  "placements": [
+    {
+      "key": "in_feed_video",
+      "name": "In-feed video ad (search results, watch next, Home feed)",
+      "verified_on": "2026-08-10",
+      "source_url": "https://support.google.com/google-ads/answer/6227733",
+      "headline_chars": 25,
+      "headline_max_chars": 100,
+      "primary_text_chars": 70,
+      "line_limit_chars": 35,
+      "rule_labels": {
+        "headline_chars": "Headline visibility target",
+        "primary_text_chars": "Total description characters",
+        "primary_text_max_chars": "Total description maximum"
+      },
+      "rule_notes": {
+        "Description layout": "Up to 2 lines. Each has a separate cap.",
+        "Text visibility": "Some devices shorten the headline. It is omitted on the desktop and TV watch page. The description is omitted on the desktop watch page and on TV.",
+        "Suggested duration": "15 to 20 seconds for awareness or 2 to 3 minutes for consideration.",
+        "When a view is charged": "On a click to watch, or after at least 10 seconds of autoplay in a Video View campaign."
+      }
+    },
+    {
+      "key": "skippable_in_stream",
+      "name": "Skippable in-stream (before, during or after another video)",
+      "verified_on": "2026-08-10",
+      "source_url": "https://support.google.com/google-ads/answer/2375464",
+      "headline_chars": null,
+      "primary_text_chars": null,
+      "rule_notes": {
+        "Skip point": "After 5 seconds.",
+        "Cost per view bidding": "After 30 seconds watched, the full video if shorter, or an interaction, whichever comes first.",
+        "Other saved bid types": "Target CPM, Target CPA and Maximize conversions charge by impressions."
+      }
+    },
+    {
+      "key": "non_skippable_in_stream",
+      "name": "Non-skippable in-stream",
+      "verified_on": "2026-08-10",
+      "source_url": "https://support.google.com/google-ads/answer/2375464",
+      "headline_chars": null,
+      "primary_text_chars": null,
+      "rule_notes": {
+        "Duration": "60 seconds or shorter. The format table gives 15 to 60 seconds depending on subtype.",
+        "Bid type": "Target CPM, based on impressions."
+      }
+    },
+    {
+      "key": "bumper",
+      "name": "Bumper (6 seconds, non-skippable)",
+      "verified_on": "2026-08-10",
+      "source_url": "https://support.google.com/google-ads/answer/2375464",
+      "headline_chars": null,
+      "primary_text_chars": null,
+      "rule_notes": {
+        "Duration": "6 seconds or shorter.",
+        "Bid type": "Target CPM, based on impressions."
+      }
+    },
+    {
+      "key": "shorts",
+      "name": "YouTube Shorts",
+      "verified_on": "2026-08-10",
+      "source_url": "https://support.google.com/google-ads/answer/2375464",
+      "headline_chars": null,
+      "primary_text_chars": null,
+      "rule_notes": {
+        "Duration": "No maximum in the saved format table. Google recommends more than 10 seconds."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "key": "YOUTUBE_REACH_VIEWS_ENGAGEMENTS",
+      "name": "YouTube reach, views, and engagements",
+      "for": [
+        "awareness",
+        "consideration"
+      ],
+      "description": "Google renamed Awareness and consideration to YouTube reach, views, and engagements. The goal still covers brand recognition."
+    },
+    {
+      "key": "PRODUCT_AND_BRAND_CONSIDERATION",
+      "name": "Product and brand consideration",
+      "for": [
+        "consideration"
+      ],
+      "description": "The objective in-feed video ads are built for, bid on CPV or target CPV."
+    },
+    {
+      "key": "LEADS",
+      "name": "Leads",
+      "for": [
+        "consideration",
+        "conversion"
+      ],
+      "description": "Video action formats for forms or inquiries."
+    },
+    {
+      "key": "WEBSITE_TRAFFIC",
+      "name": "Website traffic",
+      "for": [
+        "consideration"
+      ],
+      "description": "Send viewers to the website."
+    },
+    {
+      "key": "SALES",
+      "name": "Sales",
+      "for": [
+        "conversion"
+      ],
+      "description": "Video bidding for conversions uses Target CPA or Maximize conversions."
+    }
+  ],
+  "objectives_verified_on": "2026-08-10",
+  "objectives_source_url": "https://support.google.com/google-ads/answer/2375464",
+  "special_ad_categories": {
+    "note": "The category list and targeting restrictions are unverified.",
+    "categories": [],
+    "verified_on": null,
+    "source_url": null
+  }
+}

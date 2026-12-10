@@ -1,0 +1,73 @@
+{
+  "key": "reddit",
+  "name": "Reddit",
+  "manager_name": "Reddit Ads Manager",
+  "source_url": "https://business.reddithelp.com/helpcenter/s/topic/Ad-Formats",
+  "placements": [
+    {
+      "key": "feed_image",
+      "name": "Feed: image",
+      "verified_on": null,
+      "source_url": "https://business.reddithelp.com/helpcenter/s/article/Reddit-Image-Ads",
+      "headline_chars": 300,
+      "headline_recommended_chars": 80,
+      "primary_text_chars": null,
+      "caption_chars": 50,
+      "recommended_resolution": "1080 x 1350",
+      "aspect_ratio": "4:5",
+      "other_aspect_ratios": [
+        "1:1 (1200 x 1200)",
+        "4:3 (1440 x 1080)",
+        "16:9 (1920 x 1080)"
+      ],
+      "file_types": [
+        "JPG",
+        "PNG"
+      ],
+      "max_file_size_mb": 3,
+      "rule_labels": {
+        "headline_chars": "Reported headline cap",
+        "headline_recommended_chars": "Reported short headline target"
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "key": "CONVERSIONS",
+      "name": "Conversions",
+      "for": [
+        "conversion"
+      ]
+    },
+    {
+      "key": "TRAFFIC",
+      "name": "Traffic",
+      "for": [
+        "consideration"
+      ]
+    },
+    {
+      "key": "LEAD_GENERATION",
+      "name": "Lead generation",
+      "for": [
+        "consideration",
+        "conversion"
+      ]
+    },
+    {
+      "key": "BRAND_AWARENESS",
+      "name": "Brand awareness",
+      "for": [
+        "awareness"
+      ]
+    },
+    {
+      "key": "VIDEO_VIEWS",
+      "name": "Video views",
+      "for": [
+        "awareness",
+        "consideration"
+      ]
+    }
+  ]
+}

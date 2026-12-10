@@ -1,0 +1,890 @@
+# google/demand-gen-image-landscape
+Google Demand Gen landscape image specs
+Check the wide Demand Gen image's pixel size, file weight and margins, and see how to crop a product photo for that shape.
+What size should a landscape Demand Gen image be?
+
+Use a landscape image at the checker’s [[Image or video size]]. Keep the file at or below [[File size limit]].
+
+A wide product shot has room for the item and the thing it works with. It also leaves less height for a tall product. Start with a scene that tells the story from side to side. Cutting a narrow product shot down to a wide strip is a poor way to make space for a second item.
+
+Decide what the viewer needs to recognize before you add text. A photograph of a tool in use may need room for the hand. A photo of a finished job can lose the tool entirely if the crop moves too far. Review the flattened image because its edges are what the next tool gets.
+
+## Crop an ad for a folding camp stove
+
+Lay out the stove and an open pan across the frame. Keep the pan handle and the stove control away from the outside of the image. They explain how the product works. Save a wide crop and read the actual file size before uploading.
+
+Preview the image at the size of a small card. If the burner is lost in the background, try a closer camera angle or a plain work surface. Save the original photo before cropping. Use that source, with the stove and pan repositioned, if the same ad needs a square version.
+
+# google/demand-gen-image-square
+Google Demand Gen square image specs
+Use the square Demand Gen asset rules and see how to center a product, check its edge margins and inspect the exported file.
+What size should a square Demand Gen image be?
+
+The square Demand Gen checker row shows [[Image or video size]]. Keep the file at or below [[File size limit]].
+
+A square gives you less width for a product and its packaging than a wide image does. It gives you more room above and below. Stack related parts when they need to be seen together, or choose a photo where the product fills the center by itself. Leave space around the detail shoppers need to recognize.
+
+This is an asset guide. Read the final preview with the rest of the ad copy attached. The photo should still tell the viewer what kind of product it shows even when its label becomes small. Try resizing the final preview on the screen to see what is lost.
+
+## Frame a hand grinder and its grounds cup
+
+Place the grinder upright, with the cup below and a small pile of ground coffee next to it. A long row of accessories makes the product smaller. Keep the handle and the cup visible. Check whether the shape of the crank still reads when you glance at a small preview.
+
+Export the finished square. Compare its dimensions and weight with the table. If the product name needs to be read from the box, move it into the ad copy or photograph the label in a closer shot. Use the extra space for the product itself.
+
+# google/performance-max-image-landscape
+Performance Max landscape image specs
+See the recommended and minimum wide image sizes for Performance Max, along with Google's file limit and a practical crop example.
+How large should a landscape Performance Max image be?
+
+Google recommends [[Image or video size]] for a landscape Performance Max image. The minimum is [[Minimum size]].
+
+Compare the two dimensions before sending the file. A wide crop can be too small even when the desktop preview looks large on screen. Check the saved pixels. If the crop is below the minimum, choose a wider source frame or shoot it again. Enlarging a soft crop can satisfy a measurement without making the product clearer.
+
+A wide asset makes sense when the product's length is part of its appeal. Leave space beyond the ends so that the photograph still reads after a small change in framing. Avoid shrinking the object just to add a block of words on the right.
+
+## Fit a bench cushion into a wide photo
+
+Photograph a cushion on a bare bench and show both seams that define its width. Let the bench give scale. Avoid putting a size chart into the same picture. The ad can send shoppers to a listing with measurements and fabric choices.
+
+Find the strongest crop with the cushion filling the center of the frame. Then compare the final export with both size rows. If the source is too small, work from the camera file. Check the crop again after saving because the asset you upload may be smaller than the canvas in your editor.
+
+# google/performance-max-image-portrait
+Performance Max portrait image specs
+Find the recommended portrait size and minimum pixels for Performance Max, plus the file size limit and an example crop.
+What size should a portrait Performance Max image be?
+
+Google recommends [[Image or video size]] for this portrait asset. The minimum size is [[Minimum size]].
+
+Portrait is useful when a product stands tall or when the action flows from top to bottom. Build around that direction early. Pulling a portrait crop out of a wide counter shot may cut through the product or force it to sit too far away. Look for a setup that naturally fits the frame.
+
+Keep a visible difference between a format change and an image quality problem. If you crop in on a tiny detail, the export can match the shape and still look soft. Read the pixels, then look at the edges of the item. A size check and a visual check answer different questions.
+
+## Photograph a floor lamp in its portrait frame
+
+Include the shade and enough of the stand to show the lamp's shape. Use the floor as context near the base. If the room looks busy above the shade, clear that area or find a simpler wall before stretching the crop farther.
+
+Take a second, closer photo for the product page if the shade fabric needs detail. For the ad, judge the whole lamp silhouette at thumbnail size. Verify the finished export rather than the original that came off the camera. This can catch a resize made by a sharing or editing tool.
+
+# google/performance-max-image-square
+Performance Max square image specs
+Compare the square Performance Max image recommendation with the minimum dimensions, then check the shape and file weight before upload.
+What size should a square Performance Max image be?
+
+Google recommends [[Image or video size]] for the square asset. The minimum is [[Minimum size]].
+
+Choose a crop that still makes sense when the product is seen in a small tile. Centering the item is a start. The thing people need to notice should also stay visible when the photo sits alongside words or other assets. Show an open product if a closed package looks like a blank box from a distance.
+
+Look for a square image before you spend time on text styling. A photo set designed for wide banners may contain very little detail in the center. The main item can end up cut off even if the export fits. Take a square test crop early and judge whether it shows enough.
+
+## Make a square ad for a pouring kettle
+
+Try a side view that fits the spout and grip with room around both. Turn the kettle so they do not cover each other. Use steam or a cup to give context only if the kettle stays easy to spot. Leave the product name to the campaign copy if the printed label is tiny.
+
+Open the finished square on a phone and check whether the spout still looks distinct. If the export misses the recommendation, look for a larger original or reframe the shot. If it meets the minimum, the remaining choice is whether the picture has enough detail to be useful.
+
+# google/performance-max-landscape-video
+Performance Max landscape video specs
+See what the checker can measure on a landscape Performance Max video and which upload rules still need confirmation in Google Ads.
+How should I prepare a landscape Performance Max video?
+
+Start with a wide edit and check the saved file in Google Ads. The checker has a landscape Performance Max row but gives no dated dimensions, file cap or running time for it.
+
+Wide footage lets a viewer see an object and its surroundings at the same time. Use that room for a demonstration that needs context. A side view can show what changes during use without a jump cut. Check that the viewer still sees the product when the sides of the frame are pulled in for another edit.
+
+Build the length around the story and confirm the upload rules before buying a finished cut. A spec from the landscape image guide cannot tell you how a video is handled. The viewer may see the same scene in a different frame if Google offers another surface. Preview the version you will actually choose.
+
+## Film a compact pizza oven from the side
+
+Set up a shot that includes the oven opening, the peel and enough counter for the cook to move. Show the peel turn and the crust come back out. Review the edit without sound to see whether the change is clear from the action.
+
+Save the wide file and note the measured running time and file weight. Keep the clean footage and the end card as separate pieces so you can shorten or reframe the cut if the campaign editor asks for something else. Read the upload preview before sending the ad for review.
+
+# google/performance-max-logo-image-square
+Performance Max square logo specs
+Check the square Performance Max logo export size and weight, and see how to keep a brand mark readable in a small tile.
+What size should a square Performance Max logo be?
+
+The checker shows [[Image or video size]] for a square Performance Max logo. Keep its file weight at or below [[File size limit]].
+
+A logo has a different job from a product photo. It tells the viewer who made the ad when the rest of the creative may change. Pick a version of your mark that still reads when the lettering gets small. A square badge works well if its identity is already clear without a line of tiny text underneath it.
+
+Test the legibility of the exported mark against a plain background. Thin strokes can disappear before you hit any upload limit. If you are starting from a wide logo, use a proper square lockup or a stand-alone mark that the brand already uses. Do not squash the lettering to fill the canvas.
+
+## Prepare a square mark for a soap maker
+
+Use the mark from the stamp pressed into the soap, provided customers also see it on the shop. Put it in the center with enough margin that no stroke touches the outside. If the original mark has a web address below it, use a clean logo file from the brand assets.
+
+Make a small preview and look for the shape with fresh eyes. If the lines blur, return to a clean master drawing instead of trying to sharpen a screenshot. Save the smaller file and compare its weight with the limit in the table. Keep it separate from the soap photo.
+
+# google/performance-max-logo-image-wide
+Performance Max wide logo image specs
+Find the wide logo shape and file weight for Performance Max, with an example of fitting a brand name into that narrow space.
+What size should a wide Performance Max logo be?
+
+Use the [[Shape]] wide logo shape for this Performance Max asset. The saved weight limit is [[File size limit]].
+
+A horizontal wordmark is a natural fit for this shape. The problem comes when the logo is tall or when it has a tagline locked below the main text. Padding an upright mark with empty space may produce a file that measures correctly and still makes the name hard to read.
+
+Try the logo beside real ad copy at the size a shopper might see. A brand with a small symbol and a legible wordmark can keep the pair in the center. Line up the mark and the text by eye. An editor can center the entire box while the visible letters still look off balance.
+
+## Set a wide wordmark for a garden tools brand
+
+Choose the version of the mark that spells out the store name. Place the small trowel emblem next to it if both still read. Let the product photo show the tool. Loading the logo strip with a product picture makes the same asset hard to reuse when the ad changes.
+
+Save the art and check its dimensions and weight. Bring up a second preview on a different background if you can. A pale emblem may vanish with a light edge behind it. Give the label the room it needs before uploading the asset alongside the photos.
+
+# google/performance-max-square-video
+Performance Max square video specs
+Measure a square Performance Max video before uploading it, then confirm the campaign's video requirements and preview the final crop.
+Which rules apply to a square Performance Max video?
+
+Start with a square cut for this checker row. The saved row contains no dated size or length limits, so confirm the upload requirements in Google Ads.
+
+A square cut can keep motion centered when a wide cut needs room on both sides. Review shots where a hand moves into view or a product opens outward. An automatic crop can lose the motion that explains the product. When a wide shot needs work, choose a close square-friendly take and cut to it.
+
+Think about the end card before you decide the final length. Large lettering and one clear action can fit into a square without crowding it. If a shot needs running text to explain what is happening, find a clearer way to show the step in the footage.
+
+## Recut a desk light demo for a square frame
+
+Begin with the hand touching the dimmer and the desk changing brightness. If the hand starts outside the crop, cut to a close shot of the dimmer. Then show the lamp and desk together so the viewer sees the result. Let the store name sit in a clean frame with no busy objects behind it.
+
+Watch the exported file all the way through, including the last frame. Measure its shape and the actual duration in the checker. Then preview the square file in Google Ads. Keep the clean wide version so it can serve a different placement if that placement asks for it.
+
+# google/performance-max-vertical-video
+Performance Max vertical video specs
+Check the shape and length of a vertical Performance Max video and learn where to confirm the upload limits for your campaign.
+What should I check on a vertical Performance Max video?
+
+Make a tall edit for the vertical Performance Max row. The checker has no dated file limits there, so use the Google Ads upload screen to confirm the details.
+
+Frame for height when you shoot. Vertical can show the full length of an item, but there is little room for actions that move side to side. Use a close shot of a hand switching the tool on, followed by a tall shot of it doing the work. Keep the product in a place where the viewer's eye can find it in every cut.
+
+Ask what the action looks like with the audio muted. A short label can make a cut clear, but use the picture to explain the main point. Leave enough clean space to move the label if a campaign preview shows text or controls over your first choice.
+
+## Shoot a vertical clip for a boot rack
+
+Show boots being set on the rack from above. Shift to a view that shows the tray and the boots together as water drips down. Let the height of the rack tell the story. Check that tall boots fit in the frame without covering the part you want people to notice.
+
+Export the phone-shaped cut and measure it. Keep a copy without text so you can move the words or remove a card after previewing it. Choose the file only after the campaign screen confirms the upload rules and you have watched the full ad there.
+
+# google/responsive-display-image-landscape
+Google Responsive Display landscape image specs
+Check the wide Responsive Display image's shape, export size and file limit, then see how to plan a crop that works at small sizes.
+What size should a landscape Responsive Display image be?
+
+Use the [[Shape]] landscape shape and keep the file within [[File size limit]]. The pixel row gives the checker export size.
+
+Responsive layouts can make a wide photo feel small. Avoid using the photo as a sheet of text. Let a headline or the product name sit in the ad's text fields, and choose a picture that tells the viewer what kind of item is on offer. Small pictures are easier to read when the background has a clear edge against the item.
+
+The space around the product matters when you make another crop. Leave a little breathing room at the sides. If the photo is cropped so tightly that a cap or handle touches the border, it is harder to adjust it for another use. Start with a clean picture large enough to edit.
+
+## Use a wide crop for a ceramic baking dish
+
+Photograph the dish with both handles visible. Show the baked food inside if it makes the shape easier to understand. A close pattern on the tablecloth can hide the outline. Use a simple counter and let the sides of the frame give the dish some room.
+
+Check the wide export and then look at the smaller preview in the campaign editor. If the product disappears at that scale, try a tighter original photo with an even background, then check the export again. Keep a separate square crop so the handles still read in a smaller tile.
+
+# google/responsive-display-image-square
+Google Responsive Display square image specs
+Find the square Responsive Display image size and file limit, and see how to check a product crop without flattening its details.
+What size should a square Responsive Display image be?
+
+Use a square asset within [[File size limit]]. The checker lists the pixel size in the table.
+
+Square images give a small item enough height to fill the center of a tile. The shape also makes it easy to waste space with empty borders. Start with enough padding for the product's edges, then look at the image in a small preview. If the item looks like a dot, the edges have too much room.
+
+Think of the picture and the ad text as parts of the same job. When the product picture shows a detail clearly, the headline can tell the viewer what the detail is for. If the picture contains a long string of words, it may be too small to read when the surrounding layout gets tight.
+
+## Show a travel mug in a square display image
+
+Turn the mug so the latch on its lid faces the camera. Place it against a plain surface whose color differs from the cup. The photo can show the latch. The accompanying text can name the item and send the shopper to the product details.
+
+Check the saved image for shape and file weight, then view it small. If the latch is still hard to see, change the angle while keeping the square crop. For a later wide export, start from the larger photo so the mug keeps its proportions.
+
+# google/responsive-display-logo-image-square
+Responsive Display square logo specs
+See the export size, minimum pixels and weight limit for a square Responsive Display logo, with a simple test for legibility.
+What size should a square Responsive Display logo be?
+
+Use a square logo at least [[Minimum size]]. Keep the file within [[File size limit]].
+
+Look at the logo as a small sign beside the rest of the ad. Text wrapped around a seal can become a ring of tiny marks. An approved square brand symbol may work better if customers can match it to the storefront. Test the same logo against the backgrounds that surround the campaign preview.
+
+The minimum pixel dimensions and the quality of the mark solve different problems. A logo copied from a screenshot can meet the minimum and still have rough edges. Export directly from the clean artwork if it is available, and save a clear master to work from when the brand changes its color or text.
+
+## Prepare a square logo for a bike bag shop
+
+Use the mark sewn into the bag as the point of reference. If the shop has a crisp version of that badge, place it in the square with room on each side. The product picture can show the bag. The mark only has to help a shopper recognize the maker.
+
+Bring up a plain square preview at the size of the surrounding ad text. If you can see the shape but lose the shop name, choose a mark with less detail. Verify the final file's pixels and weight, including any change the image editor made when it exported.
+
+# google/responsive-display-logo-image-wide
+Responsive Display wide logo specs
+Check the wide Responsive Display logo's export size, minimum pixels and file weight, and see how to lay out a readable wordmark.
+What size should a wide Responsive Display logo be?
+
+A wide Responsive Display logo needs at least [[Minimum size]]. Keep the asset within [[File size limit]].
+
+A low, wide strip is suited to a wordmark that reads in one line. Heavy outlines or a stack of extra words can force the main name into a thin band. Open the shop's source artwork first. Try the horizontal version before building one from pieces of a product label.
+
+Some logos use a long blank area around the mark. A whole image can fill the expected shape while the useful drawing takes up very little space. Check the visible lettering at small size. If it looks pinched, adjust the room around the art without warping the letters.
+
+## Lay out a wordmark for a seed company
+
+Place the short shop name beside its seed emblem. Drop a tiny slogan from this particular export if the shop already has a version without it. Keep the logo aligned with the other assets that use the same name on the landing page.
+
+Review the wordmark with the product photo next to it. The shopper should still be able to identify the company if a particular seed packet is swapped for another. Measure the exported strip before upload. If you only have a low-resolution logo, get the original rather than relying on a resized screenshot.
+
+# google/search-rsa
+Google responsive search ad text specs
+Check responsive search ad limits for headlines, descriptions and display paths, and write product lines that work when Google mixes them.
+What are the text limits for a Google responsive search ad?
+
+Google allows [[Characters per headline]] characters per headline and [[Characters per description]] per description. The ad also has a separate limit for each display path.
+
+Start with lines that make sense on their own. A headline that starts an unfinished sentence may sit next to a description about an entirely different feature. Put the name of the item in some headlines and use others to answer a likely question about it. Read possible combinations aloud and listen for claims that change meaning.
+
+Display paths have their own small budget. Treat the words there as a hint about the page, such as the product family or use, and send the click to a page that meets that expectation. Count double-width characters the way Google describes when writing in a language that uses them.
+
+## Write a search ad for a replacement water filter
+
+Draft a headline that names the filter family. Use other headlines for fit or ease of replacement, provided those claims match the product page. Keep the descriptions complete. One might explain where to find the model number. Another can tell a shopper what comes in the box.
+
+Shuffle the lines you wrote. A headline about fit can appear beside the line about the box, so both should still make sense together. Check the display path after setting the destination. If the final page lists model choices, use a path that makes the product range easy to predict.
+
+# linkedin/carousel-feed
+LinkedIn carousel ad image and copy specs
+See LinkedIn's carousel card sizes, weight, card count and intro text limits, then plan a swipe story that reads card by card.
+What are LinkedIn's carousel ad limits?
+
+Use square cards and keep the intro near [[Introductory text visibility target]] characters so it fits on screen. LinkedIn caps the intro at [[Introductory text maximum]] characters.
+
+A carousel makes sense if the order carries a story. Each picture should also communicate something useful on its own. Put the item and its purpose on the first visible card. Later cards can show a setup step, the finished result, or a detail that solves a buying question. Avoid repeating the same photo with a new label each time.
+
+Keep card copy short enough for the rendered space. A phrase that fits at desktop width in an editor may wrap differently in the actual ad. Look at the rail in the campaign preview. If a key word lands beyond the visible lines, cut the headline or change the order of its words.
+
+## Show how a warehouse label printer works
+
+Lead with the printer and a finished shelf label. Follow with a close shot of loading the roll. Then show the label attached to a bin so the use is clear. Put the text near the object it describes so that each card has a natural place to start reading.
+
+Open the second card on its own and see whether it still makes sense. If the roll looks like any roll of paper, show the opening or add a brief label. Review the introduction as its own piece of copy and check that it sets up the sequence without summarizing every card.
+
+# linkedin/single-image-feed
+LinkedIn single image ad specs and character limits
+See the introductory text and headline limits for LinkedIn single image ads, plus the official image rules and visible text targets.
+What are the text and picture limits for a LinkedIn single image ad?
+
+Aim for [[Introductory text visibility target]] intro characters and [[Headline visibility target]] headline characters. LinkedIn gives separate upload caps for both fields and image rules for each shape.
+
+Put the point of the ad near the start of the introductory text. Many readers see the first part while scrolling and have to open the rest. Leave a reason to click within that opening. Write a direct headline to match, then use any extra space to answer a question about the product.
+
+Check the preview with the description gone as an exercise. If the ad only makes sense because the description explains what the picture shows, move that line up. A reader can then understand the offer even where the description does not show.
+
+## Show a cable tray that fits under a workstation
+
+Use a single photo that shows the location of the tray and a few cables tucked into it. Start the intro with that use. Put details about mounting on the product page. A separate claim about desk fit belongs in the intro only if it is necessary to tell the viewer whether to click.
+
+Try the landscape preview and a taller option from the table. The underside of the desk should still be visible in both. Read the headline and intro without their endings. Shorten any line that leaves a reader waiting for the word that names the product.
+
+## Conflict
+
+Some third-party character counters give different figures for intro text and headlines. This guide uses LinkedIn's single image spec at the dated links in the table. Read the visibility target and maximum as separate limits. The carousel intro has its own cap, which explains why a carousel figure can be a poor guide for a single image.
+
+# linkedin/text-ad
+LinkedIn right rail text ad specs
+Find the hard headline and description caps for LinkedIn text ads, plus the small image size and an example of copy for the right rail.
+What fits in a LinkedIn right rail text ad?
+
+The LinkedIn text ad caps the headline at [[Headline character cap]] characters and the description at [[Description character cap]]. This desktop format also takes a small square image.
+
+The right rail asks for a short label and a short explanation. Give the product a familiar name before using space for a feature. A company name is useful where it helps someone recognize the offer. If the logo already handles that job, use the headline for something that makes the ad clear.
+
+Treat the tiny image as an illustration of the point. A busy office photo can turn into a blur. A desk item or a simple side view gives the eye something to recognize. A readable silhouette is more helpful than lettering squeezed into the picture.
+
+## Write a text ad for a desktop monitor stand
+
+Start with a short name for the stand. Use the description to say what difference it makes on a crowded desktop. If the stand has a shelf, mention that detail when it offers a concrete reason to visit the product page. Put the size options there so shoppers can choose after the click.
+
+Sketch a square crop with the stand shown from the side so the shelf is visible. Open the whole ad in preview and read it once without leaning closer. Cut terms a buyer would not use for the item. A simple headline gives the little image room to do its part.
+
+# meta/facebook-feed-image
+Facebook Feed image ad specs
+Check Meta's Facebook Feed image shape, file weight and text targets, then see how to crop a product photo for the feed.
+What size and copy fit a Facebook Feed image ad?
+
+Meta recommends [[Image or video size]] for a portrait Feed image. Use [[Headline text target]] characters as the headline target and check the separate file limit and primary text rules.
+
+Headline and primary text do separate jobs. Use the headline to name the product or the use that a shopper should remember. The primary text can answer the quick question the picture raises. A short line that adds a fact is more useful than a long line that repeats the label.
+
+The checker and platform guide may use different tolerance for the shape. Treat a checker result as a test of the chosen export. Read the Facebook Feed preview before you send the ad for review, especially if the photo was resized after it left your editor.
+
+## Crop a photo of a pantry organizer
+
+Show the organizer in a cupboard with the things it holds. Leave room above the lid and keep the pull handle clear. Add copy that says how the item is used, and let the picture show the result. Save the photo and look for its shape and file weight in the checker.
+
+If the crop loses the grip, take the crop back to the original instead of stretching the image. Review the headline under the Facebook preview. If the key noun comes after the part you see, move it up and read it again beside the photo.
+
+## Conflict
+
+Third-party guides disagree about the portrait Feed dimensions. This page follows the dated Meta image links beside the pixel sizes. Check that the other guide is describing the same Feed asset and distinguishes a recommended image from a minimum width.
+
+# meta/facebook-feed-video
+Facebook Feed video ad specs
+Find out what the size checker measures on Facebook Feed videos and where to confirm the missing upload rules before you export.
+Which file rules should I check for Facebook Feed video?
+
+The checker measures a Facebook Feed video, but its saved row has no dated video limits. Confirm dimensions, file limits and running time in Meta's upload preview.
+
+Think of the first frame as a small product picture. If it opens with a title card, the viewer may scroll before seeing what is on offer. Let a movement or a detail explain the use. Leave extra space for a crop whenever the product moves near an edge.
+
+Plan a still and a moving version from the same shoot if you need both. Save the clean footage before writing text over it. The still image guidance on the other Feed page is useful for its own assets. Open the video upload flow to find the rules for this cut.
+
+## Cut a kettle pour for Facebook Feed
+
+Start with the kettle's spout and the cup together. A viewer should be able to guess what happens next. Show the pour and cut to the lid only if it adds something the product page also shows. Place the name on a plain area where it does not cross the hand or steam.
+
+Watch the exported clip muted to see whether the action still tells the story. Measure the final file and compare it with Meta's preview. If the beginning looks small, change the cut, then check the new export to catch any extra frames left at the end.
+
+# meta/facebook-reels-image
+Facebook Reels image ad specs
+Check the Facebook Reels still-image shape, weight and edge guide, and see how to leave room for buttons around a product picture.
+How should I size a Facebook Reels image ad?
+
+Use the [[Shape]] vertical shape and keep the image at or below [[File size limit]]. The shaded margins are the checker’s suggested layout aid.
+
+A narrow picture can make a tall product feel close and easy to see. Leave open space where interface labels might sit. Picture content can extend into that space. Keep the part that explains the offer and any words a viewer needs away from it.
+
+Look at the final preview on a phone-sized screen. If the edges disappear or get covered by controls, the picture should still communicate the idea. Reposition the product or use a different photo before reducing everything to a smaller size.
+
+## Fit a tall backpack into the Reels frame
+
+Photograph the bag upright with the front pocket open. Let the empty space above the bag give the picture height. Put the name near the pocket where it stays with the item when you see it on a phone.
+
+Export the image and open the margin preview. If a zipper pull that explains the pocket sits near the side, move the whole bag farther in. Use the Meta preview to check how the label and controls cover the file. Save the open-pocket shot as a separate edit from the product catalog photo.
+
+# meta/facebook-right-column-image
+Facebook Right Column image ad specs
+See the square Facebook Right Column image recommendation, minimum size and file limit, with an example built for a small side panel.
+What size fits a Facebook Right Column image ad?
+
+Use a square crop at least [[Minimum size]]. Meta recommends a larger size if the original image is sharp.
+
+Right Column makes the photo do a lot of work in a small place. Choose a product view with a clear silhouette. Tiny writing on packaging is unlikely to help the viewer choose. Let the headline carry the product name when the body of the photo cannot do it at that scale.
+
+A small layout makes empty borders easy to spot. Give the product room to breathe without pushing it far from the viewer. Look at the image beside a few other ads or tiles. It should still read without a close look at every prop.
+
+## Make a Right Column ad for a wall hook
+
+Photograph the hook against a clear wall. Hang a key ring if it helps show scale. Keep the hook's curve visible in the thumbnail. If the ring hides it, move the ring to the side or choose a photo of the hook holding a larger item.
+
+Check both pixel thresholds after export. Test the look of the ad with a short product label in the preview. If the hook blends into the wall, change the light or background. Enlarging the same file will not fix a shape that is hard to see.
+
+# meta/facebook-stories-image
+Facebook Stories image ad specs
+Use Meta's Facebook Stories image shape, width and weight rules, then check where a photo and its copy sit in the tall frame.
+What size fits a Facebook Stories image ad?
+
+Use the [[Shape]] vertical shape and give the Facebook Stories image at least [[Minimum width]]. The table also shows the file limit and suggested margins.
+
+A Stories picture must be quick to read. Make the product obvious before adding a line about a feature. Use a quiet area of the photo for the line and leave room at the ends of the frame. If the photo needs a paragraph to make sense, crop or choose a simpler scene.
+
+Measure the finished width after moving the crop. A crop can start with a large photo and still end up below the minimum. The file's shape can be correct at the same time. The framing preview and dimensions report help catch different problems before upload.
+
+## Place a rain jacket in a tall story image
+
+Take a photo of the jacket hanging open, with its hood and front zip visible. Use simple light that shows the edges. Put a short label near the chest instead of tucking it at the very top or bottom. This leaves the picture useful when you see it with the Stories interface around it.
+
+Open the saved file in the checker, then in the campaign preview. Ask whether the eye still lands on the jacket before the label. If the zip touches a shaded area, move it toward the center and export the photo again.
+
+# meta/instagram-feed-image-portrait
+Instagram Feed portrait image ad specs
+Find Meta's portrait Instagram Feed image dimensions, file limits, copy targets and other shape rules, with a crop you can try.
+What size fits a portrait Instagram Feed image ad?
+
+Use the [[Shape]] portrait feed shape and keep the image under the [[File size limit]] cap. Use the separate headline and primary text entries for the copy.
+
+Feed can show the product story in the photo and leave detail for the text. A tall crop works for an item with height or for objects stacked in one frame. Keep the shape of the product recognizable and avoid pushing it right to the edge for the sake of filling the photo.
+
+The width rule and shape bounds refer to the image. The headline, primary text and hashtag entries belong to the ad copy. Review each where it appears. A photo that fits can still leave the product unclear if the headline starts with a line that could describe anything.
+
+## Show the fit of a set of stackable jars
+
+Photograph the stack with the lids nested and the label turned toward the camera. Keep the base and the top in view, then check the export. Put the item name and its main use in the first line of the caption so a quick glance is enough to identify it.
+
+Make a draft on the platform and look at the space around the stack. If the label disappears at feed size, use the text fields for the name. Reframe the photo to show the rim and base well, then run that version through the checker.
+
+## Conflict
+
+Different guides give different portrait Feed dimensions. The pixel entries here follow Meta's dated image sources. Compare portrait with portrait. The square Instagram Feed image has its own guide and checker row.
+
+# meta/instagram-feed-image-square
+Instagram Feed square image ad specs
+Check the square Instagram Feed image recommendation, file weight and checker margins, plus a product crop that uses the tile well.
+What size fits a square Instagram Feed image ad?
+
+Meta recommends the [[Recommended shape]] square image shape for this Feed row. The checker lists a file limit of [[File size limit]].
+
+A square frame works well for a product viewed from overhead. Keep the parts that explain what you are selling inside the center of the photo. A photo with props can help a shopper understand scale. Take out a prop if it competes with the item for attention.
+
+This guide covers the square image row. When a taller cut makes more sense, start from the uncropped photo so you can reframe it around the product. Moving a square graphic into a portrait box and leaving blank strips can keep the asset from filling the space well.
+
+## Frame an overhead shot of a lunch box
+
+Open the lid and show the dividers clearly. Place the lid where it stays inside the frame. Keep the darkest and brightest objects away from the corners if they draw more attention than the box.
+
+Measure the exported square. Look at it in the margin view, then in Instagram's ad preview. A small thumbnail should show the open box and the dividers. If the darkest prop makes the box hard to spot, take a new shot or move the prop. Export the better version and check it again.
+
+# meta/instagram-feed-video
+Instagram Feed video ad specs
+See how to measure an Instagram Feed video, plan a crop and verify the upload rules in the campaign preview before sending it.
+What do I check before uploading an Instagram Feed video?
+
+Check the actual video dimensions, weight and duration. The saved Instagram Feed video row has no dated limits of its own. Confirm the upload rules in Meta's video preview.
+
+A product demo often starts wide, then moves in for a closer look. Pick the frame around the important part of the action before locking the crop. If the product opens to the side or releases a long part, hold a little extra space there. A still frame may look fine before the moving part swings out.
+
+Read on-screen labels at the size of the Feed preview. If a label explains a hand movement, position it near the hand without covering it. Give the viewer time to see the change. Check the clip with the sound muted before making the final edit.
+
+## Show how a reusable lunch wrap folds
+
+Start with the wrap open around the sandwich. Show the last fold and the wrap holding together. Keep the hands and the edges of the wrap visible when you move to the narrowest crop. If the end card explains which wrap it is, put the same name near the first clear shot.
+
+Export the clip and measure the running time. Review the crop on the actual video upload screen in Meta. If it shows empty borders or cuts off a corner of the wrap, change the crop on the source video and compare the revised result before using it.
+
+# meta/instagram-reels-image
+Instagram Reels image ad specs
+Check the tall Instagram Reels image shape, file limit and checker margins, with an example of placing a label in the clear area.
+How should I size an Instagram Reels image ad?
+
+Use the [[Shape]] vertical shape and keep the file within [[File size limit]]. Treat the checker’s edge shading as a layout aid and check Meta’s preview.
+
+A Reels still can use a clean product shot with room around the important parts. Choose one feature people can spot at a glance. If the frame is crowded with badges or lines of text, try removing one item at a time until your eye goes to the product first.
+
+The edge guide is most useful when writing over the picture. If a short label sits at the side of the frame, check whether the edge of the letters falls into shade. Adjust the text position on the original design and make a fresh export.
+
+## Frame a standing spice rack
+
+Show the rack set up with enough jars to make the use clear. Keep the front edges intact, with extra space on both sides. Move a short product label into a quiet area above the middle shelf. Avoid placing it on the lids themselves if the contrast is poor.
+
+Open the exported photo in the checker and look at the overlay. Then preview the ad with the interface around it. If a jar label or the rack's side disappears, move the photo behind the layout until it reads clearly. Save a clean crop without the product label for future edits.
+
+# meta/instagram-stories-image
+Instagram Stories image ad specs
+Use the Instagram Stories image rules for shape and weight, and check the placement of a product and its text in a full-height preview.
+What size fits an Instagram Stories image ad?
+
+Use a [[Shape]] tall crop within [[File size limit]]. Preview the edges with the checker before moving text to its final spot.
+
+A full-height photo leaves room to show a product at work. Try to tell the story through the image alone. A short label can show the use or point to the next step. Move the label if it competes with the object or sits where the preview adds its controls.
+
+Backgrounds can extend right to the edges. Give the product more protection than the background. It should be easy to see even when the top or bottom of the frame is busy. Save a copy of the layout with the photo and writing still on separate layers.
+
+## Put a hanging planter in an Instagram Story
+
+Use a shot with the pot and enough of its cord to show how it hangs. Let the plant fill the main part of the image. A clear patch of wall is a better place for the label than the leaves. Review the bottom of the frame in the preview if the pot hangs low.
+
+Check the export's shape and weight. If a label gets covered in the Stories preview, move the label instead of shrinking the whole picture. Take a new crop from the larger photo if the plant itself needs to move.
+
+# meta/meta-reels-video
+Meta Reels video specs
+Find out which Reels video limits are missing from the saved checker row and how to review a tall cut in Meta before using it.
+What should I check on a Meta Reels video?
+
+Measure the video and check the Reels upload preview in Meta. The saved video row carries no verified length, dimensions or safe area numbers.
+
+Check the actual position of controls and captions in the preview. A safe area for a picture, a different surface or a different type of video can put the boundary in the wrong place. Keep the product and any text that explains it away from the busy edges while you work.
+
+Make the opening frame useful on its own. Start with the product in use or show how it changes a small problem. Avoid making people wait for a logo to fade out. The scene should still make sense if they only catch the opening.
+
+## Edit a clip for an under-sink shelf
+
+Show the shelf sliding into place with the pipes still visible. Use the tall space to show the cupboard from top to bottom. Keep the hand and the shelf close to the middle of the shot so the viewer can follow the movement. Place the words near the empty cupboard door if space allows.
+
+After exporting, measure length and file size. View the cut in the Reels ad preview and look for controls over the shelf or the words. Move the words in the edit and keep the raw shot if the product needs to be framed again.
+
+## Conflict
+
+Third-party Reels guides disagree on the top and bottom space to leave clear. This saved video row supplies no dated platform figure to settle that disagreement. Use the platform preview for the cut you plan to run.
+
+# meta/meta-stories-video
+Meta Stories video specs
+See which Meta Stories video rules need a platform check, then measure the final clip and inspect its framing in the ad preview.
+What size and length should I use for a Meta Stories video?
+
+Confirm the upload size and duration in Meta's Stories video preview. The checker measures the file, but the saved video row has no dated platform limits.
+
+Plan the action to fit the tall preview. If the product goes from closed to open, keep the entire movement in the frame. A crop that starts with plenty of room can cut the object off as it moves. Hold a clean version of the footage so you can move the crop without redoing all the text work.
+
+Make the first frame and last clear frame do useful work. Begin with the part people need to recognize, then show the result. An extra blank frame can add time and look like a stall. Scrub through the export rather than relying on the time shown in the editing project.
+
+## Build a Story for a fold-flat drying rack
+
+Start with the folded rack held upright. Cut to it opened on a counter with room to show the feet. If the rack spreads past the frame, choose an angle that makes the depth visible. Use a short label over a quiet part of the wall.
+
+Measure the exported video and inspect it in the Stories preview. Watch the rack unfold from start to finish. If a label sits too close to a control, move the label on the clean timeline and measure the fresh export again.
+
+# pinterest/collections
+Pinterest Collections ad image and copy specs
+Find the hero and secondary image rules for Pinterest Collections ads, including the file cap, card guidance and hidden description.
+What image and copy rules apply to Pinterest Collections ads?
+
+Plan a hero image and secondary assets for a Collections ad. The static image weight rule is [[File size]]
+
+Use the hero to show why the collection belongs together. The secondary images can help people pick which product to view next. A hero showing an entire set gives context. A detail crop of an individual piece makes it easier to find that piece later.
+
+The file size is for static hero and secondary images in the Collections section of the official guide. A figure in the Carousel section covers a different format. Use the format named in the product spec when checking the upload. Give each image a clear focus and keep shared details, such as fabric, on the product pages.
+
+## Show several pieces from a picnic set
+
+Make the hero a scene with plates, cups and a carry bag. Prepare a separate image for each piece that has its own product page. Frame the cup so a person can identify it even when the picture is small. Open each destination from the preview and see whether the picture matches its title.
+
+Use the title for the name of the set. If a condition matters to a shopper, put it where the reader can see it on the ad or the destination page. Read the carousel guide separately if your plan depends on a sequence of cards.
+
+# pinterest/standard-pin
+Pinterest standard Pin ad image and text specs
+Use Pinterest's standard Pin image size, title visibility and description rules, with a sample portrait crop for a single product.
+What are the image and text limits for a standard Pinterest Pin ad?
+
+Use Pinterest’s [[Shape]] portrait image shape and get the point into the first [[Title visibility target]] title characters. Pinterest uses the description for delivery even where it does not show it.
+
+A search result or Home feed tile may show only a short part of the title. Name the item early and give a useful detail, such as the kind of space it fits. Save other details for the product page or the Pin description. Preserve the title's point if it ends early in the preview.
+
+The taller the crop, the more important it is to check where the picture ends in feed. Keep the feature people should see within the expected crop. Start from a sharp original so the photograph still shows clean edges after the platform processes the file.
+
+## Build a standard Pin for a narrow entry bench
+
+Show the bench from an angle that makes its storage shelf easy to see. Let the side of the frame show how little space it takes against a wall. Put the words “narrow entry bench” early in the title. A sentence about the type of room can go in the description.
+
+Preview the Pin at a small size, then open the product page through it. If the title does not show or the shelf is hard to see, pick a stronger angle. The picture and destination should make sense together even when the extra copy is out of view.
+
+## Conflict
+
+Anyword's guide gives a shorter Pinterest description limit. The table follows the dated standard Pin entry in Pinterest's own product specs. The visible part of the title and the description field serve different purposes, so check which field a guide is describing.
+
+# pinterest/video-pin
+Pinterest video Pin ad specs
+See Pinterest's video shape and length guidance, the file size ceiling and how the video Pin title and description appear.
+What length and shape should a Pinterest video Pin ad use?
+
+Choose a square or vertical clip and check the saved length guidance. [[Video length]]
+
+Plan a poster image and an opening that stand on their own in the grid. The video can show a result a still picture cannot. Put the turning point close to the beginning, then show enough of the action to make it clear. Save the full walkthrough for someone who visits the product page.
+
+A clip can be too wide for the scene you want to show even if the platform will accept it. Change the angle or cut between views before trying to pad a video with blank borders. Check title visibility on a small preview. Keep the key claim in the video or readable ad text.
+
+## Turn a small shelf assembly into a Pin
+
+Open on the assembled shelf against a wall. Cut to a close shot of the brackets sliding into place, then back to the shelf holding an item. Give the product name early in the title. If a viewer misses the description, they should still understand what the kit does.
+
+Export the cut and read its actual running time. Review it muted before previewing it in the campaign tool. Shorten pauses or a long outro first when the clip needs trimming. Keep the assembly step that makes the product distinct.
+
+# reddit/feed-image
+Reddit Feed image ad specs and unverified limits
+See the saved Reddit Feed image sizes and text figures marked unverified, then learn what to confirm in the Reddit Ads preview.
+What are the size and text limits for a Reddit Feed image ad?
+
+The saved Reddit Feed size and copy figures are unverified. Use them to plan an image and title, then confirm the actual limits in Reddit Ads before committing to the edit.
+
+The dated platform reading is missing for this placement. The guide link points to the place to check. Treat the table as a list of candidate values. It may help you decide what to ask about if Ads Manager rejects a file or shows a different figure.
+
+The post title has to explain the ad in the feed. Put the thing you are selling near the beginning. Avoid leading with a friendly phrase that could introduce any product. Check the mobile preview for wrapping, and read the title beside the photo so both are talking about the same thing.
+
+## Show a shelf bracket in context
+
+Photograph the bracket from close up and show a shelf attached to it. Use a post title that names the kind of shelf it mounts. If you are answering a fit question, lead with that point and link to the product page that shows which shelves it works with.
+
+Try the portrait crop first where it fits your photo. Inspect the finished export and write down its measured shape and file size. Open Reddit's editor and compare the preview with your crop. If a title is shortened, bring the word that names the product before the part that gets cut.
+
+# tiktok/spark-ad
+TikTok Spark Ads captions and video specs
+Check where a Spark Ad gets its caption, the saved display and file notes, and what to review on the original TikTok post.
+What caption and video rules apply to TikTok Spark Ads?
+
+A Spark Ad uses the caption from its original TikTok post. Start by choosing that post, then check how much of the caption and which parts of the video are visible in the ad preview.
+
+The caption is part of the choice of post. If you need a very different message in the paid ad, look at another post whose opening and caption already fit it. Read the visible caption with the audio muted. It should make sense with the picture even if the rest stays under a tap.
+
+Use the saved file types when preparing material for the organic post. The cited guide records different duration guidance from a non-Spark ad. Review the original post before you decide what to promote. A comment, a dated line in the caption or a product that has changed can affect the context of the ad.
+
+## Choose a Spark post for a canvas apron
+
+Pick a post that shows the apron tied on and the pocket in use. Watch the first moments as though you had never heard of the shop. If the caption refers to a past market stall, choose a more useful post whose words still match the product page.
+
+Watch that post in the ad preview and make sure the product name is easy to spot. Measure a copy of the clip if you have one, then compare the post's visible caption with the table. Keep the decision to promote tied to the post you actually reviewed.
+
+# tiktok/tiktok-ad-network-image-landscape
+TikTok Ad Network landscape image specs
+Check the saved wide Pangle asset dimensions, see why its file weight is unverified, and crop an image that reads across a small card.
+What size fits a landscape TikTok Ad Network image?
+
+The Pangle asset guide gives [[Image or video size]] for the landscape image. Confirm the maximum file weight in Ad Network setup because the saved figure cites a carousel guide.
+
+A wide frame can show two related parts of the product in use. Keep the thing shoppers need to see close to the middle. A small card can lose fine detail across its width. Test the image at preview size before deciding a little line of writing belongs in the picture.
+
+The saved shape and pixel size are useful for export. Give the source for the file weight a careful read. A recommendation for an image in a swipe carousel is weaker evidence for a separate Ad Network asset. See what the upload box says for the format you selected.
+
+## Show a folding ruler across a desk edge
+
+Use the wide photo to show the opened ruler and a board it measures. Keep the hinge clear against the desk. If the printed marks are hard to see, take a close product shot for the landing page. The ad should still show which tool it is from its outline.
+
+Export the full-width crop and inspect the checker results. Treat a weight warning as a cue to look at the upload requirements. Review the full preview after upload to see if the crease and the ends of the ruler are still visible.
+
+# tiktok/tiktok-ad-network-image-square
+TikTok Ad Network square image specs
+See the saved square Ad Network image size and why its weight limit needs a separate Pangle check, with an example for a compact product.
+What size fits a square TikTok Ad Network image?
+
+The Pangle asset guide gives [[Image or video size]] for the square image. Check the weight in Ad Network setup because the saved figure cites a carousel guide.
+
+A square asset leaves room for the product to fill the tile on more than one side. Use a crop where the product keeps its shape when viewed small. The most useful detail should sit close enough to the center that you can recognize it before reading the rest of the ad.
+
+Product shots can look very different on different backgrounds. Try your square against the preview's own background. If the border of the product seems to vanish, make a new edit with a cleaner backdrop. Save the clean version before adding any words over the image.
+
+## Frame a compact sewing kit
+
+Open the kit and put the case and essentials inside the square. Let the case edge show the scale. If a loose spool pulls attention away from the kit, bring it closer or leave it out. A close view of the clasp can go on the product page.
+
+Measure the exported image. Verify the allowed file weight in the Pangle setup you chose. In the preview, check that the open lid and the case do not merge with the background. Export a simpler crop if the product is hard to identify.
+
+# tiktok/tiktok-ad-network-image-vertical
+TikTok Ad Network vertical image specs
+Use the saved vertical Pangle asset dimensions, verify the file weight in setup and leave room for controls in the preview.
+What size fits a vertical TikTok Ad Network image?
+
+The Pangle asset guide gives [[Image or video size]] for this vertical image. Confirm the weight limit in Ad Network setup because the saved figure cites a carousel guide.
+
+Vertical space can show a product hanging or standing without cutting the top and bottom off. Keep the details that make it useful somewhere near the middle. Check the preview for any label or action that sits over the asset. Leave those edges plain when the scene allows it.
+
+An export can meet the dimensions and still have a lot of dead space around the product. Start with a close enough photograph. Look at how the item appears at actual preview size instead of judging from the larger editing window.
+
+## Arrange a hanging closet shelf in a vertical crop
+
+Put a few folded items in the pockets to show what the shelf holds. Keep the support at the top visible and set the product slightly away from the right edge. Use an open part of the wall for a small product label if you need one.
+
+Check the file dimensions after saving and verify the file limit in Ad Network setup. Watch for text or controls covering the top strap in the preview. If the places where the shelf hangs are lost, shift the frame and check the new export.
+
+# tiktok/tiktok-carousel-image-landscape
+TikTok carousel landscape image specs
+Check the exact wide carousel image dimensions and recommended weight, then plan how a product story can flow across horizontal cards.
+What size fits a landscape TikTok carousel image?
+
+The TikTok carousel guide lists [[Image or video size]] for the wide card. Its recommended file weight limit is [[Recommended file size limit]].
+
+Use the width to make a change easy to see. A card can show a product next to the thing it fits, or a result beside an item in use. Keep the important part large enough to recognize. If a comparison needs tiny notes to explain it, move the explanation to the product page.
+
+A single carousel story benefits from cards that feel related. Carry a background or angle from one card to the next. Choose a new view when it answers a question. Check the files in order to see if the next picture follows naturally from the current one.
+
+## Present a wide row of drawer dividers
+
+Start with an open drawer and a clear view of the dividers in place. On a later card, show the part that holds a divider to the side of the drawer. Crop both wide enough to see the hand or mounting point.
+
+Check the saved cards one by one for dimensions and file weight. Review the swipe sequence in the campaign preview with the first card shown by itself. The first photo should name the use without needing a later caption. If a later card adds no detail, replace it with an angle that does.
+
+# tiktok/tiktok-carousel-image-square
+TikTok carousel square image specs
+Use TikTok's square carousel card dimensions and weight recommendation, with a practical way to frame a family of related products.
+What size fits a square TikTok carousel image?
+
+The TikTok carousel guide lists [[Image or video size]] for the square card. Its recommended file weight limit is [[Recommended file size limit]].
+
+Square cards work when the subject of each picture can stand on its own. Keep the framing close enough that buyers spot the difference from one card to the next. If the photos vary in brightness, line them up and change the dark one before adding text to compensate.
+
+Give the first card a reason to swipe. Show what the product is and which option the viewer can learn about next. A sequence of nearly identical pictures can feel like the same card repeating. Show what changed with a distinct detail, an example use or a closer shot.
+
+## Make a carousel for a set of cable clips
+
+Use the first tile to show a cord held in place along a desk. Try a card showing a thicker cable and another showing the clip from the side to explain how it opens. Keep the scale similar if you want a shopper to compare the clips.
+
+Check every square export before arranging the cards in TikTok. Review the weight recommendation for the most detailed shot. In the preview, see whether the side view can be understood without the previous image. Put a related label near the clip if the card needs more context.
+
+# tiktok/tiktok-carousel-image-vertical
+TikTok carousel vertical image specs
+Find TikTok's vertical carousel card pixels and weight recommendation, and see how to keep tall product shots clear across a swipe set.
+What size fits a vertical TikTok carousel image?
+
+The TikTok carousel guide lists [[Image or video size]] for the tall card. Its recommended file weight limit is [[Recommended file size limit]].
+
+Create a tall design where the same spot draws the eye on each card. A shopper can then follow changes from the first image to the next. When a card has a hand rising from the bottom of the frame, leave enough room for the hand to show what it is doing.
+
+Tall cards can have more blank area above and below the item. Put useful text where the picture stays quiet. Avoid putting the product name in a corner that may sit under the preview controls. Open every card and check the outer edges with the words still visible.
+
+## Make a tall swipe set for a bottle brush
+
+Show the brush next to a bottle on the starting card. Follow it with the bristles reaching the base of the bottle. On the next view, include the hanging loop if it solves how to store the brush. Put the product name near the brush rather than high above it.
+
+Measure the cards after export and inspect the checker margin view. Watch whether the brush handle or label gets too near a control in TikTok's preview. Shift the asset layout to keep the demonstration clear without making the brush too small.
+
+# tiktok/tiktok-in-feed-non-spark-video
+TikTok in-feed video ad specs and captions
+Use TikTok's non-Spark in-feed video sizes, file rules and caption guidance, including the reason this guide gives no caption count.
+What are the size and caption rules for TikTok in-feed video ads?
+
+For a vertical non-Spark video, use [[Minimum size for the vertical shape]] pixels. The saved TikTok in-feed spec gives no character count for the caption.
+
+The caption sits over a moving image. Write the point before any extra detail a viewer needs to expand. The ad has no separate headline in this spec. Check the platform's restrictions on links, mentions and hashtags before relying on any of them. Choose the destination in the ad setup.
+
+Account name and profile photo rules are separate from the video crop. Check the name in the language you will use. A readable profile icon can help a viewer tell who made the ad. It should still make sense when the UI makes it small.
+
+## Cut an in-feed clip for a rechargeable lint remover
+
+Film a pass across a sleeve and show the cleared patch. Put the result high enough in the frame to leave room for the caption below it. Write a caption that names the item before adding the use. Read it once with the video paused at the opening.
+
+Measure the clip's size and length in the checker, then compare those numbers with the table and TikTok's preview. Check what the caption does when the app shortens it. If a key word lands behind the extra text tap, start the line with the product name.
+
+## Conflict
+
+Some outside guides print a character range for captions. The dated TikTok in-feed spec in our data gives no count. Spark Ads use the organic post caption, so a Spark display rule cannot establish a character limit for this non-Spark ad.
+
+# x/promoted-post-image
+X promoted image post ad specs
+Find the X image post copy budget, supported crops, website card details and file limit, then check a product photo in context.
+What size and copy fit an X promoted image post?
+
+Start with a square image at [[Image or video size]] pixels. Leave room for the link, which takes [[Text used by each link]]
+
+The post and the card help the reader in different ways. Use the post to say why this product is relevant. Let the card name what the next page offers. Preview both together. Repeating the same sentence in the two places gives up room you could use for a detail that helps someone decide.
+
+Measure the photo you plan to upload. If the image on a card is different from the post image, review the card separately and confirm which picture is being used. A crop for a different surface can lose the part of the photo that names the product.
+
+## Show a laptop sleeve with its pocket open
+
+Photograph the sleeve beside the charger or cable the pocket is meant to hold. Keep the opening near the middle of the frame. Write a post that tells the shopper where the charger goes and let the card take them to the sizes on the shop page.
+
+Add the link before checking the text budget. Look at the thumbnail crop and make sure the opening is still visible. If the card title is shortened, move the product name up and review another preview.
+
+# x/promoted-post-video
+X promoted video post ad specs
+Check X's video shape, format, file weight and length guidance, along with the link-adjusted post budget and thumbnail rule.
+What size and length fit an X promoted video post?
+
+X lists a video weight ceiling and a smaller recommended upload size. [[File size]]
+
+A short edit is easier to follow if it starts where the action starts. Leave the long introduction out of the timeline. Show the point of the demo near the front and put plain labels over a steady part of the scene. Preview it muted and read the copy beside it.
+
+Create the thumbnail before the final upload. Match its shape to the video and use a clear frame of the product in action. A thumbnail made from the closing logo can hide what the video is about. Keep a separate copy of the chosen image to check its weight.
+
+## Show how a folding phone stand opens
+
+Begin on the flat stand and let the hand raise it. Cut to the phone resting on it. Use a thumbnail that shows the stand's angle and a short post that points to the product page. Avoid using the post to repeat every move from the clip.
+
+Measure the exported length and weight, then compare both with the guide. If the file is large, try a more compact export and watch the hinge afterward for lost detail. Put the link into the post before reading the remaining copy space.
+
+# x/text-post
+X promoted text post character limits
+Check how links affect the X text ad copy budget, then write a complete product post that makes sense without a card or image.
+How many characters fit in an X promoted text post?
+
+A promoted text post with a link has room for [[Post text with a link]] characters of text. The post has no separate card headline in the saved spec.
+
+Place the item and its use in the first part of the post. A reader should understand the subject without seeing a photo. Use concrete words. A detail like “fits under a narrow sink” tells someone more than a line about how much better a product is.
+
+A link takes space even if its visible text looks short. Put the real destination into the draft before trimming it. Read the post in the campaign preview. A second link can add to the cost and send readers in different directions. Keep the goal clear when choosing which link to include.
+
+## Write a text post for a small-desk footrest
+
+Name the footrest and say it is designed to sit beneath a shallow desk if that is true of the item. The destination should show the dimensions and how the rest sits on the floor. Give the reader a reason to look at that page in the post itself.
+
+Read the final words as they will appear in the feed. Replace broad language with the detail a shopper would ask about. If the link leaves too little space, remove a secondary claim and keep the part that distinguishes the offer.
+
+# youtube/non-skippable-in-stream
+YouTube non-skippable in-stream ad specs
+Check YouTube's non-skippable duration and bid notes, and plan a product message that fits the campaign subtype you choose.
+How long can a YouTube non-skippable in-stream ad run?
+
+Google lists the following timing rule for non-skippable in-stream. [[Duration]]
+
+The viewer sees this ad around the video they came to watch. Use the opening to show why the product matters. Work in a clear order. Introduce the item, show a useful change and give the viewer a way to recognize the offer later. Longer running time only helps when it lets a meaningful step come across.
+
+The dated note specifies impression-based bidding. Think about what a viewer learns during an impression. A paused first frame should show enough to tell what kind of product is on screen. Make the final frame simple enough to read in the time it appears.
+
+## Show a camping mat rolling into its sleeve
+
+Open on the mat beside the pack so its purpose is clear. Show the roll and the sleeve going on. End with a clear view of the packed size relative to the rest of the gear, without making a promise you cannot show.
+
+Measure the cut before you choose the file. If the subtype asks for a shorter edit, use direct cuts from rolling to packed. Keep a version with no title baked in so you can place readable text after checking the platform preview.
+
+# youtube/youtube-bumper-video
+YouTube bumper ad length and format specs
+See Google's bumper duration and bid notes, plus an example of a quick product reminder and how to measure the final video.
+How long can a YouTube bumper ad be?
+
+Bumper ads have a short maximum duration. [[Duration]] The saved bidding note is based on impressions.
+
+Build the idea around a product, an action and a name that people can remember. A full demonstration will often leave too little time for the last frame. People should see the object before any long intro. If the scene needs extra context, use a longer ad alongside the bumper.
+
+Treat the saved duration as a limit on the whole file. The fade at the end and a blank gap at the front are still part of the export. Trim them in the editor and read the measured duration. Check the campaign setup before assuming a bumper will create an audience for a follow-up campaign.
+
+## Make a quick reminder for a travel umbrella
+
+Show the umbrella opening as rain lands on it. Add a short product name where it stands out. Leave support for the claim to the image itself. A person seeing the ad once should remember the umbrella even if they cannot recall every word.
+
+Watch the finished clip from the beginning in the preview. If the name flashes by, remove a cut or hold the strongest frame while the label is up. Check the exported duration again before replacing the file.
+
+# youtube/youtube-in-feed-video
+YouTube in-feed video ad specs
+Check YouTube in-feed headline visibility and description line limits, along with video length guidance for different campaign goals.
+What copy fits a YouTube in-feed video ad?
+
+Put the key words in the first [[Headline visibility target]] headline characters. Limit each description line to [[Characters per description line]] characters.
+
+The combination of the thumbnail and the first words has to make people want to watch. Say what they will learn or see. An unclear title that starts with a brand name can hide the whole point on a small screen. Move the result or the action closer to the front.
+
+Google's notes show that text can be left out of some surfaces. Test the thumbnail with little or no description. The short video opening should repay the click by showing the thing the viewer expected. Use the duration guidance for the kind of message you are making.
+
+## Draw a click for a removable window screen
+
+Use a thumbnail showing the screen half in place. Start the headline with the way it fits. Give each description line a small job, such as naming the window type or telling the viewer what the demo covers. Avoid splitting a word or key phrase across lines.
+
+Preview the headline and image together on a small display. If the words about fit are hidden, rewrite the start. Open the video from that preview and make sure the first shot is the same product the thumbnail shows.
+
+# youtube/youtube-shorts-video
+YouTube Shorts ad size and safe area
+Find the saved Shorts video dimensions and keep-clear margins, plus Google's length guidance and a clip layout that leaves space for controls.
+What size and safe area should a YouTube Shorts ad use?
+
+Use the [[Shape]] vertical shape at [[Image or video size]]. Keep important words and details within the dated keep-clear margins below.
+
+A vertical clip can be the right shape and still put the most important action behind the interface. Look for movement on the right side and small text at the bottom. The checker draws bands on the frame so you can see the issue early. Use Google's preview for the actual view around the file.
+
+Keep the wording easy to read while the visuals move. A short label near the product can do more than several lines over a busy backdrop. Give the object enough space to move without slipping out of the center. Plan a final frame that shows the same item.
+
+## Film a hand pump for a bike tire
+
+Start with the pump attached to the valve. Show the hand using it and the tire holding its shape. Place a label where it does not obscure the valve or sit under the shaded right edge. Watch both shots so the label follows the product well.
+
+Open the saved video in the checker and compare the first frame with the margins. Then watch the platform preview as the hand moves. If that movement crosses a control, reframe the shot and inspect the new export.
+
+# youtube/youtube-skippable-in-stream-video
+YouTube skippable in-stream ad specs
+See when viewers can skip and what Google's saved billing notes say, then plan an opening that gets to the product quickly.
+When can viewers skip a YouTube in-stream ad?
+
+Google lets a viewer skip after the opening. [[Skip point]] Show the product and a useful action before that point.
+
+Use the opening to show what the ad is about. A slow scene that only makes sense after an explanation gives a viewer little reason to stay. Lead with a result or a clear problem the product addresses. Give the viewer a payoff for continuing, like a demonstration of a feature.
+
+A skip point and a billing point answer different questions. Read the bid note when you decide how to judge the campaign. A viewer can leave even if a clip still has room for a longer explanation. Keep key information readable in the picture and avoid counting on a headline beside it.
+
+## Open an ad for a portable label maker
+
+Start with a label coming out and a hand sticking it on a bin. Show the maker early enough that the viewer connects it to the result. Later in the clip, demonstrate changing a label roll or selecting a size if the product page supports that claim.
+
+Watch the opening muted at normal speed. Ask whether the label maker and its purpose are clear before the skip control appears. Measure the saved running time and preview the actual cut in the campaign editor. Reorder the opening if it takes too long to show the action.
+
+# youtube/youtube-square-video
+YouTube square video ad specs
+Measure a square YouTube ad and verify the format settings in Google Ads, with an example of adapting a clip for the square frame.
+Where should I check a square YouTube video ad?
+
+Use the size checker to measure the square edit. Its saved YouTube square row provides no dated upload rules, so confirm the actual dimensions and duration in the Google Ads format you select.
+
+Choose the campaign surface before naming the final export. A square edit describes the shape of the asset. In-feed, Shorts and in-stream describe where a video can appear. They have different guides. Knowing the shape does not tell you which formats the campaign will offer.
+
+A square crop may suit a scene with objects close together. If a wider recording places the item at the edge, try a new shot or use a different crop for that scene. Watch for cut-off text when changing the framing. The editor may keep text in its old position even after the picture moves.
+
+## Adapt a wide demo of a clip-on book light
+
+Crop the frame around the clip, the book and the edge of the light. Use a closer shot for the moment the light turns on. Keep the angle that shows where the clip attaches. Shift any caption into an open patch of the page.
+
+Save the square edit and measure the exported dimensions and duration. Open the selected format in Google Ads to verify it accepts the file and that the preview still shows the clip on the book. Keep the wide master if you need another cut.

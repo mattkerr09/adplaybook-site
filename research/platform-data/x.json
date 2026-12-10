@@ -1,0 +1,139 @@
+{
+  "key": "x",
+  "name": "X",
+  "manager_name": "X Ads Manager",
+  "source_url": "https://business.x.com/en/help/campaign-setup/creative-ad-specifications",
+  "placements": [
+    {
+      "key": "promoted_post_image",
+      "name": "Timeline: promoted post with image",
+      "verified_on": "2026-08-10",
+      "source_url": "https://business.x.com/en/help/campaign-setup/creative-ad-specifications.html",
+      "primary_text_chars": 257,
+      "primary_text_max_chars": 280,
+      "headline_chars": 70,
+      "headline_max_chars": 70,
+      "file_types": [
+        "JPG",
+        "PNG",
+        "GIF"
+      ],
+      "max_file_size_mb": 5,
+      "recommended_resolution": "1200 x 1200",
+      "aspect_ratio": "1:1",
+      "other_aspect_ratios": [
+        "1.91:1, 1200 x 628 recommended",
+        "4:5 — 1440 x 1800",
+        "2:3 — 1080 x 1620",
+        "9:16 — 1080 x 1920"
+      ],
+      "hashtag_chars": 21,
+      "rule_notes": {
+        "Text used by each link": "23 characters.",
+        "Website card image": "800 x 418 px at 1.91:1 or 800 x 800 px at 1:1 recommended. 5 MB maximum.",
+        "Website card title": "Up to two lines show. X suggests a 50-character target in its card copy guidance."
+      }
+    },
+    {
+      "key": "promoted_post_video",
+      "name": "Timeline: promoted post with video",
+      "verified_on": "2026-08-10",
+      "source_url": "https://business.x.com/en/help/campaign-setup/creative-ad-specifications.html",
+      "primary_text_chars": 257,
+      "primary_text_max_chars": 280,
+      "headline_chars": 70,
+      "headline_max_chars": 70,
+      "file_types": [
+        "MP4",
+        "MOV"
+      ],
+      "max_file_size_mb": 1024,
+      "recommended_resolution": "1200 x 1200",
+      "aspect_ratio": "1:1",
+      "other_aspect_ratios": [
+        "16:9 — 1920 x 1080 recommended",
+        "9:16 vertical"
+      ],
+      "rule_notes": {
+        "Text used by each link": "23 characters.",
+        "File size": "1 GB maximum. X recommends keeping the video under 30 MB.",
+        "Video length": "15 seconds or less is recommended. Maximum 2 minutes 20 seconds. Clips under 60 seconds loop.",
+        "Thumbnail": "Match the video shape. 5 MB maximum."
+      }
+    },
+    {
+      "key": "text_post",
+      "name": "Timeline: promoted text post",
+      "verified_on": "2026-08-10",
+      "source_url": "https://business.x.com/en/help/campaign-setup/creative-ad-specifications.html",
+      "primary_text_chars": 257,
+      "primary_text_max_chars": 280,
+      "headline_chars": null,
+      "rule_notes": {
+        "Text used by each link": "23 characters.",
+        "Headline": "No separate card headline."
+      }
+    }
+  ],
+  "objectives": [
+    {
+      "key": "REACH",
+      "name": "Reach",
+      "for": [
+        "awareness"
+      ],
+      "description": "Your ads will be optimized to reach as many unique people as possible within your budget."
+    },
+    {
+      "key": "VIDEO_VIEWS",
+      "name": "Video views",
+      "for": [
+        "awareness",
+        "consideration"
+      ],
+      "description": "Billed on impressions (CPM) or video views (CPV)."
+    },
+    {
+      "key": "PRE_ROLL_VIEWS",
+      "name": "Pre-roll views",
+      "for": [
+        "awareness",
+        "consideration"
+      ],
+      "description": "Run pre-roll ads before videos by popular creators and publishers."
+    },
+    {
+      "key": "ENGAGEMENT",
+      "name": "Engagement",
+      "for": [
+        "consideration"
+      ],
+      "description": "Engagements, with automatic bidding recommended for maximum delivery."
+    },
+    {
+      "key": "WEBSITE_TRAFFIC",
+      "name": "Website traffic",
+      "for": [
+        "consideration",
+        "conversion"
+      ],
+      "description": "Send people to your website or landing page."
+    },
+    {
+      "key": "APP_INSTALLS",
+      "name": "App installs",
+      "for": [
+        "conversion"
+      ],
+      "description": "Ads link directly to your app store listing and target people most likely to download."
+    }
+  ],
+  "objectives_verified_on": "2026-08-10",
+  "objectives_source_url": "https://business.x.com/en/help/campaign-setup/campaigns-101.html",
+  "special_ad_categories": {
+    "note": "The category list and targeting restrictions are unverified.",
+    "categories": [],
+    "verified_on": null,
+    "source_url": null
+  }
+}

@@ -1,0 +1,118 @@
+# google/credit
+Google Ads credit category and targeting
+See what the saved Google Ads credit entry covers and where to check the official targeting policy before building a financing ad.
+What does Google's restricted credit category cover?
+
+The saved credit entry covers ads about credit, loans and financing. The targeting details are unverified here. Open Google's policy and check the settings for the campaign you plan to run.
+
+Look at what the reader can get from the ad and the first page it opens. The ad may feature a retail product while the destination asks the reader to apply for a loan. A photo of the product cannot answer which policy to read. Compare the words in the offer with the words in the destination, then check the credit policy section.
+
+The saved entry gives a policy link without a checked date. Its trigger is a way to find the relevant section. Read the part that applies to the offer and locations you plan to use. Keep the policy and the Ads settings open together while you review.
+
+## Review an ad for financing a home appliance
+
+Suppose a shop promotes a washer and the main offer is an application for financing. Lay out the picture, headline, application page and campaign settings in a draft. Read the Google policy for credit offers and check any restrictions the account shows. Include the wording of the actual offer when you ask for help from the platform.
+
+Then review the ad as though you had arrived through the picture. Check which details are readable after the asset is cropped and the text is displayed. If the headline and page send different messages about financing, bring them into line before asking Google to review the campaign. Keep your notes linked to the specific draft you checked.
+
+# google/employment
+Google Ads employment category and targeting
+Find the saved Google Ads employment trigger, the official policy link, and a worked review of an ad for a role on a product team.
+What does Google's restricted employment category cover?
+
+The saved Google Ads entry covers jobs and recruitment. It does not give dated targeting details, so check Google's policy before choosing who should see an employment ad.
+
+Look at the action the ad invites someone to take. Selling a tool and inviting someone to apply to assemble it are different offers. A similar product photo might appear in both. Read the headline and the page the picture leads to. A title that names the opening makes it easier for someone to tell why they are there.
+
+Use the campaign settings to see which audience choices are available for the kind of ad you plan to run. Compare them with the official policy. Keep an eye on location and any audience filters you applied in a previous campaign. Review these with the full ad and job posting in front of you.
+
+## Review a product workshop job ad
+
+A shop wants a person to assemble wood shelves. It prepares a picture of a workbench and sends applicants to a posting for the job. Read the job title, duties and application instructions together. Open the platform policy before saving an audience for the ad.
+
+Try the preview at a small size and make sure the job title is readable, even if someone does not recognize the bench in the photo. Follow the destination to the application page. In your notes, keep the details of the job ad and the audience settings the account offered at the time you checked them. Use the platform's review for a decision about the campaign.
+
+# google/housing
+Google Ads housing category and targeting
+See what the saved Google Ads housing entry covers, then use the policy link to check a property ad and its audience options.
+What does Google's restricted housing category cover?
+
+The saved Google Ads entry covers property sale, rental and mortgage offers. This data has no dated targeting rules for housing. Use Google's policy and your campaign settings to check the offer.
+
+Start from what the reader is being invited to do. A photo of a kitchen could lead to a listing to rent a home or to a store selling a table. Open the actual destination and read how it describes the offer. Check the part of Google's policy that deals with that offer before carrying over an audience from another ad.
+
+Review a new campaign with the product or listing page open next to the audience settings. Compare locations and any reused settings with what the platform says applies to the campaign. Write down which property or financing offer the policy review covered so you can look it up if the creative changes.
+
+## Review an ad for an apartment listing
+
+A property manager wants to advertise a unit and links to the page where a visitor can ask for a tour. Check the listing name, the action on the page and the housing policy before saving the campaign. Review the location and audience fields actually offered by the account.
+
+Then look at the apartment photo in the ad preview. Check whether the scene still makes sense when a room is cropped and the headline appears beside it. Make the destination easy to match to the ad. If the offer changes from a tour to a financing message, open the policy again for the new draft.
+
+# meta/credit
+Meta credit special ad category and targeting
+Check which offers are covered by the saved Meta credit entry, with the official policy link and a worked review of a financing ad.
+What does the Meta credit special ad category cover?
+
+The saved entry points to offers like credit cards, loans and vehicle financing. Meta's exact category label and targeting limits are unverified in this data. Use its policy and your Ads Manager settings to confirm them.
+
+Read the whole offer before choosing a category. An ad can picture something useful, like a vehicle or an appliance, while asking the viewer to apply for financing. The landing page can make clear which step the advertiser is asking someone to take. Look for the words that describe that step before you use a saved audience.
+
+The notes flag age, gender, ZIP code and some detailed targeting options for review. Check the campaign's own settings and the current platform policy for the particular offer and location. If the account uses a broader category name, read the platform definition that goes with it before deciding whether it covers your draft.
+
+## Check an ad for a cargo bike payment plan
+
+Imagine a retailer whose ad sends people to a financing application for a cargo bike. Put the product image, message and application link side by side. Open the Meta policy and read its guidance for the offer. Review the campaign category options before choosing an audience.
+
+If you are changing an older product ad, check that its destination and audience match the updated plan. Inspect the creative and look for a label hidden by the crop. If a viewer could take the financing offer to mean something the destination does not say, edit the message and preview it again.
+
+# meta/employment
+Meta employment special ad category and targeting
+Find the job and recruiting topics in the Meta employment entry, with the official policy and a way to check a product hiring ad.
+What changes when a Meta ad covers employment?
+
+The saved Meta entry lists jobs, internships and certification programs as topics to check. Its notes flag audience changes. Look at Meta's policy to verify which restrictions apply to your campaign.
+
+Put the thing the viewer is asked to do in plain words. A workshop might promote a new product in one ad and invite job applications in another. The images can look alike. Link to the right destination and include the role in the copy if the campaign asks people to apply.
+
+Review any audience selections you copied from a previous product campaign. The saved notes flag age, gender, ZIP codes and some detailed targeting options without a dated rule for this entry. Use the official guidance and the controls the platform shows for the campaign. Check whether a revised job, destination or audience needs another policy review.
+
+## Review an ad for a role packing product orders
+
+Use a picture of the packing table to show the work. Name the position near the start of the ad and lead readers to the posting. Check the category options in Meta while the role and its location are in front of you. Look for which audience fields the account offers after you make the selection.
+
+Test the link and read the job description on a small screen. Make sure the image and copy both point to the role you need to fill. Record which posting and settings you reviewed so someone who takes over the campaign knows which version to check.
+
+# meta/housing
+Meta housing special ad category and targeting
+See the property offers in the saved Meta housing entry and where to check targeting controls for a sale, rental or mortgage ad.
+What changes when a Meta ad covers housing?
+
+The saved housing entry covers property sales, rentals, mortgages and homeowner insurance. Its notes flag audience controls. Confirm the category and exact restrictions in Meta's policy and campaign settings.
+
+Look at what the viewer can do after clicking. A picture of a living room can be part of a furniture ad, a home listing or an ad offering a mortgage. The call to action and the destination make the difference clear. Open them both before choosing which rule to look up.
+
+The stored notes flag age, gender, ZIP code and some detailed targeting settings for review. Keep the official policy open while you look at the settings for your account and location. If the campaign already has an audience copied from another ad, inspect those choices against the policy before using the new creative.
+
+## Review a listing for a space to rent
+
+Choose a picture of the room a viewer will actually find on the listing. Link to the listing and confirm that the action is a request to view or rent the space. Use that draft when reading the housing policy and choosing the campaign's category settings.
+
+Follow the link in the Feed preview. Check that the location, photo and action match the listing. If a different property replaces this one, review the destination and targeting for the replacement. Keep a record of the policy and settings you reviewed for each version.
+
+# meta/social-issues-elections-politics
+Meta social issues, elections and politics ads
+See what the saved Meta social issues, elections and politics entry covers and where to verify policy for a product ad with a civic message.
+When does Meta's social issues, elections and politics category matter?
+
+The saved entry flags elections, politics and legislative social issues as topics to check. It has no dated targeting details. Read Meta's policy for the exact treatment of your ad, message and locations.
+
+A product picture can have a second meaning when its text or destination discusses an election or public issue. Start by reading what the ad asks the viewer to support or do. Then read the first page the ad opens. Find the part of Meta's own policy that deals with the topic rather than applying a targeting rule from the housing or credit entries.
+
+Compare the topic, location and actual account options. Review the text a viewer will see after any headline or caption gets shortened. If the ad uses a picture of a slogan, check the slogan and the product description before submitting it. Use the platform's policy for any disclosure or settings it calls for.
+
+## Review an ad for a poster with a civic message
+
+Suppose a shop sells a poster that refers to an election. Gather the exact poster art, product description, caption and destination for review. Use the official policy to check the finished combination and the location where the ad would run. Ask the platform about requirements you cannot verify from those details.
+
+Check how the preview crops the poster. A reader needs to see enough of the text to understand what the item is. If a different caption or landing page changes what the ad asks readers to do, review that version before using it.
