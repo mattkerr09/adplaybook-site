@@ -9,22 +9,48 @@
         "price": "$29.95",
         "billing_basis": "Per month. 2,500 credits.",
         "quote": "Starter $29.95 per month",
-        "sale_on_read_date": true
+        "sale_on_read_date": true,
+        "use": "Start with the listed 2,500 credits if you have a small batch in mind. Find out what one draft costs in credits, then count how many drafts and retries you need."
       },
       {
         "name": "Plus",
         "price": "$49.95",
         "billing_basis": "Per month. 5,000 credits.",
         "quote": "Plus $49.95 per month",
-        "sale_on_read_date": true
+        "sale_on_read_date": true,
+        "use": "The 5,000-credit bundle doubles Starter. Compare them if one product takes most of Starter and you need to cover another product in the same month."
       },
       {
         "name": "Growth",
         "price": "$79.95",
         "billing_basis": "Per month. 10,000 credits.",
         "quote": "$79.95 per month",
-        "sale_on_read_date": true
+        "sale_on_read_date": true,
+        "use": "The 10,000-credit bundle doubles Plus. Compare it with Plus if you need room to work on more products or repeat more drafts."
       }
+    ],
+    "intro": "Zeely lists monthly plans with different credit bundles. Start here if you make ads in batches and want to see how much room each plan gives you to try drafts.",
+    "guide_note": "Monthly prices and credit bundles for people who make ads in batches.",
+    "math_note": "Add twelve monthly payments to get the total at the listed rate. All three rates are promotional. The total is a budget example. Check Zeely for the rate and terms of your next payment.",
+    "use_heading": "Choose a credit bundle for your batch",
+    "adplaybook": "AdPlaybook fits people who start with a product page and photos. Free lets you preview picture and motion ads and check where the text came from. {pro_price} for clean files. If you run the same campaign for months, the key does not add a new bill each month.",
+    "questions": [
+      [
+        "How many finished ads can I get from 2,500 credits?",
+        "The Starter row gives you a credit total. Find out what each kind of ad costs in credits before you use that number to plan a batch."
+      ],
+      [
+        "Does Zeely offer a trial?",
+        "The dated read gives no trial terms for Starter, Plus or Growth. Check the terms before you plan any production work around a trial."
+      ],
+      [
+        "Does Growth require a year up front?",
+        "Zeely lists Growth per month in this read. The twelve-month figure adds twelve payments at the listed monthly rate."
+      ],
+      [
+        "What if I skip a month of making ads?",
+        "Check Zeely's billing terms for the months you need. With AdPlaybook, the choice to pay for Pro comes when you need to export clean files."
+      ]
     ]
   },
   "creatify": {
@@ -37,33 +63,61 @@
         "price": "$27",
         "billing_basis": "Per month, billed yearly. 280 credits per month.",
         "quote": "$27 / month 280 credits / mo",
-        "sale_on_read_date": true
+        "sale_on_read_date": true,
+        "use": "Use the listed 280 credits per month to budget for work you do each month. Compare the allowance with what you use in a test batch."
       },
       {
         "name": "Standard",
         "price": "$10",
         "billing_basis": "Per month, billed yearly.",
-        "quote": "Standard $10 / month"
+        "quote": "Standard $10 / month",
+        "use": "The yearly bill is lower than the other listed yearly bills. The read gives no credit count, so check the allowance before you plan work around it."
       },
       {
         "name": "Ultra",
         "price": "$47",
         "billing_basis": "Per month, billed yearly.",
         "quote": "Ultra $47 / month",
-        "sale_on_read_date": true
+        "sale_on_read_date": true,
+        "use": "Confirm the credits and what they cover before planning for more drafts on Ultra. The table gives its yearly billing basis."
       },
       {
         "name": "Business",
         "price": "From $136",
         "billing_basis": "Per month.",
-        "quote": "Business From $136 / month"
+        "quote": "Business From $136 / month",
+        "use": "The word From gives you a starting figure. Ask for the price and the credit allowance for the work you do."
       },
       {
         "name": "Free",
         "price": "Free",
         "billing_basis": "10 credits per month.",
-        "quote": "The Free Plan includes 10 monthly credits."
+        "quote": "The Free Plan includes 10 monthly credits.",
+        "use": "The 10 monthly credits give you a starting point for a small test before you pay."
       }
+    ],
+    "intro": "Creatify shows monthly rates for several plans with yearly billing. Use this guide if you want to try a small batch first and need to know what a paid plan would put on your bill.",
+    "guide_note": "A Free plan with monthly credits and paid plans with different billing terms.",
+    "math_note": "For Standard, Pro and Ultra, the monthly figure shows how the yearly bill breaks down. Business starts at a monthly rate. The totals use the rates from the read date, including the promotional rates for Pro and Ultra.",
+    "use_heading": "Plan a test before choosing a paid tier",
+    "adplaybook": "AdPlaybook fits a workflow that starts with your own site copy and product photos. Check where the words came from while you preview in Free. {pro_price} to export clean pictures and motion ads, without a yearly Pro bill.",
+    "questions": [
+      [
+        "Can I pay for a single month of Pro at the listed rate?",
+        "Creatify lists that Pro rate with yearly billing. Use the total in the final column to plan around that listing."
+      ],
+      [
+        "Is Creatify Free a timed trial?",
+        "The read calls it a Free plan and gives a monthly credit count. It gives no separate trial terms for the paid plans."
+      ],
+      [
+        "Can I count on the Business total?",
+        "Use it as a starting point. The read gives neither the price for your setup nor a credit count for that row."
+      ],
+      [
+        "Can I use a draft from AdPlaybook Free after turning on Pro?",
+        "Yes. Pro lets you export clean files from the ads you already made in Free."
+      ]
     ]
   },
   "adcreative-ai": {
@@ -76,22 +130,48 @@
         "price": "$20",
         "billing_basis": "Per month, billed yearly. 20 credits per month.",
         "quote": "$20 /month*",
-        "sale_on_read_date": true
+        "sale_on_read_date": true,
+        "use": "If you make a small batch each month, count the steps it takes in credits. Compare your total with the listed 20 credits per month."
       },
       {
         "name": "Pro",
         "price": "$125",
         "billing_basis": "Per month, billed yearly. 300 credits per month.",
         "quote": "$125 /month*",
-        "sale_on_read_date": true
+        "sale_on_read_date": true,
+        "use": "Use the listed 300 credits per month to plan how much work you can take on. Leave room to retry the steps that use credits."
       },
       {
         "name": "Ultimate",
         "price": "$500",
         "billing_basis": "Per month, billed yearly.",
         "quote": "$500 /month*",
-        "sale_on_read_date": true
+        "sale_on_read_date": true,
+        "use": "The read gives the rate and billing basis. Ask what credit allowance comes with Ultimate before you use its price to plan a larger workload."
       }
+    ],
+    "intro": "AdCreative.ai lists monthly rates with yearly billing for Starter, Pro and Ultimate. Use this guide if you need to match a recurring ad workload to a monthly credit allowance.",
+    "guide_note": "Yearly bills and monthly credits on Starter and Pro for planning a regular ad calendar.",
+    "math_note": "The last column shows the yearly bill at the listed monthly rate. All three rates are promotional in this read. Check the source for the rate on a new bill.",
+    "use_heading": "Match the allowance to your ad calendar",
+    "adplaybook": "Choose AdPlaybook if you want to see the source on your site for each line of ad copy. Free previews the picture and motion ads on screen. {pro_price} for clean files. The license covers up to 3 computers at a time, and the price stays the same if your ad calendar is uneven.",
+    "questions": [
+      [
+        "Do I get a year's credits up front with Starter or Pro?",
+        "The prices are billed yearly. Both rows list credits per month. The read gives no terms for moving unused credits into a later month."
+      ],
+      [
+        "Can I make 300 ads a month with AdCreative.ai Pro?",
+        "The 300 in the table is a credit count. To work out the number of ads, check how credits are used for the work you do on a draft."
+      ],
+      [
+        "Is there a trial for any of the yearly plans?",
+        "The saved read gives no trial terms for Starter, Pro or Ultimate. Check how trial access ends and when billing starts before signing up."
+      ],
+      [
+        "What if I mainly need to check ad copy against my website?",
+        "In AdPlaybook Free, you can preview the ad and see the part of your site each line came from. Pro is for taking the clean files out of the app."
+      ]
     ]
   },
   "canva": {
@@ -104,21 +184,47 @@
         "price": "US$ 9",
         "billing_basis": "Per month for one person.",
         "quote": "US$ 9",
-        "sale_on_read_date": true
+        "sale_on_read_date": true,
+        "use": "Use this row to plan for one person. If a teammate needs access to work on the ads, check their access before putting both people under this price."
       },
       {
         "name": "Business",
         "price": "US$ 12.50",
         "billing_basis": "Per month per person.",
         "quote": "US$ 12.50",
-        "sale_on_read_date": true
+        "sale_on_read_date": true,
+        "use": "Start with the price for each person. If one person builds the ad and another needs to work on it too, count both in the team bill."
       },
       {
         "name": "Free",
         "price": "US$ 0",
         "billing_basis": "Per month for one person.",
-        "quote": "US$ 0 /month for one person"
+        "quote": "US$ 0 /month for one person",
+        "use": "The price is for one person. Try the steps you use to make a draft before deciding which parts of the work need a paid plan."
       }
+    ],
+    "intro": "Canva's listed prices distinguish access for one person from a rate per person. If you make ads yourself or share the work with a team, count who needs access before comparing plans.",
+    "guide_note": "Rates for one person or per person when a team works on campaign files.",
+    "math_note": "Each total is for one person over twelve months. The paid rows use the promotional rates from the read date. For Business, multiply the total by the number of people you need to cover.",
+    "use_heading": "Budget for the people who work on the ads",
+    "adplaybook": "AdPlaybook fits someone who starts with a website and product photos and needs ad files sized for the platforms the app covers. Free lets you check the draft on screen. {pro_price} and covers up to 3 computers at a time under one key. Count computers for that key and people for Canva Business.",
+    "questions": [
+      [
+        "What would two people pay for Canva Business at the listed rate?",
+        "Double the monthly rate in the Business row, then multiply by twelve. If more people need access, multiply that row's annual total by the number you plan to cover."
+      ],
+      [
+        "Should I budget Canva credits for these plans?",
+        "The saved read gives prices for one person or per person. It gives no credit count for any of the listed plans."
+      ],
+      [
+        "Is Canva Free the same thing as a trial of Pro?",
+        "The read lists Free as its own plan. It gives no trial terms for Pro or Business. Check those when you choose paid access."
+      ],
+      [
+        "Do I need another AdPlaybook Pro key if I work on a second machine?",
+        "The same key can cover that machine if you have a spot free. Each key covers up to 3 computers at a time."
+      ]
     ]
   }
 }

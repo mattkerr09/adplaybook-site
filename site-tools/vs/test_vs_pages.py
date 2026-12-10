@@ -3,6 +3,7 @@
 
 from collections import Counter, defaultdict
 from datetime import date, timedelta
+from decimal import Decimal
 import json
 from pathlib import Path
 import re
@@ -17,7 +18,6 @@ SITE = HERE.parents[1] / "site"
 BASE = "https://adplaybook.app"
 SLUGS = ("zeely", "creatify", "adcreative-ai", "canva")
 ROUTES = ("/vs/", *(f"/vs/{slug}/" for slug in SLUGS))
-SALE_NOTE = "This was a sale price on the day we read it. Check their page for today's price."
 BANNED = re.compile(
     r"\b(?:limited|expensive|worse|lacks|cheaper|save|was|best|only|percent|user counts?|reviews?|ratings?)\b"
     r"|#1\b|%",
@@ -35,6 +35,8 @@ class Page(PageReader):
         self.scripts = []
         self.titles = []
         self.copy = []
+        self.annual = []
+        self.prices = []
         self.capture = None
         self.html = path.read_text(encoding="utf-8")
         self.feed(self.html)
@@ -44,7 +46,7 @@ class Page(PageReader):
         super().handle_starttag(tag, attributes)
         attrs = dict(attributes)
         self.tags[tag].append(attrs)
-        if tag in ("a", "title", "script", "style"):
+        if tag in ("a", "title", "script", "style", "td"):
             self.capture = (tag, attrs, [])
         if tag == "br":
             self.copy.append(" ")
@@ -61,6 +63,10 @@ class Page(PageReader):
             self.titles.append(" ".join(value.split()))
         elif tag == "script" and attrs.get("type") == "application/ld+json":
             self.scripts.append(value)
+        elif "data-rival-price" in attrs:
+            self.prices.append((attrs["data-rival-price"], value))
+        elif "data-rival-annual" in attrs:
+            self.annual.append((attrs["data-rival-annual"], value))
         self.capture = None
 
     def handle_data(self, value):
@@ -92,6 +98,19 @@ def check_prices(page, plans):
     return visible == actual == allowed
 
 
+def check_annual_math(page, plans):
+    if [name for name, _ in page.annual] != [plan["name"] for plan in plans]:
+        return False
+    for (_, math), plan in zip(page.annual, plans):
+        match = re.fullmatch(r"(From )?([\d,.]+) × 12 = ([\d,.]+)", math)
+        amount = Decimal(DOLLARS.findall(plan["price"])[0].replace(",", "")) if plan["price"] != "Free" else Decimal(0)
+        if (not match or bool(match[1]) != plan["price"].startswith("From ")
+                or Decimal(match[2].replace(",", "")) != amount
+                or Decimal(match[3].replace(",", "")) != amount * 12):
+            return False
+    return True
+
+
 def check_source(page, rival):
     day = date.fromisoformat(rival["read_at"][:10])
     label = f"Read on {day.day} {day:%B %Y}"
@@ -110,7 +129,7 @@ def check_copy(page):
             values.extend(attrs[key] for key in ("title", "aria-label", "alt") if attrs.get(key))
             if attrs.get("property", "").startswith("og:") or attrs.get("name", "").startswith("twitter:"):
                 values.append(attrs.get("content", ""))
-    return all(not BANNED.search(value.replace(SALE_NOTE, "")) for value in values)
+    return all(not BANNED.search(value) for value in values)
 
 
 def check_faq(page):
@@ -123,7 +142,7 @@ def check_faq(page):
         schema = [(q["name"], q["acceptedAnswer"]["text"]) for q in faq_nodes[0]["mainEntity"]]
     except (KeyError, TypeError, ValueError, AttributeError):
         return False
-    return len(page.faq) == 3 and all(q and a for q, a in page.faq) and schema == page.faq
+    return len(page.faq) >= 4 and all(q and a for q, a in page.faq) and schema == page.faq
 
 
 def check_links(pages):
@@ -209,15 +228,20 @@ def main():
             f'{rival["name"]} {plan["name"]}' for rival in rivals.values() for plan in rival["plans"]
             if not 1 <= len(plan.get("quote", "").split()) <= 12
         ]),
-        ("Sale notices match the data and no prices are struck out", [
+        ("Promotional rate labels match the read and no prices are struck out", [
             route for route, (page, rival) in comparisons.items()
-            if "".join(page.copy).count(SALE_NOTE) != int(any(p.get("sale_on_read_date") for p in rival["plans"]))
+            if page.prices != [(plan["name"], plan["price"]
+                                + ("Promotional rate" if plan.get("sale_on_read_date") else ""))
+                               for plan in rival["plans"]]
             or any(page.tags[tag] for tag in ("s", "strike", "del"))
+        ]),
+        ("Twelve-month examples match the dated listed prices", [
+            route for route, (page, rival) in comparisons.items() if not check_annual_math(page, rival["plans"])
         ]),
         ("Page copy avoids banned wording", [route for route, page in pages.items() if not check_copy(page)]),
         ("No img tags", [route for route, page in pages.items() if page.tags["img"]]),
-        ("Three visible questions and answers match the FAQ JSON-LD", [
-            route for route, (page, _) in comparisons.items() if not check_faq(page)
+        ("At least four visible questions and answers match the FAQ JSON-LD", [
+            route for route, page in pages.items() if not check_faq(page)
         ]),
         ("All internal links resolve in site/", check_links(pages)),
     ]

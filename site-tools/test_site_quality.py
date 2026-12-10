@@ -19,11 +19,11 @@ TOOLS = Path(__file__).resolve().parent
 LAUNCH = run_path(str(TOOLS / "test_launch_pages.py"))
 SITE, BASE, HOST = (LAUNCH[key] for key in ("SITE", "BASE", "HOST"))
 LAUNCH_ROUTES = LAUNCH["LAUNCH_PAGES"] | {"/", "/contact/"}
-NOINDEX = LAUNCH["NOINDEX"]
 CHECK_LIVE = run_path(str(TOOLS / "check_live_urls.py"))["check"]
 KIT = run_path(str(TOOLS / "jsonld.py"))
 LOAD_CONFIG = KIT["load_config"]
 WHOLE = run_path(str(TOOLS / "test_whole_site.py"))
+NOINDEX = WHOLE["NOINDEX"]
 LOCAL_PATH = WHOLE["LOCAL_PATH"]
 STATS_SCRIPT = WHOLE["STATS_SCRIPT"]
 IMAGE_TYPES = frozenset(".apng .avif .bmp .gif .ico .jfif .jpeg .jpg .png .svg .svgz .tif .tiff .webp".split())
@@ -101,7 +101,7 @@ class Page(WHOLE["Page"]):
             or "data-checked" in item.attrs for item in self.open
         ):
             self.body_text.append(data)
-            if "main" in tags:
+            if "main" in tags and not tags & {"header", "nav", "footer"}:
                 self.main_text.append(data)
 
 
@@ -618,7 +618,7 @@ def near_duplicates(pages):
         shingles[page.route] = set(zip(words, words[1:], words[2:], words[3:], words[4:]))
     errors = []
     for (first, a), (second, b) in combinations(shingles.items(), 2):
-        if a and b and (score := len(a & b) / len(a | b)) > .5:
+        if a and b and (score := len(a & b) / len(a | b)) >= .5:
             errors.append(f"{first} and {second}: {score:.2f}")
     return errors
 
@@ -795,7 +795,7 @@ def main():
     report("Website hosts match Privacy", f"{len(pages)} pages and all site scripts", privacy(pages, config))
     report("Contact lists at most one other mail address", "1 page",
            ["need the Contact page and at most one other address"] if contact is None or len(addresses) > 2 else [])
-    report("Main text shingle overlap at most 0.5", f"{len(pages)} pages", near_duplicates(pages))
+    report("Main text shingle overlap below 0.5", f"{len(pages)} pages", near_duplicates(pages))
     llms = (SITE / "llms.txt").read_text(encoding="utf-8")
     report("Sitemap, robots.txt and llms.txt match built routes", f"{len(pages)} pages",
            WHOLE["crawl_files"](pages) + WHOLE["crawl_sections"](pages, llms))

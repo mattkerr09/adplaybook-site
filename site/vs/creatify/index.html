@@ -76,26 +76,34 @@
  "mainEntity": [
   {
    "@type": "Question",
-   "name": "Where did you read the Creatify prices?",
+   "name": "Can I pay for a single month of Pro at the listed rate?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "We read them on the Creatify pricing page on 30 November 2026."
+    "text": "Creatify lists that Pro rate with yearly billing. Use the total in the final column to plan around that listing."
    }
   },
   {
    "@type": "Question",
-   "name": "Will I need a subscription for AdPlaybook Pro?",
+   "name": "Is Creatify Free a timed trial?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. AdPlaybook Pro will cost $39 once."
+    "text": "The read calls it a Free plan and gives a monthly credit count. It gives no separate trial terms for the paid plans."
    }
   },
   {
    "@type": "Question",
-   "name": "Can I get AdPlaybook now?",
+   "name": "Can I count on the Business total?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "AdPlaybook is still in development. You can sign up for an email when it is ready."
+    "text": "Use it as a starting point. The read gives neither the price for your setup nor a credit count for that row."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I use a draft from AdPlaybook Free after turning on Pro?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Pro lets you export clean files from the ads you already made in Free."
    }
   }
  ]
@@ -139,38 +147,39 @@
 <main id="main">
 <div class="page"><div class="wrap">
   <h1>Creatify and AdPlaybook</h1>
-  <p class="lede">Creatify showed monthly prices with a yearly bill for Pro, Standard and Ultra. The Business plan had a monthly price.</p>
-  <h2>Creatify plans</h2>
-  <div class="tbl-wrap">
+  <p class="lede">Creatify shows monthly rates for several plans with yearly billing. Use this guide if you want to try a small batch first and need to know what a paid plan would put on your bill.</p>
+  <h2 id="rival-plans">Creatify plans</h2>
+  <div class="tbl-wrap" tabindex="0" role="region" aria-labelledby="rival-plans">
     <table>
       <caption><a href="https://creatify.ai/pricing" rel="nofollow noopener">Read on <time datetime="2026-11-30">30 November 2026</time></a></caption>
-      <thead><tr><th scope="col">Plan</th><th scope="col">Price</th><th scope="col">Billing</th></tr></thead>
+      <thead><tr><th scope="col">Plan</th><th scope="col">Listed price</th><th scope="col">Billing and credits</th><th scope="col">12 months in USD</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Pro</th><td data-rival-price="Pro">$27<br><small>Sale price</small></td><td>Per month, billed yearly. 280 credits per month.</td></tr>
-        <tr><th scope="row">Standard</th><td data-rival-price="Standard">$10</td><td>Per month, billed yearly.</td></tr>
-        <tr><th scope="row">Ultra</th><td data-rival-price="Ultra">$47<br><small>Sale price</small></td><td>Per month, billed yearly.</td></tr>
-        <tr><th scope="row">Business</th><td data-rival-price="Business">From $136</td><td>Per month.</td></tr>
-        <tr><th scope="row">Free</th><td data-rival-price="Free">Free</td><td>10 credits per month.</td></tr>
+        <tr><th scope="row">Pro</th><td data-rival-price="Pro">$27<br><small>Promotional rate</small></td><td>Per month, billed yearly. 280 credits per month.</td><td data-rival-annual="Pro">27 × 12 = 324</td></tr>
+        <tr><th scope="row">Standard</th><td data-rival-price="Standard">$10</td><td>Per month, billed yearly.</td><td data-rival-annual="Standard">10 × 12 = 120</td></tr>
+        <tr><th scope="row">Ultra</th><td data-rival-price="Ultra">$47<br><small>Promotional rate</small></td><td>Per month, billed yearly.</td><td data-rival-annual="Ultra">47 × 12 = 564</td></tr>
+        <tr><th scope="row">Business</th><td data-rival-price="Business">From $136</td><td>Per month.</td><td data-rival-annual="Business">From 136 × 12 = 1,632</td></tr>
+        <tr><th scope="row">Free</th><td data-rival-price="Free">Free</td><td>10 credits per month.</td><td data-rival-annual="Free">0 × 12 = 0</td></tr>
       </tbody>
     </table>
   </div>
-  <p>This was a sale price on the day we read it. Check their page for today's price.</p>
-  <h2 id="adplaybook-plans">AdPlaybook plans</h2>
-  <div class="tbl-wrap">
-    <table aria-labelledby="adplaybook-plans">
-      <thead><tr><th scope="col">Plan</th><th scope="col">Price</th><th scope="col">What you get</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Free</th><td>Free</td><td>Make picture and motion ads from your website and product photos. See where each line of ad text came from on your site.</td></tr>
-        <tr><th scope="row">Pro</th><td>$39 once</td><td>One Pro key covers up to 3 computers at a time.</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p><a class="btn btn-primary" href="/download/#sub-form">Email me at launch</a></p>
+  <p>For Standard, Pro and Ultra, the monthly figure shows how the yearly bill breaks down. Business starts at a monthly rate. The totals use the rates from the read date, including the promotional rates for Pro and Ultra.</p>
+  <h2>Plan a test before choosing a paid tier</h2>
+  <ul>
+    <li><strong>Pro</strong>. Use the listed 280 credits per month to budget for work you do each month. Compare the allowance with what you use in a test batch.</li>
+    <li><strong>Standard</strong>. The yearly bill is lower than the other listed yearly bills. The read gives no credit count, so check the allowance before you plan work around it.</li>
+    <li><strong>Ultra</strong>. Confirm the credits and what they cover before planning for more drafts on Ultra. The table gives its yearly billing basis.</li>
+    <li><strong>Business</strong>. The word From gives you a starting figure. Ask for the price and the credit allowance for the work you do.</li>
+    <li><strong>Free</strong>. The 10 monthly credits give you a starting point for a small test before you pay.</li>
+  </ul>
+  <h2>Where AdPlaybook fits</h2>
+  <p>AdPlaybook fits a workflow that starts with your own site copy and product photos. Check where the words came from while you preview in Free. Pro will cost $39 once to export clean pictures and motion ads, without a yearly Pro bill.</p>
+  <p>AdPlaybook is still in development. <a class="btn btn-primary" href="/download/#sub-form">Email me at launch</a></p>
   <h2>Questions</h2>
   <div class="faq">
-    <details><summary>Where did you read the Creatify prices?</summary><p>We read them on the Creatify pricing page on 30 November 2026.</p></details>
-    <details><summary>Will I need a subscription for AdPlaybook Pro?</summary><p>No. AdPlaybook Pro will cost $39 once.</p></details>
-    <details><summary>Can I get AdPlaybook now?</summary><p>AdPlaybook is still in development. You can sign up for an email when it is ready.</p></details>
+    <details><summary>Can I pay for a single month of Pro at the listed rate?</summary><p>Creatify lists that Pro rate with yearly billing. Use the total in the final column to plan around that listing.</p></details>
+    <details><summary>Is Creatify Free a timed trial?</summary><p>The read calls it a Free plan and gives a monthly credit count. It gives no separate trial terms for the paid plans.</p></details>
+    <details><summary>Can I count on the Business total?</summary><p>Use it as a starting point. The read gives neither the price for your setup nor a credit count for that row.</p></details>
+    <details><summary>Can I use a draft from AdPlaybook Free after turning on Pro?</summary><p>Yes. Pro lets you export clean files from the ads you already made in Free.</p></details>
   </div>
 </div></div>
 </main>

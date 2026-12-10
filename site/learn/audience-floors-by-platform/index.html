@@ -127,12 +127,12 @@
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/learn/">Learn</a></nav>
   <article>
     <h1>Minimum audience size for LinkedIn ads and other platforms</h1>
-    <p class="lede">Four platforms publish a hard floor. Below it, campaigns are accepted, go live, and deliver nothing. Here&#x27;s each one with its source.</p>
+    <p class="lede">LinkedIn counts member accounts per ad set. TikTok counts matched users in a Custom Audience. Meta checks how many people from one country are in a lookalike source.</p>
     <p class="checked">Published <time datetime="2026-08-10" data-published>10 Aug 2026</time>. Updated <time datetime="2026-09-24" data-checked>24 Sep 2026</time></p>
 
-    <p>Several platforms enforce a minimum below which an ad set simply won't run.
-    None of them raise an error at setup. The campaign is created, the status looks
-    healthy, and there's no delivery.</p>
+    <p>Start by checking what the platform counts. The number of rows in a
+    customer file, the number of people the platform matches, and the number of
+    members in an ad set can all differ.</p>
 
     <h2>What is the minimum audience size on each ad platform?</h2>
 
@@ -154,12 +154,16 @@
 
     <h2>Does the minimum apply per campaign or per ad set?</h2>
 
-    <p>A floor that applies per ad set multiplies by the number of cells in your
-    test. This is the single most common way a well-designed experiment produces
-    nothing: the audience was fine, the split wasn't.</p>
+    <p>Use the forecast after you set the filters on each LinkedIn ad set.
+    In a split test with two separate groups of 350 and 250, the total is 600.
+    The group with 250 still falls below the 300 member minimum. Check each
+    group before you make the ads for it. See the
+    <a href="https://www.linkedin.com/help/lms/answer/a423690" rel="nofollow noopener">LinkedIn audience size guide</a>.</p>
 
-    <p>Work it out before you write creative, not after. On LinkedIn especially, the
-    forecast panel is the step that most often sends you back to the start.</p>
+    <p>For TikTok, look up the matched count on the Custom Audience you intend
+    to use. For Meta, check how many people in the source are from the same
+    country. The <a href="/learn/meta-lookalike-minimum-source/">Meta lookalike guide</a>
+    shows how a list can miss that floor even when the total looks large.</p>
 
     <h2>What if my platform publishes no minimum?</h2>
 
@@ -167,6 +171,11 @@
     or didn't state one on the pages we read. Absence here means we couldn't verify
     one, not that none exists. Each <a href="/specs/">spec page</a> lists what we
     could and couldn't check.</p>
+
+    <p>X's entry covers spending. The X campaign guide says there is no minimum
+    campaign spend. Use that fact for budget planning. Use the table's audience
+    counts when you check whether a group meets the rules of LinkedIn, TikTok,
+    or Meta.</p>
 
     <nav class="related" aria-label="Related pages">
       <h2>Related</h2>
@@ -176,9 +185,6 @@
         <li><a href="/learn/tiktok-captions-no-links-hashtags/">TikTok ad captions can&#x27;t contain links, @ or hashtags</a></li>
       </ul>
     </nav>
-
-    <h2>Where AdPlaybook fits</h2>
-    <p><a href="/pricing/">AdPlaybook</a> is being built to make picture and short motion ads sized for Meta, TikTok, Google, and YouTube Shorts, and you set audience sizes on the ad platform.</p>
   </article>
 </div></div>
 </main>
