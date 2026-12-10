@@ -36,7 +36,7 @@ import sys
 from datetime import date
 from pathlib import Path
 from runpy import run_path
-from typing import Any, Dict, List
+from typing import Any, Dict, Iterable, List
 
 SITE = Path(__file__).resolve().parents[1]
 BASE_URL = "https://adplaybook.app"
@@ -1860,6 +1860,23 @@ changes a limit and the spec is re-checked, the page changes with it.</p>
          body=body)
 
 
+def write_sitemap(paths: Iterable[str]) -> None:
+    sitemap = run_path(str(SITE / "site-tools/sitemap.py"))
+    output = SITE / "sitemap.xml"
+    has_git = sitemap["in_git_worktree"](SITE)
+    previous = {} if has_git else sitemap["saved_dates"](output)
+    urls = []
+    for path in sorted(set(paths)):
+        url = BASE_URL + path
+        source = SITE / path.strip("/") / "index.html"
+        day = sitemap["git_lastmod"](source) if has_git else previous.get(url)
+        urls.append(sitemap["sitemap_entry"](url, day))
+    output.write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+        f"{''.join(urls)}</urlset>\n")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--app-repo", default=str(Path.home() / "ad maker app"))
@@ -1891,20 +1908,7 @@ def main() -> int:
     from checker import build as build_checker  # noqa: E402
     build_checker(page, specs)
 
-    sitemap = run_path(str(SITE / "site-tools/sitemap.py"))
-    output = SITE / "sitemap.xml"
-    has_git = sitemap["has_git_history"](SITE)
-    previous = {} if has_git else sitemap["saved_dates"](output)
-    urls = []
-    for path in sorted({path for path, _ in PAGES}):
-        url = BASE_URL + path
-        source = SITE / path.strip("/") / "index.html"
-        day = sitemap["git_lastmod"](source) if has_git else previous.get(url)
-        urls.append(sitemap["sitemap_entry"](url, day))
-    output.write_text(
-        '<?xml version="1.0" encoding="UTF-8"?>'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-        f"{''.join(urls)}</urlset>\n")
+    write_sitemap(path for path, _ in PAGES)
 
     # ---- hand-maintained pages must not rot on a release --------------------
     #

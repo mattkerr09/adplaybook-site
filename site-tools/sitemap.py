@@ -2,7 +2,8 @@
 """sitemap.py SITE_DIR --base https://example.com [--out SITE_DIR/sitemap.xml]
 
 Writes sitemap.xml for every page in SITE_DIR (index.html files and other .html pages). Dates come
-from content changes in Git. A copy built outside Git keeps the dates from its source sitemap.
+from content changes in Git, with today's UTC date for new or edited pages. A copy built outside
+Git keeps the dates from its source sitemap where available.
 Pages marked noindex, 404.html and anything under shots/ are left out.
 --include-noindex is for the kit's demo only (every demo page is noindex
 on purpose); it still leaves out buy, dl and thank-you pages. Never use it on a live site. Families (/vs/, /learn/, /how-to/, /best/, /for/, /tools/) come
@@ -15,7 +16,7 @@ import os
 import re
 import subprocess
 import sys
-from datetime import date
+from datetime import date, datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from xml.etree import ElementTree
@@ -38,37 +39,64 @@ class PageContent(HTMLParser):
     def __init__(self, markup):
         super().__init__()
         self.tokens = []
+        self.main_tokens = None
+        self.in_main = False
         self.skip = None
+        self.skip_depth = 0
         self.schema = False
         self.feed(markup)
         self.close()
+        # Legacy pages have no main element, so use their body content.
+        if self.main_tokens is not None:
+            self.tokens = self.main_tokens
+
+    def add_tokens(self, tokens):
+        target = self.main_tokens if self.in_main else self.tokens
+        target.extend(tokens)
 
     def handle_starttag(self, tag, attrs):
         if self.skip:
+            if tag == self.skip:
+                self.skip_depth += 1
             return
         values = dict(attrs)
-        if tag in {"footer", "style"} or (tag == "script" and values.get("type") != "application/ld+json"):
+        if (tag in {"head", "nav", "footer", "style"} or (tag == "header" and not self.in_main)
+                or (tag == "script" and values.get("type") != "application/ld+json")):
             self.skip = tag
-        elif tag != "meta" or (values.get("http-equiv") or "").lower() != "content-security-policy":
+            self.skip_depth = 1
+        elif tag == "main":
+            self.in_main = True
+            self.main_tokens = []
+        elif tag not in {"html", "body", "meta"}:
             self.schema = tag == "script"
-            self.tokens.append((tag, sorted((key, value) for key, value in values.items() if key != "rel")))
+            self.add_tokens([(tag, sorted((key, value) for key, value in values.items() if key != "rel"))])
 
     def handle_endtag(self, tag):
-        if self.skip == tag:
-            self.skip = None
-        elif not self.skip:
+        if self.skip:
+            if self.skip == tag:
+                self.skip_depth -= 1
+                if self.skip_depth == 0:
+                    self.skip = None
+        elif tag == "main":
+            self.in_main = False
+        elif tag not in {"html", "body", "meta"}:
             self.schema = False
-            self.tokens.append(("/" + tag, []))
+            self.add_tokens([("/" + tag, [])])
 
     def handle_data(self, data):
         if not self.skip:
             if self.schema:
                 try:
-                    self.tokens.append(json.loads(data))
+                    self.add_tokens([json.loads(data, object_hook=without_modified_date)])
                     return
                 except ValueError:
                     pass
-            self.tokens.extend(data.split())
+            self.add_tokens(data.split())
+
+
+def without_modified_date(fields):
+    fields.pop("dateModified", None)
+    return fields
 
 
 def git(directory, *args, check=True):
@@ -76,8 +104,13 @@ def git(directory, *args, check=True):
                           encoding="utf-8", timeout=30)
 
 
-def has_git_history(directory):
-    return git(directory, "rev-parse", "--verify", "HEAD", check=False).returncode == 0
+def in_git_worktree(directory):
+    result = git(directory, "rev-parse", "--is-inside-work-tree", check=False)
+    return result.returncode == 0 and result.stdout.strip() == "true"
+
+
+def utc_today():
+    return datetime.now(timezone.utc).date()
 
 
 def current_date(value):
@@ -85,28 +118,37 @@ def current_date(value):
         day = date.fromisoformat(value or "")
     except ValueError:
         return None
-    if day <= date.today():
+    if day <= utc_today():
         return day.isoformat()
     return None
 
 
+def git_content(path, revision):
+    blob = git(path.parent, "show", f"{revision}:./{path.name}", check=False)
+    if not blob.returncode:
+        return PageContent(blob.stdout).tokens
+    if ("does not exist in" in blob.stderr or "exists on disk, but not in" in blob.stderr
+            or (revision == "HEAD" and "invalid object name 'HEAD'" in blob.stderr)):
+        return None
+    blob.check_returncode()
+
+
 def git_lastmod(path):
-    """Return the date of the last content change to the committed HTML."""
+    """Return the date of the last content change, including edits to the local file."""
     path = Path(path)
+    today = utc_today().isoformat()
+    committed = git_content(path, "HEAD")
+    if committed is None or PageContent(path.read_text(encoding="utf-8", errors="replace")).tokens != committed:
+        return today
+
     history = git(path.parent, "log", "--format=%H %cs", "--", path.name).stdout.splitlines()
-    newer = None
     changed = None
     for entry in history:
         revision, day = entry.split()
-        blob = git(path.parent, "show", f"{revision}:./{path.name}", check=False)
-        if blob.returncode and "does not exist in" not in blob.stderr and "exists on disk, but not in" not in blob.stderr:
-            blob.check_returncode()
-        tokens = PageContent(blob.stdout).tokens if not blob.returncode else None
-        if newer is not None and tokens != newer:
-            return current_date(changed)
-        if tokens is not None:
-            newer, changed = tokens, day
-    return current_date(changed)
+        if changed is not None and git_content(path, revision) != committed:
+            break
+        changed = day
+    return current_date(changed) or today
 
 
 def saved_dates(path):
@@ -117,8 +159,8 @@ def saved_dates(path):
 
 
 def sitemap_entry(url, day):
-    lastmod = f"<lastmod>{day}</lastmod>" if day else ""
-    return f"<url><loc>{escape(url)}</loc>{lastmod}</url>"
+    day = day or utc_today().isoformat()
+    return f"<url><loc>{escape(url)}</loc><lastmod>{day}</lastmod></url>"
 
 
 def main():
@@ -129,7 +171,7 @@ def main():
     ap.add_argument("--include-noindex", action="store_true", help="demo only: list noindex pages too")
     a = ap.parse_args()
     base = a.base.rstrip("/")
-    has_git = has_git_history(a.site)
+    has_git = in_git_worktree(a.site)
     previous = {} if has_git else saved_dates(Path(a.site) / "sitemap.xml")
     rows = []
 

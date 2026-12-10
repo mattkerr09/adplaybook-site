@@ -1,13 +1,21 @@
+import os
 import re
+import shutil
 import subprocess
-from datetime import date
+import sys
+from collections import defaultdict
+from datetime import date, datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from runpy import run_path
+from types import SimpleNamespace
 from urllib.parse import urlsplit
 from xml.etree import ElementTree
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[1]
+BASE = "https://adplaybook.app"
 SIBLING_DOMAINS = set(
     "outlier.host crispvideo.app checkengineseo.com docketseo.app builtbykerr.com "
     "kerrandcompanyholdings.com bedsidereader.com studytin.com gridhound.app "
@@ -62,34 +70,152 @@ def test_sitemap_keeps_79_distinct_urls():
 
 def test_sitemap_has_no_future_dates():
     for directory in (ROOT, ROOT / "site"):
-        assert all(day <= date.today() for _, day in sitemap_dates(directory))
+        assert all(day <= today() for _, day in sitemap_dates(directory))
 
 
-def test_sitemap_dates_match_page_history():
-    git_lastmod = run_path(str(ROOT / "site-tools/sitemap.py"))["git_lastmod"]
-    for directory in (ROOT, ROOT / "site"):
-        for url, day in sitemap_dates(directory):
-            route = urlsplit(url).path
-            source = directory / (route.lstrip("/") + ("index.html" if route.endswith("/") else ""))
-            expected = git_lastmod(source)
-            assert day.isoformat() == expected, f"{source} has lastmod {day}, expected {expected}"
+def git(directory, *args, env=None):
+    return subprocess.check_output(
+        ["git", "-c", "core.hooksPath=/dev/null", *args], cwd=directory, env=env, text=True
+    )
 
 
-def test_git_lastmod_skips_footer_rel_and_whitespace_changes(monkeypatch):
-    git_lastmod = run_path(str(ROOT / "site-tools/sitemap.py"))["git_lastmod"]
-    revisions = {
-        "format": '<main>\n  <a  href="/learn/" rel="nofollow">More\n guides</a>\n</main><footer>New</footer>',
-        "footer": '<main><a href="/learn/">More guides</a></main><footer>New</footer>',
-        "content": '<main><a href="/learn/">More guides</a></main><footer>Old</footer>',
-        "initial": '<main><a href="/learn/">Guides</a></main><footer>Old</footer>',
-    }
+@pytest.fixture
+def repo(tmp_path):
+    git(tmp_path, "init", "-q")
+    return tmp_path
 
-    def git(directory, *args, check=True):
-        if args[0] == "log":
-            log = "format 2020-01-04\nfooter 2020-01-03\ncontent 2020-01-02\ninitial 2020-01-01"
-            return subprocess.CompletedProcess(args, 0, stdout=log)
-        revision = args[1].split(":")[0]
-        return subprocess.CompletedProcess(args, 0, stdout=revisions[revision])
 
-    monkeypatch.setitem(git_lastmod.__globals__, "git", git)
-    assert git_lastmod(Path("index.html")) == "2020-01-02"
+def commit(repo, day):
+    stamp = f"{day}T12:00:00+00:00"
+    git(repo, "add", "--", "*.html")
+    git(repo, "-c", "user.name=Sitemap Test", "-c", "user.email=test@example.com",
+        "-c", "commit.gpgsign=false", "commit", "-qm", day,
+        env={**os.environ, "GIT_AUTHOR_DATE": stamp, "GIT_COMMITTER_DATE": stamp})
+
+
+def page(repo, route="", *, content="Original text", nav="Home", schema_date="2020-01-01", tag="main"):
+    path = repo / route / "index.html"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(
+        f'<header><nav aria-label="{nav}">{nav}</nav></header>\n'
+        f'<{tag}><p>{content}</p>\n'
+        '<script type="application/ld+json">'
+        f'{{"@graph":[{{"dateModified":"{schema_date}"}}]}}</script>\n</{tag}>\n',
+        encoding="utf-8",
+    )
+    return path
+
+
+def build_sitemap(repo):
+    subprocess.run([sys.executable, str(ROOT / "site-tools/sitemap.py"), str(repo), "--base", BASE],
+                   check=True, capture_output=True, text=True)
+
+
+def today():
+    return datetime.now(timezone.utc).date()
+
+
+def test_uncommitted_main_edit_gets_todays_date(repo):
+    page(repo)
+    commit(repo, "2020-01-01")
+    page(repo, content="Edited text")
+    build_sitemap(repo)
+    assert sitemap_dates(repo) == [(BASE + "/", today())]
+
+
+def test_new_uncommitted_page_passes_whole_site_lastmod_check(repo, monkeypatch):
+    page(repo)
+    commit(repo, "2020-01-01")
+    page(repo, "new")
+    build_sitemap(repo)
+
+    crawl_files = run_path(str(ROOT / "site-tools/test_whole_site.py"))["crawl_files"]
+    monkeypatch.setitem(crawl_files.__globals__, "SITE", repo)
+    pages = [SimpleNamespace(route=route, indexable=True) for route in ("/", "/new/")]
+    assert crawl_files(pages) == []
+    assert dict(sitemap_dates(repo))[BASE + "/new/"] == today()
+
+
+@pytest.mark.parametrize("tag", ("main", "article"))
+def test_shared_nav_edit_keeps_every_page_date(repo, tag):
+    for route in ("", "learn"):
+        page(repo, route, tag=tag)
+    commit(repo, "2020-01-01")
+    build_sitemap(repo)
+    original = sitemap_dates(repo)
+
+    for route in ("", "learn"):
+        page(repo, route, nav="Start here", tag=tag)
+    build_sitemap(repo)
+    assert sitemap_dates(repo) == original
+    commit(repo, "2020-01-02")
+    build_sitemap(repo)
+    assert sitemap_dates(repo) == original
+
+
+def test_large_date_clusters_require_content_commits(repo):
+    routes = [f"guide-{i}" for i in range(12)]
+    for day, batch in (("2020-01-01", routes[:6]), ("2020-01-02", routes[6:])):
+        for route in batch:
+            page(repo, route)
+        commit(repo, day)
+    for route in routes:
+        page(repo, route, schema_date="2020-01-03")
+    commit(repo, "2020-01-03")
+
+    def check_clusters():
+        build_sitemap(repo)
+        clusters = defaultdict(list)
+        for url, day in sitemap_dates(repo):
+            clusters[day.isoformat()].append(url)
+        for day, urls in clusters.items():
+            if len(urls) <= 10:
+                continue
+            for url in urls:
+                path = urlsplit(url).path.lstrip("/") + "index.html"
+                # Each fixture puts its main content on a single line.
+                content_dates = git(repo, "log", "--format=%cs", "-G", "^<main>", "--", path)
+                assert day in content_dates.splitlines(), f"{url} has no content commit on {day}"
+        return max(map(len, clusters.values()))
+
+    assert check_clusters() == 6
+    for route in routes[:11]:
+        page(repo, route, content="Revised text", schema_date="2020-01-03")
+    commit(repo, "2020-01-04")
+    assert check_clusters() == 11
+
+
+def test_footer_rel_and_whitespace_changes_keep_last_content_date(repo):
+    path = page(repo)
+    commit(repo, "2020-01-01")
+    path.write_text('<main><a href="/learn/">More guides</a></main><footer>Old</footer>')
+    commit(repo, "2020-01-02")
+    path.write_text('<main>\n  <a  href="/learn/" rel="nofollow">More\n guides</a>\n</main>'
+                    '<footer>New</footer>')
+    commit(repo, "2020-01-03")
+    build_sitemap(repo)
+    assert sitemap_dates(repo) == [(BASE + "/", date(2020, 1, 2))]
+
+
+def test_renderer_dates_new_pages_and_keeps_saved_dates_outside_git(repo, monkeypatch):
+    release = repo.parent / "release"
+    for directory in (repo, release):
+        tools = directory / "site-tools"
+        tools.mkdir(parents=True)
+        shutil.copyfile(ROOT / "site-tools/sitemap.py", tools / "sitemap.py")
+        page(directory)
+
+    monkeypatch.syspath_prepend(str(ROOT / "_build"))
+    write_sitemap = run_path(str(ROOT / "_build/render.py"))["write_sitemap"]
+    monkeypatch.setitem(write_sitemap.__globals__, "SITE", repo)
+    commit(repo, "2020-01-01")
+    page(repo, "new")
+    write_sitemap(["/", "/new/"])
+    expected = {BASE + "/": date(2020, 1, 1), BASE + "/new/": today()}
+    assert dict(sitemap_dates(repo)) == expected
+
+    shutil.copyfile(repo / "sitemap.xml", release / "sitemap.xml")
+    page(release, "another")
+    monkeypatch.setitem(write_sitemap.__globals__, "SITE", release)
+    write_sitemap(["/", "/another/"])
+    assert dict(sitemap_dates(release)) == {BASE + "/": expected[BASE + "/"], BASE + "/another/": today()}
